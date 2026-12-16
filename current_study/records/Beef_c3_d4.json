@@ -1,0 +1,1219 @@
+{
+  "dataset": "Beef",
+  "configuration": {
+    "id": "c3_d4",
+    "layout": 3,
+    "depth": 4,
+    "chunks": [
+      32,
+      32,
+      64
+    ]
+  },
+  "build_s": 0.07226625000475906,
+  "stored_bytes": 3569557,
+  "peak_rss_bytes": 192561152,
+  "full_equality_values": 2793472,
+  "rows": [
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "sam",
+      "retrieval_s": 0.007576208008686081,
+      "compute_s": 0.0021320410014595836,
+      "total_s": 0.009708249010145664,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "plane",
+      "retrieval_s": 0.007367875019554049,
+      "compute_s": 0.0,
+      "total_s": 0.007367875019554049,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "overview",
+      "retrieval_s": 0.0005119999987073243,
+      "compute_s": 0.0,
+      "total_s": 0.0005119999987073243,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "region",
+      "retrieval_s": 0.002539917011745274,
+      "compute_s": 0.0,
+      "total_s": 0.002539917011745274,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "scroll",
+      "retrieval_s": 0.028950874984730035,
+      "compute_s": 0.0,
+      "total_s": 0.028950874984730035,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 0,
+      "operation": "spectra",
+      "retrieval_s": 0.004837207990931347,
+      "compute_s": 0.0,
+      "total_s": 0.004837207990931347,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "region",
+      "retrieval_s": 0.0023074579949025065,
+      "compute_s": 0.0,
+      "total_s": 0.0023074579949025065,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "overview",
+      "retrieval_s": 0.0005099580157548189,
+      "compute_s": 0.0,
+      "total_s": 0.0005099580157548189,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "plane",
+      "retrieval_s": 0.0075801660132128745,
+      "compute_s": 0.0,
+      "total_s": 0.0075801660132128745,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "sam",
+      "retrieval_s": 0.007765666989143938,
+      "compute_s": 0.0017382089863531291,
+      "total_s": 0.009503875975497067,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "scroll",
+      "retrieval_s": 0.028460958012146875,
+      "compute_s": 0.0,
+      "total_s": 0.028460958012146875,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 1,
+      "operation": "spectra",
+      "retrieval_s": 0.004869374999543652,
+      "compute_s": 0.0,
+      "total_s": 0.004869374999543652,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "scroll",
+      "retrieval_s": 0.028899666998768225,
+      "compute_s": 0.0,
+      "total_s": 0.028899666998768225,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "plane",
+      "retrieval_s": 0.007355750014539808,
+      "compute_s": 0.0,
+      "total_s": 0.007355750014539808,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "region",
+      "retrieval_s": 0.002351333008846268,
+      "compute_s": 0.0,
+      "total_s": 0.002351333008846268,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "spectra",
+      "retrieval_s": 0.004834374994970858,
+      "compute_s": 0.0,
+      "total_s": 0.004834374994970858,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "sam",
+      "retrieval_s": 0.007783749984810129,
+      "compute_s": 0.0017265420174226165,
+      "total_s": 0.009510292002232745,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 2,
+      "operation": "overview",
+      "retrieval_s": 0.000543333007954061,
+      "compute_s": 0.0,
+      "total_s": 0.000543333007954061,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "scroll",
+      "retrieval_s": 0.029324499977519736,
+      "compute_s": 0.0,
+      "total_s": 0.029324499977519736,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "plane",
+      "retrieval_s": 0.007680167007492855,
+      "compute_s": 0.0,
+      "total_s": 0.007680167007492855,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "region",
+      "retrieval_s": 0.0024587499792687595,
+      "compute_s": 0.0,
+      "total_s": 0.0024587499792687595,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "spectra",
+      "retrieval_s": 0.004813167004613206,
+      "compute_s": 0.0,
+      "total_s": 0.004813167004613206,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "overview",
+      "retrieval_s": 0.0005119999987073243,
+      "compute_s": 0.0,
+      "total_s": 0.0005119999987073243,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 3,
+      "operation": "sam",
+      "retrieval_s": 0.007211666990770027,
+      "compute_s": 0.0016975000035017729,
+      "total_s": 0.0089091669942718,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "spectra",
+      "retrieval_s": 0.004733333014883101,
+      "compute_s": 0.0,
+      "total_s": 0.004733333014883101,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "region",
+      "retrieval_s": 0.002373458002693951,
+      "compute_s": 0.0,
+      "total_s": 0.002373458002693951,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "sam",
+      "retrieval_s": 0.007312165980692953,
+      "compute_s": 0.0017268750234507024,
+      "total_s": 0.009039041004143655,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "overview",
+      "retrieval_s": 0.0005584160098806024,
+      "compute_s": 0.0,
+      "total_s": 0.0005584160098806024,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "plane",
+      "retrieval_s": 0.007321791985305026,
+      "compute_s": 0.0,
+      "total_s": 0.007321791985305026,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 4,
+      "operation": "scroll",
+      "retrieval_s": 0.029446291009662673,
+      "compute_s": 0.0,
+      "total_s": 0.029446291009662673,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "plane",
+      "retrieval_s": 0.007033290981780738,
+      "compute_s": 0.0,
+      "total_s": 0.007033290981780738,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "spectra",
+      "retrieval_s": 0.0048122910084202886,
+      "compute_s": 0.0,
+      "total_s": 0.0048122910084202886,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "sam",
+      "retrieval_s": 0.007524207991082221,
+      "compute_s": 0.00171387501177378,
+      "total_s": 0.009238083002856001,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "region",
+      "retrieval_s": 0.0023615839891135693,
+      "compute_s": 0.0,
+      "total_s": 0.0023615839891135693,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "scroll",
+      "retrieval_s": 0.028690290986560285,
+      "compute_s": 0.0,
+      "total_s": 0.028690290986560285,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 5,
+      "operation": "overview",
+      "retrieval_s": 0.0005108340119477361,
+      "compute_s": 0.0,
+      "total_s": 0.0005108340119477361,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "sam",
+      "retrieval_s": 0.007395082997391,
+      "compute_s": 0.0017077919910661876,
+      "total_s": 0.009102874988457188,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "scroll",
+      "retrieval_s": 0.029319958994165063,
+      "compute_s": 0.0,
+      "total_s": 0.029319958994165063,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "region",
+      "retrieval_s": 0.0023635830148123205,
+      "compute_s": 0.0,
+      "total_s": 0.0023635830148123205,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "plane",
+      "retrieval_s": 0.007230916991829872,
+      "compute_s": 0.0,
+      "total_s": 0.007230916991829872,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "overview",
+      "retrieval_s": 0.0004805420176126063,
+      "compute_s": 0.0,
+      "total_s": 0.0004805420176126063,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 6,
+      "operation": "spectra",
+      "retrieval_s": 0.004866457980824634,
+      "compute_s": 0.0,
+      "total_s": 0.004866457980824634,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "sam",
+      "retrieval_s": 0.007424665993312374,
+      "compute_s": 0.0017040829989127815,
+      "total_s": 0.009128748992225155,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "overview",
+      "retrieval_s": 0.0004950829898007214,
+      "compute_s": 0.0,
+      "total_s": 0.0004950829898007214,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "region",
+      "retrieval_s": 0.0023754999856464565,
+      "compute_s": 0.0,
+      "total_s": 0.0023754999856464565,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "scroll",
+      "retrieval_s": 0.028944042016519234,
+      "compute_s": 0.0,
+      "total_s": 0.028944042016519234,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "plane",
+      "retrieval_s": 0.0071290829801000655,
+      "compute_s": 0.0,
+      "total_s": 0.0071290829801000655,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 7,
+      "operation": "spectra",
+      "retrieval_s": 0.004818124987650663,
+      "compute_s": 0.0,
+      "total_s": 0.004818124987650663,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "overview",
+      "retrieval_s": 0.0005282089987304062,
+      "compute_s": 0.0,
+      "total_s": 0.0005282089987304062,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "scroll",
+      "retrieval_s": 0.028971541993087158,
+      "compute_s": 0.0,
+      "total_s": 0.028971541993087158,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "region",
+      "retrieval_s": 0.0023516250075772405,
+      "compute_s": 0.0,
+      "total_s": 0.0023516250075772405,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "plane",
+      "retrieval_s": 0.007323291996726766,
+      "compute_s": 0.0,
+      "total_s": 0.007323291996726766,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "sam",
+      "retrieval_s": 0.007513291988288984,
+      "compute_s": 0.0017038329970091581,
+      "total_s": 0.009217124985298142,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 8,
+      "operation": "spectra",
+      "retrieval_s": 0.005051749991253018,
+      "compute_s": 0.0,
+      "total_s": 0.005051749991253018,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "spectra",
+      "retrieval_s": 0.00489283399656415,
+      "compute_s": 0.0,
+      "total_s": 0.00489283399656415,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "sam",
+      "retrieval_s": 0.007423292001476511,
+      "compute_s": 0.0017029579903464764,
+      "total_s": 0.009126249991822988,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "scroll",
+      "retrieval_s": 0.02837699998053722,
+      "compute_s": 0.0,
+      "total_s": 0.02837699998053722,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "plane",
+      "retrieval_s": 0.007170083990786225,
+      "compute_s": 0.0,
+      "total_s": 0.007170083990786225,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "overview",
+      "retrieval_s": 0.0005148749914951622,
+      "compute_s": 0.0,
+      "total_s": 0.0005148749914951622,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 9,
+      "operation": "region",
+      "retrieval_s": 0.0023739169992040843,
+      "compute_s": 0.0,
+      "total_s": 0.0023739169992040843,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "sam",
+      "retrieval_s": 0.00706445801188238,
+      "compute_s": 0.0017004590190481395,
+      "total_s": 0.008764917030930519,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "spectra",
+      "retrieval_s": 0.004836375010199845,
+      "compute_s": 0.0,
+      "total_s": 0.004836375010199845,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "overview",
+      "retrieval_s": 0.0005222909967415035,
+      "compute_s": 0.0,
+      "total_s": 0.0005222909967415035,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "plane",
+      "retrieval_s": 0.007449166005244479,
+      "compute_s": 0.0,
+      "total_s": 0.007449166005244479,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "region",
+      "retrieval_s": 0.0024107499921228737,
+      "compute_s": 0.0,
+      "total_s": 0.0024107499921228737,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 10,
+      "operation": "scroll",
+      "retrieval_s": 0.0288114580034744,
+      "compute_s": 0.0,
+      "total_s": 0.0288114580034744,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "region",
+      "retrieval_s": 0.0023860830115154386,
+      "compute_s": 0.0,
+      "total_s": 0.0023860830115154386,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "overview",
+      "retrieval_s": 0.0005375420150812715,
+      "compute_s": 0.0,
+      "total_s": 0.0005375420150812715,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "sam",
+      "retrieval_s": 0.007192332996055484,
+      "compute_s": 0.0017249170050490648,
+      "total_s": 0.008917250001104549,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "plane",
+      "retrieval_s": 0.0073632920102681965,
+      "compute_s": 0.0,
+      "total_s": 0.0073632920102681965,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "spectra",
+      "retrieval_s": 0.0047673330118414015,
+      "compute_s": 0.0,
+      "total_s": 0.0047673330118414015,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 11,
+      "operation": "scroll",
+      "retrieval_s": 0.02910370798781514,
+      "compute_s": 0.0,
+      "total_s": 0.02910370798781514,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "sam",
+      "retrieval_s": 0.007563417020719498,
+      "compute_s": 0.001737125014187768,
+      "total_s": 0.009300542034907266,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "overview",
+      "retrieval_s": 0.0005515409866347909,
+      "compute_s": 0.0,
+      "total_s": 0.0005515409866347909,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "plane",
+      "retrieval_s": 0.007528541987994686,
+      "compute_s": 0.0,
+      "total_s": 0.007528541987994686,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "spectra",
+      "retrieval_s": 0.004961792001267895,
+      "compute_s": 0.0,
+      "total_s": 0.004961792001267895,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "scroll",
+      "retrieval_s": 0.029059749998850748,
+      "compute_s": 0.0,
+      "total_s": 0.029059749998850748,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 12,
+      "operation": "region",
+      "retrieval_s": 0.002345292014069855,
+      "compute_s": 0.0,
+      "total_s": 0.002345292014069855,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "plane",
+      "retrieval_s": 0.007366041012573987,
+      "compute_s": 0.0,
+      "total_s": 0.007366041012573987,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "spectra",
+      "retrieval_s": 0.004959042009431869,
+      "compute_s": 0.0,
+      "total_s": 0.004959042009431869,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "sam",
+      "retrieval_s": 0.007635041984030977,
+      "compute_s": 0.0017212080128956586,
+      "total_s": 0.009356249996926636,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "region",
+      "retrieval_s": 0.0024383330019190907,
+      "compute_s": 0.0,
+      "total_s": 0.0024383330019190907,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "overview",
+      "retrieval_s": 0.0005036249931436032,
+      "compute_s": 0.0,
+      "total_s": 0.0005036249931436032,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 13,
+      "operation": "scroll",
+      "retrieval_s": 0.02875954197952524,
+      "compute_s": 0.0,
+      "total_s": 0.02875954197952524,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "plane",
+      "retrieval_s": 0.0073299999930895865,
+      "compute_s": 0.0,
+      "total_s": 0.0073299999930895865,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "overview",
+      "retrieval_s": 0.0004952090093865991,
+      "compute_s": 0.0,
+      "total_s": 0.0004952090093865991,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "spectra",
+      "retrieval_s": 0.004828124976484105,
+      "compute_s": 0.0,
+      "total_s": 0.004828124976484105,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "region",
+      "retrieval_s": 0.0023765410005580634,
+      "compute_s": 0.0,
+      "total_s": 0.0023765410005580634,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "scroll",
+      "retrieval_s": 0.028944749996298924,
+      "compute_s": 0.0,
+      "total_s": 0.028944749996298924,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 14,
+      "operation": "sam",
+      "retrieval_s": 0.007691875012824312,
+      "compute_s": 0.001864374993601814,
+      "total_s": 0.009556250006426126,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "overview",
+      "retrieval_s": 0.000549459015019238,
+      "compute_s": 0.0,
+      "total_s": 0.000549459015019238,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "region",
+      "retrieval_s": 0.0024451250210404396,
+      "compute_s": 0.0,
+      "total_s": 0.0024451250210404396,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "scroll",
+      "retrieval_s": 0.0288812090002466,
+      "compute_s": 0.0,
+      "total_s": 0.0288812090002466,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "spectra",
+      "retrieval_s": 0.004716958006611094,
+      "compute_s": 0.0,
+      "total_s": 0.004716958006611094,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "plane",
+      "retrieval_s": 0.007449208002071828,
+      "compute_s": 0.0,
+      "total_s": 0.007449208002071828,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 15,
+      "operation": "sam",
+      "retrieval_s": 0.007810584007529542,
+      "compute_s": 0.0017122499994002283,
+      "total_s": 0.00952283400692977,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "plane",
+      "retrieval_s": 0.0073831669869832695,
+      "compute_s": 0.0,
+      "total_s": 0.0073831669869832695,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "overview",
+      "retrieval_s": 0.0005275830044411123,
+      "compute_s": 0.0,
+      "total_s": 0.0005275830044411123,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "spectra",
+      "retrieval_s": 0.004820083995582536,
+      "compute_s": 0.0,
+      "total_s": 0.004820083995582536,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "sam",
+      "retrieval_s": 0.007173874997533858,
+      "compute_s": 0.0016992910241242498,
+      "total_s": 0.008873166021658108,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "region",
+      "retrieval_s": 0.0023765829973854125,
+      "compute_s": 0.0,
+      "total_s": 0.0023765829973854125,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 16,
+      "operation": "scroll",
+      "retrieval_s": 0.028913874994032085,
+      "compute_s": 0.0,
+      "total_s": 0.028913874994032085,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "plane",
+      "retrieval_s": 0.0073473340016789734,
+      "compute_s": 0.0,
+      "total_s": 0.0073473340016789734,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "scroll",
+      "retrieval_s": 0.02916262499638833,
+      "compute_s": 0.0,
+      "total_s": 0.02916262499638833,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "region",
+      "retrieval_s": 0.0025759580021258444,
+      "compute_s": 0.0,
+      "total_s": 0.0025759580021258444,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "overview",
+      "retrieval_s": 0.0005061249830760062,
+      "compute_s": 0.0,
+      "total_s": 0.0005061249830760062,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "spectra",
+      "retrieval_s": 0.004831625003134832,
+      "compute_s": 0.0,
+      "total_s": 0.004831625003134832,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 17,
+      "operation": "sam",
+      "retrieval_s": 0.0071204580017365515,
+      "compute_s": 0.0017299999890383333,
+      "total_s": 0.008850457990774885,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "region",
+      "retrieval_s": 0.002373124996665865,
+      "compute_s": 0.0,
+      "total_s": 0.002373124996665865,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "plane",
+      "retrieval_s": 0.007364374992903322,
+      "compute_s": 0.0,
+      "total_s": 0.007364374992903322,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "spectra",
+      "retrieval_s": 0.004865208000410348,
+      "compute_s": 0.0,
+      "total_s": 0.004865208000410348,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "sam",
+      "retrieval_s": 0.007224041997687891,
+      "compute_s": 0.0016951249854173511,
+      "total_s": 0.008919166983105242,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "scroll",
+      "retrieval_s": 0.02903812500881031,
+      "compute_s": 0.0,
+      "total_s": 0.02903812500881031,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 18,
+      "operation": "overview",
+      "retrieval_s": 0.00048562500160187483,
+      "compute_s": 0.0,
+      "total_s": 0.00048562500160187483,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "scroll",
+      "retrieval_s": 0.02914149998105131,
+      "compute_s": 0.0,
+      "total_s": 0.02914149998105131,
+      "output_sha256": "82750869996c7d56b28764e5f095374353ce7287b0f43f31a64943deff990416"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "spectra",
+      "retrieval_s": 0.004694834002293646,
+      "compute_s": 0.0,
+      "total_s": 0.004694834002293646,
+      "output_sha256": "aa02cf708e1747428f6914125581e22740bb83b564ab8b80cb67368bce3a7516"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "region",
+      "retrieval_s": 0.002390584006207064,
+      "compute_s": 0.0,
+      "total_s": 0.002390584006207064,
+      "output_sha256": "2c4d7da089d79d3edb8b7af956eadf6cf5ad07eaa40dc253049ee44037f871cf"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "sam",
+      "retrieval_s": 0.00759008398745209,
+      "compute_s": 0.0018623330106493086,
+      "total_s": 0.009452416998101398,
+      "output_sha256": "47e220214aac48ef40b378d97b7f3c440be61a48499838ce747663f2ad5f9f64"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "plane",
+      "retrieval_s": 0.007343208009842783,
+      "compute_s": 0.0,
+      "total_s": 0.007343208009842783,
+      "output_sha256": "4fdae8db795a6a764a9a5942a88a19c7e347929ccdecd8b9c870d80c157d91c3"
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c3_d4",
+      "block": 19,
+      "operation": "overview",
+      "retrieval_s": 0.000520875008078292,
+      "compute_s": 0.0,
+      "total_s": 0.000520875008078292,
+      "output_sha256": "fae1c88bf78a5721ec6965a689d5dfaee820d8319c879c17dc85d66877f3656f"
+    }
+  ]
+}

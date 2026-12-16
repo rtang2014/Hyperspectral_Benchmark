@@ -1,0 +1,1219 @@
+{
+  "dataset": "Canola",
+  "configuration": {
+    "id": "c7_d2",
+    "layout": 7,
+    "depth": 2,
+    "chunks": [
+      64,
+      64,
+      32
+    ]
+  },
+  "build_s": 0.06697929199435748,
+  "stored_bytes": 18998158,
+  "peak_rss_bytes": 201195520,
+  "full_equality_values": 2752512,
+  "rows": [
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "sam",
+      "retrieval_s": 0.00626891601132229,
+      "compute_s": 0.001807958004064858,
+      "total_s": 0.008076874015387148,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "plane",
+      "retrieval_s": 0.009696207998786122,
+      "compute_s": 0.0,
+      "total_s": 0.009696207998786122,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "overview",
+      "retrieval_s": 0.0025004170020110905,
+      "compute_s": 0.0,
+      "total_s": 0.0025004170020110905,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "region",
+      "retrieval_s": 0.002005874994210899,
+      "compute_s": 0.0,
+      "total_s": 0.002005874994210899,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "scroll",
+      "retrieval_s": 0.0373949590139091,
+      "compute_s": 0.0,
+      "total_s": 0.0373949590139091,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 0,
+      "operation": "spectra",
+      "retrieval_s": 0.0033732500160112977,
+      "compute_s": 0.0,
+      "total_s": 0.0033732500160112977,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "region",
+      "retrieval_s": 0.001955167012056336,
+      "compute_s": 0.0,
+      "total_s": 0.001955167012056336,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "overview",
+      "retrieval_s": 0.002377416007220745,
+      "compute_s": 0.0,
+      "total_s": 0.002377416007220745,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "plane",
+      "retrieval_s": 0.009460250003030524,
+      "compute_s": 0.0,
+      "total_s": 0.009460250003030524,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "sam",
+      "retrieval_s": 0.00615433300845325,
+      "compute_s": 0.0017868750146590173,
+      "total_s": 0.007941208023112267,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "scroll",
+      "retrieval_s": 0.03697404099511914,
+      "compute_s": 0.0,
+      "total_s": 0.03697404099511914,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 1,
+      "operation": "spectra",
+      "retrieval_s": 0.0033079999848268926,
+      "compute_s": 0.0,
+      "total_s": 0.0033079999848268926,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "scroll",
+      "retrieval_s": 0.037720416992669925,
+      "compute_s": 0.0,
+      "total_s": 0.037720416992669925,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "plane",
+      "retrieval_s": 0.009327042003860697,
+      "compute_s": 0.0,
+      "total_s": 0.009327042003860697,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "region",
+      "retrieval_s": 0.0018842499994207174,
+      "compute_s": 0.0,
+      "total_s": 0.0018842499994207174,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "spectra",
+      "retrieval_s": 0.003355624998221174,
+      "compute_s": 0.0,
+      "total_s": 0.003355624998221174,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "sam",
+      "retrieval_s": 0.006197584007168189,
+      "compute_s": 0.0018356250075157732,
+      "total_s": 0.008033209014683962,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 2,
+      "operation": "overview",
+      "retrieval_s": 0.0024742500099819154,
+      "compute_s": 0.0,
+      "total_s": 0.0024742500099819154,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "scroll",
+      "retrieval_s": 0.03722970897797495,
+      "compute_s": 0.0,
+      "total_s": 0.03722970897797495,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "plane",
+      "retrieval_s": 0.009197290986776352,
+      "compute_s": 0.0,
+      "total_s": 0.009197290986776352,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "region",
+      "retrieval_s": 0.0019003750057891011,
+      "compute_s": 0.0,
+      "total_s": 0.0019003750057891011,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "spectra",
+      "retrieval_s": 0.003348583006300032,
+      "compute_s": 0.0,
+      "total_s": 0.003348583006300032,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "overview",
+      "retrieval_s": 0.0027560000016819686,
+      "compute_s": 0.0,
+      "total_s": 0.0027560000016819686,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 3,
+      "operation": "sam",
+      "retrieval_s": 0.006117999990237877,
+      "compute_s": 0.0018216669850517064,
+      "total_s": 0.007939666975289583,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "spectra",
+      "retrieval_s": 0.003394708997802809,
+      "compute_s": 0.0,
+      "total_s": 0.003394708997802809,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "region",
+      "retrieval_s": 0.0019024169887416065,
+      "compute_s": 0.0,
+      "total_s": 0.0019024169887416065,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "sam",
+      "retrieval_s": 0.006183707999298349,
+      "compute_s": 0.0018587910162750632,
+      "total_s": 0.008042499015573412,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "overview",
+      "retrieval_s": 0.002482249983586371,
+      "compute_s": 0.0,
+      "total_s": 0.002482249983586371,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "plane",
+      "retrieval_s": 0.009102708019781858,
+      "compute_s": 0.0,
+      "total_s": 0.009102708019781858,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 4,
+      "operation": "scroll",
+      "retrieval_s": 0.037524958985159174,
+      "compute_s": 0.0,
+      "total_s": 0.037524958985159174,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "plane",
+      "retrieval_s": 0.009068707993719727,
+      "compute_s": 0.0,
+      "total_s": 0.009068707993719727,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "spectra",
+      "retrieval_s": 0.003360499977134168,
+      "compute_s": 0.0,
+      "total_s": 0.003360499977134168,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "sam",
+      "retrieval_s": 0.006105583015596494,
+      "compute_s": 0.0018096659914590418,
+      "total_s": 0.007915249007055536,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "region",
+      "retrieval_s": 0.001936833985382691,
+      "compute_s": 0.0,
+      "total_s": 0.001936833985382691,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "scroll",
+      "retrieval_s": 0.03695983299985528,
+      "compute_s": 0.0,
+      "total_s": 0.03695983299985528,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 5,
+      "operation": "overview",
+      "retrieval_s": 0.002507791999960318,
+      "compute_s": 0.0,
+      "total_s": 0.002507791999960318,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "sam",
+      "retrieval_s": 0.006024999980581924,
+      "compute_s": 0.0017981250130105764,
+      "total_s": 0.0078231249935925,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "scroll",
+      "retrieval_s": 0.03761499997926876,
+      "compute_s": 0.0,
+      "total_s": 0.03761499997926876,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "region",
+      "retrieval_s": 0.0019297919934615493,
+      "compute_s": 0.0,
+      "total_s": 0.0019297919934615493,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "plane",
+      "retrieval_s": 0.009082167001906782,
+      "compute_s": 0.0,
+      "total_s": 0.009082167001906782,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "overview",
+      "retrieval_s": 0.0024539169971831143,
+      "compute_s": 0.0,
+      "total_s": 0.0024539169971831143,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 6,
+      "operation": "spectra",
+      "retrieval_s": 0.003338500013342127,
+      "compute_s": 0.0,
+      "total_s": 0.003338500013342127,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "sam",
+      "retrieval_s": 0.005976124986773357,
+      "compute_s": 0.0018563329940661788,
+      "total_s": 0.007832457980839536,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "overview",
+      "retrieval_s": 0.0025008329830598086,
+      "compute_s": 0.0,
+      "total_s": 0.0025008329830598086,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "region",
+      "retrieval_s": 0.0019172080210410058,
+      "compute_s": 0.0,
+      "total_s": 0.0019172080210410058,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "scroll",
+      "retrieval_s": 0.03735562498332001,
+      "compute_s": 0.0,
+      "total_s": 0.03735562498332001,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "plane",
+      "retrieval_s": 0.009148167009698227,
+      "compute_s": 0.0,
+      "total_s": 0.009148167009698227,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 7,
+      "operation": "spectra",
+      "retrieval_s": 0.003393374994629994,
+      "compute_s": 0.0,
+      "total_s": 0.003393374994629994,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "overview",
+      "retrieval_s": 0.002398333017481491,
+      "compute_s": 0.0,
+      "total_s": 0.002398333017481491,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "scroll",
+      "retrieval_s": 0.03761966698220931,
+      "compute_s": 0.0,
+      "total_s": 0.03761966698220931,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "region",
+      "retrieval_s": 0.0018732089956756681,
+      "compute_s": 0.0,
+      "total_s": 0.0018732089956756681,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "plane",
+      "retrieval_s": 0.009418458008440211,
+      "compute_s": 0.0,
+      "total_s": 0.009418458008440211,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "sam",
+      "retrieval_s": 0.00593545800074935,
+      "compute_s": 0.0017843329987954348,
+      "total_s": 0.007719790999544784,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 8,
+      "operation": "spectra",
+      "retrieval_s": 0.0033506249892525375,
+      "compute_s": 0.0,
+      "total_s": 0.0033506249892525375,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "spectra",
+      "retrieval_s": 0.0034710830077528954,
+      "compute_s": 0.0,
+      "total_s": 0.0034710830077528954,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "sam",
+      "retrieval_s": 0.005957790999673307,
+      "compute_s": 0.0018253339803777635,
+      "total_s": 0.0077831249800510705,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "scroll",
+      "retrieval_s": 0.037388208002084866,
+      "compute_s": 0.0,
+      "total_s": 0.037388208002084866,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "plane",
+      "retrieval_s": 0.009398208989296108,
+      "compute_s": 0.0,
+      "total_s": 0.009398208989296108,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "overview",
+      "retrieval_s": 0.0024887500039767474,
+      "compute_s": 0.0,
+      "total_s": 0.0024887500039767474,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 9,
+      "operation": "region",
+      "retrieval_s": 0.0018914160027634352,
+      "compute_s": 0.0,
+      "total_s": 0.0018914160027634352,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "sam",
+      "retrieval_s": 0.006504457996925339,
+      "compute_s": 0.0018792909977491945,
+      "total_s": 0.008383748994674534,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "spectra",
+      "retrieval_s": 0.003346499986946583,
+      "compute_s": 0.0,
+      "total_s": 0.003346499986946583,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "overview",
+      "retrieval_s": 0.0024123750044964254,
+      "compute_s": 0.0,
+      "total_s": 0.0024123750044964254,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "plane",
+      "retrieval_s": 0.009482207999099046,
+      "compute_s": 0.0,
+      "total_s": 0.009482207999099046,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "region",
+      "retrieval_s": 0.0019459999748505652,
+      "compute_s": 0.0,
+      "total_s": 0.0019459999748505652,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 10,
+      "operation": "scroll",
+      "retrieval_s": 0.03741179101052694,
+      "compute_s": 0.0,
+      "total_s": 0.03741179101052694,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "region",
+      "retrieval_s": 0.0018816250085365027,
+      "compute_s": 0.0,
+      "total_s": 0.0018816250085365027,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "overview",
+      "retrieval_s": 0.0024771669995971024,
+      "compute_s": 0.0,
+      "total_s": 0.0024771669995971024,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "sam",
+      "retrieval_s": 0.006251208018511534,
+      "compute_s": 0.001820333010982722,
+      "total_s": 0.008071541029494256,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "plane",
+      "retrieval_s": 0.009243916982086375,
+      "compute_s": 0.0,
+      "total_s": 0.009243916982086375,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "spectra",
+      "retrieval_s": 0.0032922500104177743,
+      "compute_s": 0.0,
+      "total_s": 0.0032922500104177743,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 11,
+      "operation": "scroll",
+      "retrieval_s": 0.03709287499077618,
+      "compute_s": 0.0,
+      "total_s": 0.03709287499077618,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "sam",
+      "retrieval_s": 0.006011625024257228,
+      "compute_s": 0.0017994159716181457,
+      "total_s": 0.0078110409958753735,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "overview",
+      "retrieval_s": 0.0025619579828344285,
+      "compute_s": 0.0,
+      "total_s": 0.0025619579828344285,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "plane",
+      "retrieval_s": 0.009370290994411334,
+      "compute_s": 0.0,
+      "total_s": 0.009370290994411334,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "spectra",
+      "retrieval_s": 0.0033435839868616313,
+      "compute_s": 0.0,
+      "total_s": 0.0033435839868616313,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "scroll",
+      "retrieval_s": 0.03679337500943802,
+      "compute_s": 0.0,
+      "total_s": 0.03679337500943802,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 12,
+      "operation": "region",
+      "retrieval_s": 0.001928165991557762,
+      "compute_s": 0.0,
+      "total_s": 0.001928165991557762,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "plane",
+      "retrieval_s": 0.009307250002166256,
+      "compute_s": 0.0,
+      "total_s": 0.009307250002166256,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "spectra",
+      "retrieval_s": 0.003300457989098504,
+      "compute_s": 0.0,
+      "total_s": 0.003300457989098504,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "sam",
+      "retrieval_s": 0.005949209007667378,
+      "compute_s": 0.001784749998478219,
+      "total_s": 0.0077339590061455965,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "region",
+      "retrieval_s": 0.0020328340178821236,
+      "compute_s": 0.0,
+      "total_s": 0.0020328340178821236,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "overview",
+      "retrieval_s": 0.00245670901495032,
+      "compute_s": 0.0,
+      "total_s": 0.00245670901495032,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 13,
+      "operation": "scroll",
+      "retrieval_s": 0.03665299998829141,
+      "compute_s": 0.0,
+      "total_s": 0.03665299998829141,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "plane",
+      "retrieval_s": 0.009094583976548165,
+      "compute_s": 0.0,
+      "total_s": 0.009094583976548165,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "overview",
+      "retrieval_s": 0.0024307080020662397,
+      "compute_s": 0.0,
+      "total_s": 0.0024307080020662397,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "spectra",
+      "retrieval_s": 0.0033797500072978437,
+      "compute_s": 0.0,
+      "total_s": 0.0033797500072978437,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "region",
+      "retrieval_s": 0.001956500025698915,
+      "compute_s": 0.0,
+      "total_s": 0.001956500025698915,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "scroll",
+      "retrieval_s": 0.03777287501725368,
+      "compute_s": 0.0,
+      "total_s": 0.03777287501725368,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 14,
+      "operation": "sam",
+      "retrieval_s": 0.006022999994456768,
+      "compute_s": 0.0018518330180086195,
+      "total_s": 0.007874833012465388,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "overview",
+      "retrieval_s": 0.0026297919976059347,
+      "compute_s": 0.0,
+      "total_s": 0.0026297919976059347,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "region",
+      "retrieval_s": 0.0019581670057959855,
+      "compute_s": 0.0,
+      "total_s": 0.0019581670057959855,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "scroll",
+      "retrieval_s": 0.03767679102020338,
+      "compute_s": 0.0,
+      "total_s": 0.03767679102020338,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "spectra",
+      "retrieval_s": 0.0033127079950645566,
+      "compute_s": 0.0,
+      "total_s": 0.0033127079950645566,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "plane",
+      "retrieval_s": 0.009028583008330315,
+      "compute_s": 0.0,
+      "total_s": 0.009028583008330315,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 15,
+      "operation": "sam",
+      "retrieval_s": 0.006039708008756861,
+      "compute_s": 0.001856540999142453,
+      "total_s": 0.007896249007899314,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "plane",
+      "retrieval_s": 0.009124000003794208,
+      "compute_s": 0.0,
+      "total_s": 0.009124000003794208,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "overview",
+      "retrieval_s": 0.0025350000069011003,
+      "compute_s": 0.0,
+      "total_s": 0.0025350000069011003,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "spectra",
+      "retrieval_s": 0.003372750012204051,
+      "compute_s": 0.0,
+      "total_s": 0.003372750012204051,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "sam",
+      "retrieval_s": 0.005943583004409447,
+      "compute_s": 0.0019510420097503811,
+      "total_s": 0.007894625014159828,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "region",
+      "retrieval_s": 0.0020414169994182885,
+      "compute_s": 0.0,
+      "total_s": 0.0020414169994182885,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 16,
+      "operation": "scroll",
+      "retrieval_s": 0.03734554100083187,
+      "compute_s": 0.0,
+      "total_s": 0.03734554100083187,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "plane",
+      "retrieval_s": 0.009077875001821667,
+      "compute_s": 0.0,
+      "total_s": 0.009077875001821667,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "scroll",
+      "retrieval_s": 0.03663983300793916,
+      "compute_s": 0.0,
+      "total_s": 0.03663983300793916,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "region",
+      "retrieval_s": 0.0019167079881299287,
+      "compute_s": 0.0,
+      "total_s": 0.0019167079881299287,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "overview",
+      "retrieval_s": 0.0024676669854670763,
+      "compute_s": 0.0,
+      "total_s": 0.0024676669854670763,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "spectra",
+      "retrieval_s": 0.003380832989932969,
+      "compute_s": 0.0,
+      "total_s": 0.003380832989932969,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 17,
+      "operation": "sam",
+      "retrieval_s": 0.0062597080250270665,
+      "compute_s": 0.0017950419860426337,
+      "total_s": 0.0080547500110697,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "region",
+      "retrieval_s": 0.0019085000094491988,
+      "compute_s": 0.0,
+      "total_s": 0.0019085000094491988,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "plane",
+      "retrieval_s": 0.009397457994055003,
+      "compute_s": 0.0,
+      "total_s": 0.009397457994055003,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "spectra",
+      "retrieval_s": 0.0033311250153928995,
+      "compute_s": 0.0,
+      "total_s": 0.0033311250153928995,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "sam",
+      "retrieval_s": 0.006094166019465774,
+      "compute_s": 0.0018539580050855875,
+      "total_s": 0.007948124024551362,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "scroll",
+      "retrieval_s": 0.037068250006996095,
+      "compute_s": 0.0,
+      "total_s": 0.037068250006996095,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 18,
+      "operation": "overview",
+      "retrieval_s": 0.0024204170040320605,
+      "compute_s": 0.0,
+      "total_s": 0.0024204170040320605,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "scroll",
+      "retrieval_s": 0.037129957985598594,
+      "compute_s": 0.0,
+      "total_s": 0.037129957985598594,
+      "output_sha256": "413a3c904f451bff38d4c7aee73fdceae3d0a693e482d0e1bd8813b7d3ca4c53"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "spectra",
+      "retrieval_s": 0.0032590419868938625,
+      "compute_s": 0.0,
+      "total_s": 0.0032590419868938625,
+      "output_sha256": "78e9b41d7ddf0b849c3c2ca27289890490b7147ab546faa218df8566288c8556"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "region",
+      "retrieval_s": 0.001884750003227964,
+      "compute_s": 0.0,
+      "total_s": 0.001884750003227964,
+      "output_sha256": "4df7f9c3ee7b6306fe1e99fbfd973bda4f16ac422953cb93286b874d30b58aeb"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "sam",
+      "retrieval_s": 0.006266582990065217,
+      "compute_s": 0.00185500000952743,
+      "total_s": 0.008121582999592647,
+      "output_sha256": "499fb9d336b47eca03b0b957919d6b4300d49315930aae4317458b3d41689bda"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "plane",
+      "retrieval_s": 0.009476584004005417,
+      "compute_s": 0.0,
+      "total_s": 0.009476584004005417,
+      "output_sha256": "d4b31f904743ab87b52ec0e2e83ce81b8c1a74eb4fb0a60ce77cd59aed651909"
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c7_d2",
+      "block": 19,
+      "operation": "overview",
+      "retrieval_s": 0.0024150840181391686,
+      "compute_s": 0.0,
+      "total_s": 0.0024150840181391686,
+      "output_sha256": "0b5be566b3e422a5ee010b6ccefb8223008da0958cea84ea1928f7ff21eb85d0"
+    }
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "dataset": "IndianPine",
+  "configuration": {
+    "id": "c5_d0",
+    "layout": 5,
+    "depth": 0,
+    "chunks": [
+      32,
+      64,
+      64
+    ]
+  },
+  "build_s": 0.029226207989268005,
+  "stored_bytes": 1891313,
+  "peak_rss_bytes": 178176000,
+  "full_equality_values": 1345600,
+  "rows": [
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "sam",
+      "retrieval_s": 0.005737291998229921,
+      "compute_s": 0.001223125000251457,
+      "total_s": 0.006960416998481378,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "plane",
+      "retrieval_s": 0.0061891670047771186,
+      "compute_s": 0.0,
+      "total_s": 0.0061891670047771186,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "overview",
+      "retrieval_s": 0.00296829198487103,
+      "compute_s": 0.0,
+      "total_s": 0.00296829198487103,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "region",
+      "retrieval_s": 0.002173916989704594,
+      "compute_s": 0.0,
+      "total_s": 0.002173916989704594,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "scroll",
+      "retrieval_s": 0.024459667009068653,
+      "compute_s": 0.0,
+      "total_s": 0.024459667009068653,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 0,
+      "operation": "spectra",
+      "retrieval_s": 0.004079333011759445,
+      "compute_s": 0.0,
+      "total_s": 0.004079333011759445,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "region",
+      "retrieval_s": 0.0022291670029517263,
+      "compute_s": 0.0,
+      "total_s": 0.0022291670029517263,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "overview",
+      "retrieval_s": 0.0031254999921657145,
+      "compute_s": 0.0,
+      "total_s": 0.0031254999921657145,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "plane",
+      "retrieval_s": 0.005772791977506131,
+      "compute_s": 0.0,
+      "total_s": 0.005772791977506131,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "sam",
+      "retrieval_s": 0.005427208001492545,
+      "compute_s": 0.0010943330125883222,
+      "total_s": 0.006521541014080867,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "scroll",
+      "retrieval_s": 0.02363445798982866,
+      "compute_s": 0.0,
+      "total_s": 0.02363445798982866,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 1,
+      "operation": "spectra",
+      "retrieval_s": 0.004072915995493531,
+      "compute_s": 0.0,
+      "total_s": 0.004072915995493531,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "scroll",
+      "retrieval_s": 0.023979458987014368,
+      "compute_s": 0.0,
+      "total_s": 0.023979458987014368,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "plane",
+      "retrieval_s": 0.005937416979577392,
+      "compute_s": 0.0,
+      "total_s": 0.005937416979577392,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "region",
+      "retrieval_s": 0.0022832920076325536,
+      "compute_s": 0.0,
+      "total_s": 0.0022832920076325536,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "spectra",
+      "retrieval_s": 0.004067457979544997,
+      "compute_s": 0.0,
+      "total_s": 0.004067457979544997,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "sam",
+      "retrieval_s": 0.005502874992089346,
+      "compute_s": 0.0011264159984420985,
+      "total_s": 0.0066292909905314445,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 2,
+      "operation": "overview",
+      "retrieval_s": 0.0028584999963641167,
+      "compute_s": 0.0,
+      "total_s": 0.0028584999963641167,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "scroll",
+      "retrieval_s": 0.023705458996118978,
+      "compute_s": 0.0,
+      "total_s": 0.023705458996118978,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "plane",
+      "retrieval_s": 0.006036083010258153,
+      "compute_s": 0.0,
+      "total_s": 0.006036083010258153,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "region",
+      "retrieval_s": 0.002322917018318549,
+      "compute_s": 0.0,
+      "total_s": 0.002322917018318549,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "spectra",
+      "retrieval_s": 0.003977040993049741,
+      "compute_s": 0.0,
+      "total_s": 0.003977040993049741,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "overview",
+      "retrieval_s": 0.003098625020356849,
+      "compute_s": 0.0,
+      "total_s": 0.003098625020356849,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 3,
+      "operation": "sam",
+      "retrieval_s": 0.005602833000011742,
+      "compute_s": 0.001092082995455712,
+      "total_s": 0.006694915995467454,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "spectra",
+      "retrieval_s": 0.004001416004030034,
+      "compute_s": 0.0,
+      "total_s": 0.004001416004030034,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "region",
+      "retrieval_s": 0.002197082998463884,
+      "compute_s": 0.0,
+      "total_s": 0.002197082998463884,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "sam",
+      "retrieval_s": 0.005541082995478064,
+      "compute_s": 0.0011277919984422624,
+      "total_s": 0.006668874993920326,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "overview",
+      "retrieval_s": 0.0030302499944809824,
+      "compute_s": 0.0,
+      "total_s": 0.0030302499944809824,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "plane",
+      "retrieval_s": 0.005962249997537583,
+      "compute_s": 0.0,
+      "total_s": 0.005962249997537583,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 4,
+      "operation": "scroll",
+      "retrieval_s": 0.02383316701161675,
+      "compute_s": 0.0,
+      "total_s": 0.02383316701161675,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "plane",
+      "retrieval_s": 0.006055042002117261,
+      "compute_s": 0.0,
+      "total_s": 0.006055042002117261,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "spectra",
+      "retrieval_s": 0.00394475000211969,
+      "compute_s": 0.0,
+      "total_s": 0.00394475000211969,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "sam",
+      "retrieval_s": 0.00582012499216944,
+      "compute_s": 0.0011237089929636568,
+      "total_s": 0.006943833985133097,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "region",
+      "retrieval_s": 0.002188332990044728,
+      "compute_s": 0.0,
+      "total_s": 0.002188332990044728,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "scroll",
+      "retrieval_s": 0.023755208996590227,
+      "compute_s": 0.0,
+      "total_s": 0.023755208996590227,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 5,
+      "operation": "overview",
+      "retrieval_s": 0.002934666001237929,
+      "compute_s": 0.0,
+      "total_s": 0.002934666001237929,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "sam",
+      "retrieval_s": 0.005505624983925372,
+      "compute_s": 0.0011175420077051967,
+      "total_s": 0.006623166991630569,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "scroll",
+      "retrieval_s": 0.024033207999309525,
+      "compute_s": 0.0,
+      "total_s": 0.024033207999309525,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "region",
+      "retrieval_s": 0.002265874994918704,
+      "compute_s": 0.0,
+      "total_s": 0.002265874994918704,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "plane",
+      "retrieval_s": 0.0058750830066856,
+      "compute_s": 0.0,
+      "total_s": 0.0058750830066856,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "overview",
+      "retrieval_s": 0.002995208982611075,
+      "compute_s": 0.0,
+      "total_s": 0.002995208982611075,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 6,
+      "operation": "spectra",
+      "retrieval_s": 0.003894624998793006,
+      "compute_s": 0.0,
+      "total_s": 0.003894624998793006,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "sam",
+      "retrieval_s": 0.00540125000406988,
+      "compute_s": 0.001093832979677245,
+      "total_s": 0.006495082983747125,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "overview",
+      "retrieval_s": 0.002980624994961545,
+      "compute_s": 0.0,
+      "total_s": 0.002980624994961545,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "region",
+      "retrieval_s": 0.002307416987605393,
+      "compute_s": 0.0,
+      "total_s": 0.002307416987605393,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "scroll",
+      "retrieval_s": 0.02422225000918843,
+      "compute_s": 0.0,
+      "total_s": 0.02422225000918843,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "plane",
+      "retrieval_s": 0.0059234159998595715,
+      "compute_s": 0.0,
+      "total_s": 0.0059234159998595715,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 7,
+      "operation": "spectra",
+      "retrieval_s": 0.0039182089967653155,
+      "compute_s": 0.0,
+      "total_s": 0.0039182089967653155,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "overview",
+      "retrieval_s": 0.0027828750025946647,
+      "compute_s": 0.0,
+      "total_s": 0.0027828750025946647,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "scroll",
+      "retrieval_s": 0.023732166999252513,
+      "compute_s": 0.0,
+      "total_s": 0.023732166999252513,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "region",
+      "retrieval_s": 0.0022429169912356883,
+      "compute_s": 0.0,
+      "total_s": 0.0022429169912356883,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "plane",
+      "retrieval_s": 0.0061612910067196935,
+      "compute_s": 0.0,
+      "total_s": 0.0061612910067196935,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "sam",
+      "retrieval_s": 0.006857041997136548,
+      "compute_s": 0.0012815409863833338,
+      "total_s": 0.008138582983519882,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 8,
+      "operation": "spectra",
+      "retrieval_s": 0.004768792015966028,
+      "compute_s": 0.0,
+      "total_s": 0.004768792015966028,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "spectra",
+      "retrieval_s": 0.00473466599942185,
+      "compute_s": 0.0,
+      "total_s": 0.00473466599942185,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "sam",
+      "retrieval_s": 0.006863375019747764,
+      "compute_s": 0.001272291992790997,
+      "total_s": 0.008135667012538761,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "scroll",
+      "retrieval_s": 0.02843504198244773,
+      "compute_s": 0.0,
+      "total_s": 0.02843504198244773,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "plane",
+      "retrieval_s": 0.006990666995989159,
+      "compute_s": 0.0,
+      "total_s": 0.006990666995989159,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "overview",
+      "retrieval_s": 0.0035853750014211982,
+      "compute_s": 0.0,
+      "total_s": 0.0035853750014211982,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 9,
+      "operation": "region",
+      "retrieval_s": 0.0025435419811401516,
+      "compute_s": 0.0,
+      "total_s": 0.0025435419811401516,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "sam",
+      "retrieval_s": 0.006838041997980326,
+      "compute_s": 0.0012656670005526394,
+      "total_s": 0.008103708998532966,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "spectra",
+      "retrieval_s": 0.004583875008393079,
+      "compute_s": 0.0,
+      "total_s": 0.004583875008393079,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "overview",
+      "retrieval_s": 0.003409750002902001,
+      "compute_s": 0.0,
+      "total_s": 0.003409750002902001,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "plane",
+      "retrieval_s": 0.007115874992450699,
+      "compute_s": 0.0,
+      "total_s": 0.007115874992450699,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "region",
+      "retrieval_s": 0.002559749991632998,
+      "compute_s": 0.0,
+      "total_s": 0.002559749991632998,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 10,
+      "operation": "scroll",
+      "retrieval_s": 0.028078999981516972,
+      "compute_s": 0.0,
+      "total_s": 0.028078999981516972,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "region",
+      "retrieval_s": 0.0025697500095702708,
+      "compute_s": 0.0,
+      "total_s": 0.0025697500095702708,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "overview",
+      "retrieval_s": 0.0034776249958667904,
+      "compute_s": 0.0,
+      "total_s": 0.0034776249958667904,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "sam",
+      "retrieval_s": 0.006670750008197501,
+      "compute_s": 0.001182791980681941,
+      "total_s": 0.007853541988879442,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "plane",
+      "retrieval_s": 0.0059013749996665865,
+      "compute_s": 0.0,
+      "total_s": 0.0059013749996665865,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "spectra",
+      "retrieval_s": 0.004063833999680355,
+      "compute_s": 0.0,
+      "total_s": 0.004063833999680355,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 11,
+      "operation": "scroll",
+      "retrieval_s": 0.024700625013792887,
+      "compute_s": 0.0,
+      "total_s": 0.024700625013792887,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "sam",
+      "retrieval_s": 0.005530875001568347,
+      "compute_s": 0.0011008750007022172,
+      "total_s": 0.0066317500022705644,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "overview",
+      "retrieval_s": 0.00295183397247456,
+      "compute_s": 0.0,
+      "total_s": 0.00295183397247456,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "plane",
+      "retrieval_s": 0.006359291990520433,
+      "compute_s": 0.0,
+      "total_s": 0.006359291990520433,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "spectra",
+      "retrieval_s": 0.004086915985681117,
+      "compute_s": 0.0,
+      "total_s": 0.004086915985681117,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "scroll",
+      "retrieval_s": 0.02401279198238626,
+      "compute_s": 0.0,
+      "total_s": 0.02401279198238626,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 12,
+      "operation": "region",
+      "retrieval_s": 0.002148958999896422,
+      "compute_s": 0.0,
+      "total_s": 0.002148958999896422,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "plane",
+      "retrieval_s": 0.0057344589731656015,
+      "compute_s": 0.0,
+      "total_s": 0.0057344589731656015,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "spectra",
+      "retrieval_s": 0.003977708984166384,
+      "compute_s": 0.0,
+      "total_s": 0.003977708984166384,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "sam",
+      "retrieval_s": 0.00563149998197332,
+      "compute_s": 0.0011241250031162053,
+      "total_s": 0.006755624985089526,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "region",
+      "retrieval_s": 0.0023319169995374978,
+      "compute_s": 0.0,
+      "total_s": 0.0023319169995374978,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "overview",
+      "retrieval_s": 0.0030275830067694187,
+      "compute_s": 0.0,
+      "total_s": 0.0030275830067694187,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 13,
+      "operation": "scroll",
+      "retrieval_s": 0.024183458997868,
+      "compute_s": 0.0,
+      "total_s": 0.024183458997868,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "plane",
+      "retrieval_s": 0.006176082999445498,
+      "compute_s": 0.0,
+      "total_s": 0.006176082999445498,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "overview",
+      "retrieval_s": 0.002882417000364512,
+      "compute_s": 0.0,
+      "total_s": 0.002882417000364512,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "spectra",
+      "retrieval_s": 0.004010207980172709,
+      "compute_s": 0.0,
+      "total_s": 0.004010207980172709,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "region",
+      "retrieval_s": 0.0021926249901298434,
+      "compute_s": 0.0,
+      "total_s": 0.0021926249901298434,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "scroll",
+      "retrieval_s": 0.024335165973752737,
+      "compute_s": 0.0,
+      "total_s": 0.024335165973752737,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 14,
+      "operation": "sam",
+      "retrieval_s": 0.005460374988615513,
+      "compute_s": 0.0011385830002836883,
+      "total_s": 0.006598957988899201,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "overview",
+      "retrieval_s": 0.0030489169876091182,
+      "compute_s": 0.0,
+      "total_s": 0.0030489169876091182,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "region",
+      "retrieval_s": 0.0022053749999031425,
+      "compute_s": 0.0,
+      "total_s": 0.0022053749999031425,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "scroll",
+      "retrieval_s": 0.024153874983312562,
+      "compute_s": 0.0,
+      "total_s": 0.024153874983312562,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "spectra",
+      "retrieval_s": 0.003942250012187287,
+      "compute_s": 0.0,
+      "total_s": 0.003942250012187287,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "plane",
+      "retrieval_s": 0.005898333009099588,
+      "compute_s": 0.0,
+      "total_s": 0.005898333009099588,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 15,
+      "operation": "sam",
+      "retrieval_s": 0.005455874983454123,
+      "compute_s": 0.0011127080069854856,
+      "total_s": 0.006568582990439609,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "plane",
+      "retrieval_s": 0.005866792023880407,
+      "compute_s": 0.0,
+      "total_s": 0.005866792023880407,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "overview",
+      "retrieval_s": 0.002967208012705669,
+      "compute_s": 0.0,
+      "total_s": 0.002967208012705669,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "spectra",
+      "retrieval_s": 0.0040089999965857714,
+      "compute_s": 0.0,
+      "total_s": 0.0040089999965857714,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "sam",
+      "retrieval_s": 0.005555124982492998,
+      "compute_s": 0.0011072499910369515,
+      "total_s": 0.00666237497352995,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "region",
+      "retrieval_s": 0.002351750008529052,
+      "compute_s": 0.0,
+      "total_s": 0.002351750008529052,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 16,
+      "operation": "scroll",
+      "retrieval_s": 0.023855209001339972,
+      "compute_s": 0.0,
+      "total_s": 0.023855209001339972,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "plane",
+      "retrieval_s": 0.006167916988488287,
+      "compute_s": 0.0,
+      "total_s": 0.006167916988488287,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "scroll",
+      "retrieval_s": 0.024136457999702543,
+      "compute_s": 0.0,
+      "total_s": 0.024136457999702543,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "region",
+      "retrieval_s": 0.0021598750026896596,
+      "compute_s": 0.0,
+      "total_s": 0.0021598750026896596,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "overview",
+      "retrieval_s": 0.002998875017510727,
+      "compute_s": 0.0,
+      "total_s": 0.002998875017510727,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "spectra",
+      "retrieval_s": 0.0039703329966869205,
+      "compute_s": 0.0,
+      "total_s": 0.0039703329966869205,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 17,
+      "operation": "sam",
+      "retrieval_s": 0.005482124979607761,
+      "compute_s": 0.0010992090101353824,
+      "total_s": 0.006581333989743143,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "region",
+      "retrieval_s": 0.0022510840208269656,
+      "compute_s": 0.0,
+      "total_s": 0.0022510840208269656,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "plane",
+      "retrieval_s": 0.006289583980105817,
+      "compute_s": 0.0,
+      "total_s": 0.006289583980105817,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "spectra",
+      "retrieval_s": 0.004029832984087989,
+      "compute_s": 0.0,
+      "total_s": 0.004029832984087989,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "sam",
+      "retrieval_s": 0.005406334006693214,
+      "compute_s": 0.0011006660060957074,
+      "total_s": 0.006507000012788922,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "scroll",
+      "retrieval_s": 0.024319666990777478,
+      "compute_s": 0.0,
+      "total_s": 0.024319666990777478,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 18,
+      "operation": "overview",
+      "retrieval_s": 0.0030077090195845813,
+      "compute_s": 0.0,
+      "total_s": 0.0030077090195845813,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "scroll",
+      "retrieval_s": 0.02514704200439155,
+      "compute_s": 0.0,
+      "total_s": 0.02514704200439155,
+      "output_sha256": "e5b6a3ee21191f738d5c7b4f675236c0cab35126112b2e49789f6c5336a1e1bf"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "spectra",
+      "retrieval_s": 0.004221667011734098,
+      "compute_s": 0.0,
+      "total_s": 0.004221667011734098,
+      "output_sha256": "8e91577595fb0e0578245b33bb869c6daf3ec29afb44057397e4795147b5b758"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "region",
+      "retrieval_s": 0.002141958975698799,
+      "compute_s": 0.0,
+      "total_s": 0.002141958975698799,
+      "output_sha256": "fc9178869897b588110be060c68f466358a5e141b339702f5fc5f910749dfda9"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "sam",
+      "retrieval_s": 0.005913832981605083,
+      "compute_s": 0.0011462500260677189,
+      "total_s": 0.007060083007672802,
+      "output_sha256": "455f798cf3434eca5b4af5c99a88046529c2996ea3c16c8ccb04eaa99b7acb96"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "plane",
+      "retrieval_s": 0.005856792005943134,
+      "compute_s": 0.0,
+      "total_s": 0.005856792005943134,
+      "output_sha256": "477ab1a861493a514e4401bb6b2cf336b34f0c5961d1e6643302f7d892f3a32c"
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "block": 19,
+      "operation": "overview",
+      "retrieval_s": 0.0030385830032173544,
+      "compute_s": 0.0,
+      "total_s": 0.0030385830032173544,
+      "output_sha256": "458706e5e9629d9d4a7350f325546e3a201fd93235afb8a78f9edc25245a0cef"
+    }
+  ]
+}
