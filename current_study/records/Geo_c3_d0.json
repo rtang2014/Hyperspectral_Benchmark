@@ -1,0 +1,1219 @@
+{
+  "dataset": "Geo",
+  "configuration": {
+    "id": "c3_d0",
+    "layout": 3,
+    "depth": 0,
+    "chunks": [
+      32,
+      32,
+      64
+    ]
+  },
+  "build_s": 0.04859158399631269,
+  "stored_bytes": 2365842,
+  "peak_rss_bytes": 183943168,
+  "full_equality_values": 2097152,
+  "rows": [
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "sam",
+      "retrieval_s": 0.008990833011921495,
+      "compute_s": 0.0020187919726595283,
+      "total_s": 0.011009624984581023,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "plane",
+      "retrieval_s": 0.008758208015933633,
+      "compute_s": 0.0,
+      "total_s": 0.008758208015933633,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "overview",
+      "retrieval_s": 0.004489916987949982,
+      "compute_s": 0.0,
+      "total_s": 0.004489916987949982,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "region",
+      "retrieval_s": 0.004204875003779307,
+      "compute_s": 0.0,
+      "total_s": 0.004204875003779307,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "scroll",
+      "retrieval_s": 0.0314204579917714,
+      "compute_s": 0.0,
+      "total_s": 0.0314204579917714,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 0,
+      "operation": "spectra",
+      "retrieval_s": 0.004711042012786493,
+      "compute_s": 0.0,
+      "total_s": 0.004711042012786493,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "region",
+      "retrieval_s": 0.0035919580259360373,
+      "compute_s": 0.0,
+      "total_s": 0.0035919580259360373,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "overview",
+      "retrieval_s": 0.0037616670015268028,
+      "compute_s": 0.0,
+      "total_s": 0.0037616670015268028,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "plane",
+      "retrieval_s": 0.007393541018245742,
+      "compute_s": 0.0,
+      "total_s": 0.007393541018245742,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "sam",
+      "retrieval_s": 0.007662707997951657,
+      "compute_s": 0.001963165996130556,
+      "total_s": 0.009625873994082212,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "scroll",
+      "retrieval_s": 0.031092457997146994,
+      "compute_s": 0.0,
+      "total_s": 0.031092457997146994,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 1,
+      "operation": "spectra",
+      "retrieval_s": 0.004885125003056601,
+      "compute_s": 0.0,
+      "total_s": 0.004885125003056601,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "scroll",
+      "retrieval_s": 0.029573541978606954,
+      "compute_s": 0.0,
+      "total_s": 0.029573541978606954,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "plane",
+      "retrieval_s": 0.008666542009450495,
+      "compute_s": 0.0,
+      "total_s": 0.008666542009450495,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "region",
+      "retrieval_s": 0.003709500015247613,
+      "compute_s": 0.0,
+      "total_s": 0.003709500015247613,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "spectra",
+      "retrieval_s": 0.005416958010755479,
+      "compute_s": 0.0,
+      "total_s": 0.005416958010755479,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "sam",
+      "retrieval_s": 0.008262082992587239,
+      "compute_s": 0.0024097500136122108,
+      "total_s": 0.01067183300619945,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 2,
+      "operation": "overview",
+      "retrieval_s": 0.0036399590026121587,
+      "compute_s": 0.0,
+      "total_s": 0.0036399590026121587,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "scroll",
+      "retrieval_s": 0.03000175001216121,
+      "compute_s": 0.0,
+      "total_s": 0.03000175001216121,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "plane",
+      "retrieval_s": 0.007329042011406273,
+      "compute_s": 0.0,
+      "total_s": 0.007329042011406273,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "region",
+      "retrieval_s": 0.003658791014458984,
+      "compute_s": 0.0,
+      "total_s": 0.003658791014458984,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "spectra",
+      "retrieval_s": 0.00481187499826774,
+      "compute_s": 0.0,
+      "total_s": 0.00481187499826774,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "overview",
+      "retrieval_s": 0.003558833006536588,
+      "compute_s": 0.0,
+      "total_s": 0.003558833006536588,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 3,
+      "operation": "sam",
+      "retrieval_s": 0.007596458977786824,
+      "compute_s": 0.0017185840115416795,
+      "total_s": 0.009315042989328504,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "spectra",
+      "retrieval_s": 0.004853417020058259,
+      "compute_s": 0.0,
+      "total_s": 0.004853417020058259,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "region",
+      "retrieval_s": 0.003594916022848338,
+      "compute_s": 0.0,
+      "total_s": 0.003594916022848338,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "sam",
+      "retrieval_s": 0.007928708015242592,
+      "compute_s": 0.0017082499980460852,
+      "total_s": 0.009636958013288677,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "overview",
+      "retrieval_s": 0.003653709019999951,
+      "compute_s": 0.0,
+      "total_s": 0.003653709019999951,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "plane",
+      "retrieval_s": 0.0071233329945243895,
+      "compute_s": 0.0,
+      "total_s": 0.0071233329945243895,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 4,
+      "operation": "scroll",
+      "retrieval_s": 0.029535707988543436,
+      "compute_s": 0.0,
+      "total_s": 0.029535707988543436,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "plane",
+      "retrieval_s": 0.007423625007504597,
+      "compute_s": 0.0,
+      "total_s": 0.007423625007504597,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "spectra",
+      "retrieval_s": 0.004850041994359344,
+      "compute_s": 0.0,
+      "total_s": 0.004850041994359344,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "sam",
+      "retrieval_s": 0.0076522080053109676,
+      "compute_s": 0.00171237500035204,
+      "total_s": 0.009364583005663007,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "region",
+      "retrieval_s": 0.003619416995206848,
+      "compute_s": 0.0,
+      "total_s": 0.003619416995206848,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "scroll",
+      "retrieval_s": 0.029378125007497147,
+      "compute_s": 0.0,
+      "total_s": 0.029378125007497147,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 5,
+      "operation": "overview",
+      "retrieval_s": 0.0037301670236047357,
+      "compute_s": 0.0,
+      "total_s": 0.0037301670236047357,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "sam",
+      "retrieval_s": 0.007462040986865759,
+      "compute_s": 0.00174245800008066,
+      "total_s": 0.009204498986946419,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "scroll",
+      "retrieval_s": 0.02974291701684706,
+      "compute_s": 0.0,
+      "total_s": 0.02974291701684706,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "region",
+      "retrieval_s": 0.0037042080075480044,
+      "compute_s": 0.0,
+      "total_s": 0.0037042080075480044,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "plane",
+      "retrieval_s": 0.007349999999860302,
+      "compute_s": 0.0,
+      "total_s": 0.007349999999860302,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "overview",
+      "retrieval_s": 0.003675999992992729,
+      "compute_s": 0.0,
+      "total_s": 0.003675999992992729,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 6,
+      "operation": "spectra",
+      "retrieval_s": 0.00480870800674893,
+      "compute_s": 0.0,
+      "total_s": 0.00480870800674893,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "sam",
+      "retrieval_s": 0.007954625005368143,
+      "compute_s": 0.0017279160092584789,
+      "total_s": 0.009682541014626622,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "overview",
+      "retrieval_s": 0.0036914579977747053,
+      "compute_s": 0.0,
+      "total_s": 0.0036914579977747053,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "region",
+      "retrieval_s": 0.003523999999742955,
+      "compute_s": 0.0,
+      "total_s": 0.003523999999742955,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "scroll",
+      "retrieval_s": 0.029410833987640217,
+      "compute_s": 0.0,
+      "total_s": 0.029410833987640217,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "plane",
+      "retrieval_s": 0.007178291998570785,
+      "compute_s": 0.0,
+      "total_s": 0.007178291998570785,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 7,
+      "operation": "spectra",
+      "retrieval_s": 0.005000832985388115,
+      "compute_s": 0.0,
+      "total_s": 0.005000832985388115,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "overview",
+      "retrieval_s": 0.003741541993804276,
+      "compute_s": 0.0,
+      "total_s": 0.003741541993804276,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "scroll",
+      "retrieval_s": 0.029470041976310313,
+      "compute_s": 0.0,
+      "total_s": 0.029470041976310313,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "region",
+      "retrieval_s": 0.003608041995903477,
+      "compute_s": 0.0,
+      "total_s": 0.003608041995903477,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "plane",
+      "retrieval_s": 0.007387374993413687,
+      "compute_s": 0.0,
+      "total_s": 0.007387374993413687,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "sam",
+      "retrieval_s": 0.007459167012711987,
+      "compute_s": 0.001724375004414469,
+      "total_s": 0.009183542017126456,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 8,
+      "operation": "spectra",
+      "retrieval_s": 0.00475729099707678,
+      "compute_s": 0.0,
+      "total_s": 0.00475729099707678,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "spectra",
+      "retrieval_s": 0.00487000000430271,
+      "compute_s": 0.0,
+      "total_s": 0.00487000000430271,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "sam",
+      "retrieval_s": 0.007228542002849281,
+      "compute_s": 0.001703042013105005,
+      "total_s": 0.008931584015954286,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "scroll",
+      "retrieval_s": 0.02959962497698143,
+      "compute_s": 0.0,
+      "total_s": 0.02959962497698143,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "plane",
+      "retrieval_s": 0.007251208007801324,
+      "compute_s": 0.0,
+      "total_s": 0.007251208007801324,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "overview",
+      "retrieval_s": 0.0034909590031020343,
+      "compute_s": 0.0,
+      "total_s": 0.0034909590031020343,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 9,
+      "operation": "region",
+      "retrieval_s": 0.003485499997623265,
+      "compute_s": 0.0,
+      "total_s": 0.003485499997623265,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "sam",
+      "retrieval_s": 0.007672332983929664,
+      "compute_s": 0.0017216669803019613,
+      "total_s": 0.009393999964231625,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "spectra",
+      "retrieval_s": 0.004819665977265686,
+      "compute_s": 0.0,
+      "total_s": 0.004819665977265686,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "overview",
+      "retrieval_s": 0.0037027499929536134,
+      "compute_s": 0.0,
+      "total_s": 0.0037027499929536134,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "plane",
+      "retrieval_s": 0.007374792010523379,
+      "compute_s": 0.0,
+      "total_s": 0.007374792010523379,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "region",
+      "retrieval_s": 0.003669583995360881,
+      "compute_s": 0.0,
+      "total_s": 0.003669583995360881,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 10,
+      "operation": "scroll",
+      "retrieval_s": 0.02955187499173917,
+      "compute_s": 0.0,
+      "total_s": 0.02955187499173917,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "region",
+      "retrieval_s": 0.00369579199468717,
+      "compute_s": 0.0,
+      "total_s": 0.00369579199468717,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "overview",
+      "retrieval_s": 0.003610792016843334,
+      "compute_s": 0.0,
+      "total_s": 0.003610792016843334,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "sam",
+      "retrieval_s": 0.0073554160189814866,
+      "compute_s": 0.001696875027846545,
+      "total_s": 0.009052291046828032,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "plane",
+      "retrieval_s": 0.007091292005497962,
+      "compute_s": 0.0,
+      "total_s": 0.007091292005497962,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "spectra",
+      "retrieval_s": 0.004878374980762601,
+      "compute_s": 0.0,
+      "total_s": 0.004878374980762601,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 11,
+      "operation": "scroll",
+      "retrieval_s": 0.029299416026333347,
+      "compute_s": 0.0,
+      "total_s": 0.029299416026333347,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "sam",
+      "retrieval_s": 0.007535875018220395,
+      "compute_s": 0.0017581249994691461,
+      "total_s": 0.009294000017689541,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "overview",
+      "retrieval_s": 0.0036449169856496155,
+      "compute_s": 0.0,
+      "total_s": 0.0036449169856496155,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "plane",
+      "retrieval_s": 0.00733379099983722,
+      "compute_s": 0.0,
+      "total_s": 0.00733379099983722,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "spectra",
+      "retrieval_s": 0.004874999984167516,
+      "compute_s": 0.0,
+      "total_s": 0.004874999984167516,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "scroll",
+      "retrieval_s": 0.029415791999781504,
+      "compute_s": 0.0,
+      "total_s": 0.029415791999781504,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 12,
+      "operation": "region",
+      "retrieval_s": 0.0036473750078585,
+      "compute_s": 0.0,
+      "total_s": 0.0036473750078585,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "plane",
+      "retrieval_s": 0.0075844159873668104,
+      "compute_s": 0.0,
+      "total_s": 0.0075844159873668104,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "spectra",
+      "retrieval_s": 0.004773208987899125,
+      "compute_s": 0.0,
+      "total_s": 0.004773208987899125,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "sam",
+      "retrieval_s": 0.007761415996355936,
+      "compute_s": 0.001915040978929028,
+      "total_s": 0.009676456975284964,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "region",
+      "retrieval_s": 0.0037657920038327575,
+      "compute_s": 0.0,
+      "total_s": 0.0037657920038327575,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "overview",
+      "retrieval_s": 0.0036360840022098273,
+      "compute_s": 0.0,
+      "total_s": 0.0036360840022098273,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 13,
+      "operation": "scroll",
+      "retrieval_s": 0.029168334003770724,
+      "compute_s": 0.0,
+      "total_s": 0.029168334003770724,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "plane",
+      "retrieval_s": 0.007063208002364263,
+      "compute_s": 0.0,
+      "total_s": 0.007063208002364263,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "overview",
+      "retrieval_s": 0.0036165000055916607,
+      "compute_s": 0.0,
+      "total_s": 0.0036165000055916607,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "spectra",
+      "retrieval_s": 0.004741707991342992,
+      "compute_s": 0.0,
+      "total_s": 0.004741707991342992,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "region",
+      "retrieval_s": 0.003606457990827039,
+      "compute_s": 0.0,
+      "total_s": 0.003606457990827039,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "scroll",
+      "retrieval_s": 0.029383416986092925,
+      "compute_s": 0.0,
+      "total_s": 0.029383416986092925,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 14,
+      "operation": "sam",
+      "retrieval_s": 0.007781207998050377,
+      "compute_s": 0.0017356669995933771,
+      "total_s": 0.009516874997643754,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "overview",
+      "retrieval_s": 0.003685917006805539,
+      "compute_s": 0.0,
+      "total_s": 0.003685917006805539,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "region",
+      "retrieval_s": 0.0039011250191833824,
+      "compute_s": 0.0,
+      "total_s": 0.0039011250191833824,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "scroll",
+      "retrieval_s": 0.030671041982714087,
+      "compute_s": 0.0,
+      "total_s": 0.030671041982714087,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "spectra",
+      "retrieval_s": 0.004809542006114498,
+      "compute_s": 0.0,
+      "total_s": 0.004809542006114498,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "plane",
+      "retrieval_s": 0.007371707994025201,
+      "compute_s": 0.0,
+      "total_s": 0.007371707994025201,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 15,
+      "operation": "sam",
+      "retrieval_s": 0.017954832990653813,
+      "compute_s": 0.001828333013691008,
+      "total_s": 0.01978316600434482,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "plane",
+      "retrieval_s": 0.007266041997354478,
+      "compute_s": 0.0,
+      "total_s": 0.007266041997354478,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "overview",
+      "retrieval_s": 0.0037644580006599426,
+      "compute_s": 0.0,
+      "total_s": 0.0037644580006599426,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "spectra",
+      "retrieval_s": 0.004896583006484434,
+      "compute_s": 0.0,
+      "total_s": 0.004896583006484434,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "sam",
+      "retrieval_s": 0.00733320799190551,
+      "compute_s": 0.0016950830176938325,
+      "total_s": 0.009028291009599343,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "region",
+      "retrieval_s": 0.00394550000783056,
+      "compute_s": 0.0,
+      "total_s": 0.00394550000783056,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 16,
+      "operation": "scroll",
+      "retrieval_s": 0.03006308400654234,
+      "compute_s": 0.0,
+      "total_s": 0.03006308400654234,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "plane",
+      "retrieval_s": 0.007258917001308873,
+      "compute_s": 0.0,
+      "total_s": 0.007258917001308873,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "scroll",
+      "retrieval_s": 0.029705166001804173,
+      "compute_s": 0.0,
+      "total_s": 0.029705166001804173,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "region",
+      "retrieval_s": 0.00365558301564306,
+      "compute_s": 0.0,
+      "total_s": 0.00365558301564306,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "overview",
+      "retrieval_s": 0.003959333000238985,
+      "compute_s": 0.0,
+      "total_s": 0.003959333000238985,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "spectra",
+      "retrieval_s": 0.004830124991713092,
+      "compute_s": 0.0,
+      "total_s": 0.004830124991713092,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 17,
+      "operation": "sam",
+      "retrieval_s": 0.007902959012426436,
+      "compute_s": 0.001708791998680681,
+      "total_s": 0.009611751011107117,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "region",
+      "retrieval_s": 0.003733499994268641,
+      "compute_s": 0.0,
+      "total_s": 0.003733499994268641,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "plane",
+      "retrieval_s": 0.007448999996995553,
+      "compute_s": 0.0,
+      "total_s": 0.007448999996995553,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "spectra",
+      "retrieval_s": 0.004809125006431714,
+      "compute_s": 0.0,
+      "total_s": 0.004809125006431714,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "sam",
+      "retrieval_s": 0.007546375010861084,
+      "compute_s": 0.0016973750025499612,
+      "total_s": 0.009243750013411045,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "scroll",
+      "retrieval_s": 0.02929316699737683,
+      "compute_s": 0.0,
+      "total_s": 0.02929316699737683,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 18,
+      "operation": "overview",
+      "retrieval_s": 0.0036896669771522284,
+      "compute_s": 0.0,
+      "total_s": 0.0036896669771522284,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "scroll",
+      "retrieval_s": 0.029055833001621068,
+      "compute_s": 0.0,
+      "total_s": 0.029055833001621068,
+      "output_sha256": "93b3eccca02d645a716495a8a51bcfc84232b70606c4cd474ec8eb65cdf4e0c7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "spectra",
+      "retrieval_s": 0.004770792002091184,
+      "compute_s": 0.0,
+      "total_s": 0.004770792002091184,
+      "output_sha256": "cc67da9bda52be4ca5a4eeebbb7e0da9e4e05e41d0c763bdc6597a4035171a72"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "region",
+      "retrieval_s": 0.003604957979405299,
+      "compute_s": 0.0,
+      "total_s": 0.003604957979405299,
+      "output_sha256": "6c9c5d98f43857dd064290b1a769d8897c4d5a41048b8130201950bc1dd49258"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "sam",
+      "retrieval_s": 0.007569832989247516,
+      "compute_s": 0.0018318750080652535,
+      "total_s": 0.00940170799731277,
+      "output_sha256": "ae19bff7f45f4b50680c808c0db6231013e765e646f77bc66e73a7e17b1a06d7"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "plane",
+      "retrieval_s": 0.007301875011762604,
+      "compute_s": 0.0,
+      "total_s": 0.007301875011762604,
+      "output_sha256": "a3f25cb8cfb9bb7467f444d593e502901d3037a90145ec6147fd91df8d6aaf1d"
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c3_d0",
+      "block": 19,
+      "operation": "overview",
+      "retrieval_s": 0.003626499994425103,
+      "compute_s": 0.0,
+      "total_s": 0.003626499994425103,
+      "output_sha256": "842a2779526ca4ede51a1ebab2862d10436ddf2ba76e7cdbdedd777db62c12e4"
+    }
+  ]
+}
