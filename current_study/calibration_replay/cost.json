@@ -1,0 +1,6 @@
+{
+  "full_calibration_wall_s": 34.983586749993265,
+  "includes": "12 fresh process startups, candidate construction, full value validation, warm reads, timed reads, SAM checks and serialization",
+  "configurations": 12,
+  "excluded": "Original acquisition preprocessing; source-subcube extraction accounted separately"
+}
