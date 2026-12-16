@@ -1,0 +1,194 @@
+{
+  "overview": {
+    "design_rank": 3,
+    "number_of_columns": 4,
+    "condition_number": 7.160825918838893e+19,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        6.37292297039018e-05,
+        5.232109299476255e-05,
+        6.46026214843637e-05,
+        0.0
+      ],
+      [
+        0.00020490570829125116,
+        0.000124600436351295,
+        0.00010086623449469099,
+        0.0
+      ],
+      [
+        0.0014383519507787507,
+        0.00013753668040186346,
+        0.00010893998214819346,
+        0.0
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  },
+  "region": {
+    "design_rank": 3,
+    "number_of_columns": 4,
+    "condition_number": 4.849196999815086e+19,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        5.470380658527827e-05,
+        8.643483636213804e-05,
+        5.8073689654927056e-05,
+        0.0
+      ],
+      [
+        0.00021970253369031889,
+        0.00012559182582743366,
+        0.00010165868177716931,
+        0.0
+      ],
+      [
+        0.0008314609721731571,
+        0.00014139853383397712,
+        0.00012139775020186094,
+        0.0
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  },
+  "plane": {
+    "design_rank": 3,
+    "number_of_columns": 4,
+    "condition_number": 3.7964718896508883e+17,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        0.0,
+        6.254940055441663e-05,
+        7.355173909743644e-05,
+        0.0
+      ],
+      [
+        0.0015003272904626412,
+        9.067106622953568e-05,
+        8.786876931120135e-05,
+        0.0
+      ],
+      [
+        0.0024617314884380903,
+        0.0001306312503640496,
+        0.00010746122403385023,
+        0.0
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  },
+  "scroll": {
+    "design_rank": 3,
+    "number_of_columns": 4,
+    "condition_number": 7.808579988461631e+17,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        0.0,
+        7.606740005921135e-05,
+        8.150589390909513e-05,
+        0.0
+      ],
+      [
+        0.0,
+        0.00010683772107111306,
+        9.670741104377529e-05,
+        0.0017513684377167427
+      ],
+      [
+        0.0,
+        0.0001344986447791719,
+        0.00011355631301543614,
+        0.003722397851745747
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  },
+  "spectra": {
+    "design_rank": 3,
+    "number_of_columns": 4,
+    "condition_number": 3.478417994786464e+18,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        0.0,
+        7.555033977111994e-05,
+        0.0004420074256545047,
+        0.0
+      ],
+      [
+        0.0,
+        7.870036182808194e-05,
+        0.00047765480940343115,
+        0.0
+      ],
+      [
+        0.0,
+        8.368272266604412e-05,
+        0.000500750181634969,
+        0.0
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  },
+  "sam": {
+    "design_rank": 2,
+    "number_of_columns": 4,
+    "condition_number": 1.2975087373288997e+32,
+    "coefficient_order": [
+      "intercept",
+      "chunks",
+      "nominal_decoded_MB",
+      "output_MB"
+    ],
+    "bootstrap_whole_calibration_configuration_percentiles_2_5_50_97_5": [
+      [
+        0.0,
+        0.00010511233702587611,
+        0.00026571308161260935,
+        0.0
+      ],
+      [
+        0.0,
+        0.00010799377924951513,
+        0.0002895471589367461,
+        0.0
+      ],
+      [
+        0.0,
+        0.00011185965934887757,
+        0.00030497776762835265,
+        0.0
+      ]
+    ],
+    "interpretation": "Descriptive resampling of 12 calibration dataset/configuration pairs; correlated geometry and constant per-operation output can make coefficients non-identifiable. Not independent-scene uncertainty."
+  }
+}

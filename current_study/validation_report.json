@@ -1,0 +1,23 @@
+{
+  "paired_validation_outputs": 16200,
+  "configuration_build_controls": 135,
+  "calibration_replay_outputs": 1440,
+  "calibration_configs": 12,
+  "heldout_complete_configurations_per_dataset": 21,
+  "training_datasets": [
+    "Beef",
+    "Canola"
+  ],
+  "heldout_datasets": [
+    "Geo",
+    "IndianPine"
+  ],
+  "geometry_control_is_not_independent_replication": true,
+  "sampled_resource_estimates_are_not_guarantees": true,
+  "SAM_edge_fixture_passed": true,
+  "configuration_and_dataset_split_checks_passed": true,
+  "recommended_limit_violations": 0,
+  "no_feasible_recommendation_cases": 8,
+  "calibration_full_wall_s": 34.983586749993265,
+  "interpretation": "Conditional paired technical-repeat intervals with recommendation and best tested comparator fixed; not independent-scene inference or simultaneous intervals"
+}

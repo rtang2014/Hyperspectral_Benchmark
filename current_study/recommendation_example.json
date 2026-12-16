@@ -1,0 +1,380 @@
+{
+  "recommended": {
+    "configuration": {
+      "id": "c5_d4",
+      "layout": 5,
+      "depth": 4,
+      "chunks": [
+        32,
+        64,
+        64
+      ]
+    },
+    "estimated_storage_bytes": 5639406,
+    "estimated_memory_bytes": 232919040,
+    "predicted_total_s": 61.937062557984575,
+    "predicted_preparation_s": 0.05232304805805362,
+    "predicted_operation_s": 0.006188473950992652
+  },
+  "ranking": [
+    {
+      "configuration": {
+        "id": "c5_d4",
+        "layout": 5,
+        "depth": 4,
+        "chunks": [
+          32,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5639406,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 61.937062557984575,
+      "predicted_preparation_s": 0.05232304805805362,
+      "predicted_operation_s": 0.006188473950992652
+    },
+    {
+      "configuration": {
+        "id": "c5_d2",
+        "layout": 5,
+        "depth": 2,
+        "chunks": [
+          32,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5507819,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 63.04919806406353,
+      "predicted_preparation_s": 0.04528448980029639,
+      "predicted_operation_s": 0.006300391357426324
+    },
+    {
+      "configuration": {
+        "id": "c2_d4",
+        "layout": 2,
+        "depth": 4,
+        "chunks": [
+          8,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5621220,
+      "estimated_memory_bytes": 223481856,
+      "predicted_total_s": 64.37119420097007,
+      "predicted_preparation_s": 0.11240694998138644,
+      "predicted_operation_s": 0.0064258787250988676
+    },
+    {
+      "configuration": {
+        "id": "c2_d2",
+        "layout": 2,
+        "depth": 2,
+        "chunks": [
+          8,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5438280,
+      "estimated_memory_bytes": 223481856,
+      "predicted_total_s": 65.39731234897353,
+      "predicted_preparation_s": 0.08584112359854604,
+      "predicted_operation_s": 0.0065311471225374985
+    },
+    {
+      "configuration": {
+        "id": "c5_d0",
+        "layout": 5,
+        "depth": 0,
+        "chunks": [
+          32,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 4121407,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 65.53236806858764,
+      "predicted_preparation_s": 0.028940796904772415,
+      "predicted_operation_s": 0.006550342727168287
+    },
+    {
+      "configuration": {
+        "id": "c2_d0",
+        "layout": 2,
+        "depth": 0,
+        "chunks": [
+          8,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 3978280,
+      "estimated_memory_bytes": 223481856,
+      "predicted_total_s": 65.97880932456741,
+      "predicted_preparation_s": 0.0424596748375223,
+      "predicted_operation_s": 0.006593634964972989
+    },
+    {
+      "configuration": {
+        "id": "c4_d4",
+        "layout": 4,
+        "depth": 4,
+        "chunks": [
+          32,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 4798405,
+      "estimated_memory_bytes": 226627584,
+      "predicted_total_s": 66.67597267214187,
+      "predicted_preparation_s": 0.05620385802163671,
+      "predicted_operation_s": 0.006661976881412024
+    },
+    {
+      "configuration": {
+        "id": "c3_d4",
+        "layout": 3,
+        "depth": 4,
+        "chunks": [
+          32,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 4779393,
+      "estimated_memory_bytes": 226627584,
+      "predicted_total_s": 71.93763434291071,
+      "predicted_preparation_s": 0.05620385802163671,
+      "predicted_operation_s": 0.0071881430484889075
+    },
+    {
+      "configuration": {
+        "id": "c3_d2",
+        "layout": 3,
+        "depth": 2,
+        "chunks": [
+          32,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 4647806,
+      "estimated_memory_bytes": 226627584,
+      "predicted_total_s": 74.26977205978548,
+      "predicted_preparation_s": 0.049165299763879476,
+      "predicted_operation_s": 0.00742206067600216
+    },
+    {
+      "configuration": {
+        "id": "c8_d4",
+        "layout": 8,
+        "depth": 4,
+        "chunks": [
+          64,
+          64,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5673385,
+      "estimated_memory_bytes": 245501952,
+      "predicted_total_s": 74.70883878772374,
+      "predicted_preparation_s": 0.04230906440416482,
+      "predicted_operation_s": 0.007466652972331957
+    },
+    {
+      "configuration": {
+        "id": "c7_d4",
+        "layout": 7,
+        "depth": 4,
+        "chunks": [
+          64,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 4825519,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 75.8427853922812,
+      "predicted_preparation_s": 0.041683581723497946,
+      "predicted_operation_s": 0.00758011018105577
+    },
+    {
+      "configuration": {
+        "id": "c3_d0",
+        "layout": 3,
+        "depth": 0,
+        "chunks": [
+          32,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 3470506,
+      "estimated_memory_bytes": 226627584,
+      "predicted_total_s": 76.49881768807109,
+      "predicted_preparation_s": 0.028035067943859564,
+      "predicted_operation_s": 0.007647078262012722
+    },
+    {
+      "configuration": {
+        "id": "c1_d4",
+        "layout": 1,
+        "depth": 4,
+        "chunks": [
+          8,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 4936848,
+      "estimated_memory_bytes": 221908992,
+      "predicted_total_s": 77.51358028465116,
+      "predicted_preparation_s": 0.1433255158104693,
+      "predicted_operation_s": 0.0077370254768840685
+    },
+    {
+      "configuration": {
+        "id": "c7_d2",
+        "layout": 7,
+        "depth": 2,
+        "chunks": [
+          64,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 4696654,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 78.25020858462308,
+      "predicted_preparation_s": 0.03789956815325457,
+      "predicted_operation_s": 0.007821230901646983
+    },
+    {
+      "configuration": {
+        "id": "c1_d2",
+        "layout": 1,
+        "depth": 2,
+        "chunks": [
+          8,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 4753908,
+      "estimated_memory_bytes": 221908992,
+      "predicted_total_s": 79.77216753531611,
+      "predicted_preparation_s": 0.1167596894276289,
+      "predicted_operation_s": 0.007965540784588849
+    },
+    {
+      "configuration": {
+        "id": "c1_d0",
+        "layout": 1,
+        "depth": 0,
+        "chunks": [
+          8,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 3445936,
+      "estimated_memory_bytes": 221908992,
+      "predicted_total_s": 80.1848944526187,
+      "predicted_preparation_s": 0.05056653116510937,
+      "predicted_operation_s": 0.00801343279214536
+    },
+    {
+      "configuration": {
+        "id": "c6_d4",
+        "layout": 6,
+        "depth": 4,
+        "chunks": [
+          64,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 4805307,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 80.6016042983815,
+      "predicted_preparation_s": 0.041683581723497946,
+      "predicted_operation_s": 0.0080559920716658
+    },
+    {
+      "configuration": {
+        "id": "c7_d0",
+        "layout": 7,
+        "depth": 0,
+        "chunks": [
+          64,
+          64,
+          32
+        ]
+      },
+      "estimated_storage_bytes": 3493070,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 82.06794944506436,
+      "predicted_preparation_s": 0.024279824073651264,
+      "predicted_operation_s": 0.008204366962099072
+    },
+    {
+      "configuration": {
+        "id": "c6_d2",
+        "layout": 6,
+        "depth": 2,
+        "chunks": [
+          64,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 4676442,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 83.00902749072337,
+      "predicted_preparation_s": 0.03789956815325457,
+      "predicted_operation_s": 0.008297112792257012
+    },
+    {
+      "configuration": {
+        "id": "c0_d4",
+        "layout": 0,
+        "depth": 4,
+        "chunks": [
+          8,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 5112498,
+      "estimated_memory_bytes": 221908992,
+      "predicted_total_s": 85.90937198867704,
+      "predicted_preparation_s": 0.1433255158104693,
+      "predicted_operation_s": 0.008576604647286656
+    },
+    {
+      "configuration": {
+        "id": "c6_d0",
+        "layout": 6,
+        "depth": 0,
+        "chunks": [
+          64,
+          32,
+          64
+        ]
+      },
+      "estimated_storage_bytes": 3494026,
+      "estimated_memory_bytes": 232919040,
+      "predicted_total_s": 87.495759466855,
+      "predicted_preparation_s": 0.024279824073651264,
+      "predicted_operation_s": 0.008747147964278137
+    }
+  ],
+  "estimation_and_selection_s": 0.1289289580017794,
+  "scope": "Local float64 pilot; best predicted member of the declared held-out finite set; estimates may violate measured limits"
+}

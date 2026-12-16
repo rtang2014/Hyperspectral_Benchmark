@@ -1,0 +1,1217 @@
+[
+  {
+    "dataset": "Beef",
+    "configuration": "c6_d4",
+    "estimated_bytes": 5156769,
+    "measured_bytes": 3588599,
+    "absolute_relative_error": 0.43698669034907495,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 209256448
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d2",
+    "estimated_bytes": 4452720,
+    "measured_bytes": 3162785,
+    "absolute_relative_error": 0.4078478303141061,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 193953792
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c1_d0",
+    "estimated_bytes": 3540832,
+    "measured_bytes": 2647048,
+    "absolute_relative_error": 0.3376531139593993,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 176619520
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c7_d4",
+    "estimated_bytes": 4181869,
+    "measured_bytes": 3230958,
+    "absolute_relative_error": 0.29431239898506883,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 205422592
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c0_d0",
+    "estimated_bytes": 3729152,
+    "measured_bytes": 2369691,
+    "absolute_relative_error": 0.5736870334571047,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 169934848
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d0",
+    "estimated_bytes": 18180512,
+    "measured_bytes": 14436176,
+    "absolute_relative_error": 0.25937173389961443,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 213549056
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d2",
+    "estimated_bytes": 5217604,
+    "measured_bytes": 3494490,
+    "absolute_relative_error": 0.4930945574318427,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 201490432
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c7_d2",
+    "estimated_bytes": 4986804,
+    "measured_bytes": 3516880,
+    "absolute_relative_error": 0.4179625122267464,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 197279744
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c3_d0",
+    "estimated_bytes": 3918760,
+    "measured_bytes": 2649059,
+    "absolute_relative_error": 0.4793026504883432,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 184565760
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d4",
+    "estimated_bytes": 5147000,
+    "measured_bytes": 3563641,
+    "absolute_relative_error": 0.44430934541386186,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 202735616
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c3_d2",
+    "estimated_bytes": 4647806,
+    "measured_bytes": 2558770,
+    "absolute_relative_error": 0.8164219527351032,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 166068224
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c6_d4",
+    "estimated_bytes": 24297631,
+    "measured_bytes": 19256394,
+    "absolute_relative_error": 0.2617954846582387,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 203603968
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c1_d0",
+    "estimated_bytes": 18601632,
+    "measured_bytes": 14693496,
+    "absolute_relative_error": 0.26597727320986103,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 172720128
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d0",
+    "estimated_bytes": 3493070,
+    "measured_bytes": 1896024,
+    "absolute_relative_error": 0.8423131774703274,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 171032576
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d2",
+    "estimated_bytes": 23964404,
+    "measured_bytes": 18983945,
+    "absolute_relative_error": 0.26235110773867076,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 201113600
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c0_d4",
+    "estimated_bytes": 5112498,
+    "measured_bytes": 2646636,
+    "absolute_relative_error": 0.9316966896845656,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 156499968
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d0",
+    "estimated_bytes": 3790922,
+    "measured_bytes": 2644041,
+    "absolute_relative_error": 0.43376067163860166,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 193757184
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c0_d0",
+    "estimated_bytes": 18628672,
+    "measured_bytes": 14690406,
+    "absolute_relative_error": 0.26808421768601903,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 172244992
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d0",
+    "estimated_bytes": 2988582,
+    "measured_bytes": 2345114,
+    "absolute_relative_error": 0.27438666094697317,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 196231168
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d2",
+    "estimated_bytes": 5438280,
+    "measured_bytes": 2567842,
+    "absolute_relative_error": 1.117840583649617,
+    "estimated_memory_bytes": 223481856,
+    "observed_lifecycle_peak_bytes": 162168832
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c7_d4",
+    "estimated_bytes": 24305651,
+    "measured_bytes": 19287930,
+    "absolute_relative_error": 0.26014823778394053,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 216252416
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d2",
+    "estimated_bytes": 24066680,
+    "measured_bytes": 19046978,
+    "absolute_relative_error": 0.2635432245472221,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 206176256
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c1_d4",
+    "estimated_bytes": 4936848,
+    "measured_bytes": 2656718,
+    "absolute_relative_error": 0.858250668682186,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 159809536
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d0",
+    "estimated_bytes": 3494026,
+    "measured_bytes": 1893721,
+    "absolute_relative_error": 0.8450584853840666,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 171442176
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d2",
+    "estimated_bytes": 4303824,
+    "measured_bytes": 3116474,
+    "absolute_relative_error": 0.3809914666382585,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 198131712
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c0_d0",
+    "estimated_bytes": 3749632,
+    "measured_bytes": 2670326,
+    "absolute_relative_error": 0.40418510698693716,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 170934272
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d4",
+    "estimated_bytes": 5673385,
+    "measured_bytes": 2603883,
+    "absolute_relative_error": 1.178817174197151,
+    "estimated_memory_bytes": 245501952,
+    "observed_lifecycle_peak_bytes": 178814976
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c7_d4",
+    "estimated_bytes": 4975769,
+    "measured_bytes": 3558643,
+    "absolute_relative_error": 0.39822089487481604,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 198393856
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c1_d0",
+    "estimated_bytes": 3789792,
+    "measured_bytes": 2379585,
+    "absolute_relative_error": 0.5926272858502638,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 172523520
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d2",
+    "estimated_bytes": 4674360,
+    "measured_bytes": 3477565,
+    "absolute_relative_error": 0.34414741349191175,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 196263936
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c6_d4",
+    "estimated_bytes": 4130249,
+    "measured_bytes": 3217248,
+    "absolute_relative_error": 0.28378322093913805,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 201031680
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c6_d2",
+    "estimated_bytes": 5192784,
+    "measured_bytes": 3528099,
+    "absolute_relative_error": 0.4718362494929989,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 196657152
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d4",
+    "estimated_bytes": 5265184,
+    "measured_bytes": 3551467,
+    "absolute_relative_error": 0.4825377794584604,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 195739648
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d0",
+    "estimated_bytes": 3881184,
+    "measured_bytes": 2642470,
+    "absolute_relative_error": 0.4687712632499139,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 181141504
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c3_d4",
+    "estimated_bytes": 4779393,
+    "measured_bytes": 2612960,
+    "absolute_relative_error": 0.8291106637682935,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 166739968
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c6_d2",
+    "estimated_bytes": 23923044,
+    "measured_bytes": 18966622,
+    "absolute_relative_error": 0.261323392220291,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 209960960
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d0",
+    "estimated_bytes": 3472081,
+    "measured_bytes": 1896264,
+    "absolute_relative_error": 0.8310113992566436,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 167329792
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d0",
+    "estimated_bytes": 18353984,
+    "measured_bytes": 14437071,
+    "absolute_relative_error": 0.2713093950982163,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 184926208
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d4",
+    "estimated_bytes": 24343776,
+    "measured_bytes": 19273456,
+    "absolute_relative_error": 0.2630726943834048,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 207732736
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c0_d2",
+    "estimated_bytes": 4929558,
+    "measured_bytes": 2585038,
+    "absolute_relative_error": 0.9069576540074072,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 159793152
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c6_d2",
+    "estimated_bytes": 5055064,
+    "measured_bytes": 3528420,
+    "absolute_relative_error": 0.43267071380391225,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 197853184
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c3_d0",
+    "estimated_bytes": 3287560,
+    "measured_bytes": 2365842,
+    "absolute_relative_error": 0.3895940641851823,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 183943168
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d4",
+    "estimated_bytes": 4543182,
+    "measured_bytes": 3219011,
+    "absolute_relative_error": 0.41135957596914086,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 194281472
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d0",
+    "estimated_bytes": 3941264,
+    "measured_bytes": 2644936,
+    "absolute_relative_error": 0.4901169631325673,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 181092352
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c7_d2",
+    "estimated_bytes": 4098404,
+    "measured_bytes": 3174360,
+    "absolute_relative_error": 0.29109615796570015,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 195330048
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d4",
+    "estimated_bytes": 5322381,
+    "measured_bytes": 3554121,
+    "absolute_relative_error": 0.49752386033002255,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 206684160
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c7_d4",
+    "estimated_bytes": 5086050,
+    "measured_bytes": 3576420,
+    "absolute_relative_error": 0.42210646400590535,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 210403328
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c0_d0",
+    "estimated_bytes": 4066912,
+    "measured_bytes": 2670976,
+    "absolute_relative_error": 0.5226314276129774,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 171130880
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d2",
+    "estimated_bytes": 5040640,
+    "measured_bytes": 3503994,
+    "absolute_relative_error": 0.4385412760409978,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 192184320
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d4",
+    "estimated_bytes": 4394286,
+    "measured_bytes": 3172700,
+    "absolute_relative_error": 0.3850304157342327,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 208306176
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d2",
+    "estimated_bytes": 5544520,
+    "measured_bytes": 2550314,
+    "absolute_relative_error": 1.1740538616029241,
+    "estimated_memory_bytes": 245501952,
+    "observed_lifecycle_peak_bytes": 177995776
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c7_d2",
+    "estimated_bytes": 4874064,
+    "measured_bytes": 3498464,
+    "absolute_relative_error": 0.39320113055329425,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 195919872
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d0",
+    "estimated_bytes": 3632064,
+    "measured_bytes": 2346009,
+    "absolute_relative_error": 0.5481884340597158,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 180715520
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d4",
+    "estimated_bytes": 4779137,
+    "measured_bytes": 3537196,
+    "absolute_relative_error": 0.35110890094866104,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 192135168
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c3_d0",
+    "estimated_bytes": 3722000,
+    "measured_bytes": 2647968,
+    "absolute_relative_error": 0.4056061100436259,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 199507968
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c6_d2",
+    "estimated_bytes": 4046784,
+    "measured_bytes": 3160650,
+    "absolute_relative_error": 0.2803644819894642,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 196116480
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c1_d0",
+    "estimated_bytes": 3832352,
+    "measured_bytes": 2660239,
+    "absolute_relative_error": 0.44060439682299224,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 171802624
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c6_d4",
+    "estimated_bytes": 5292030,
+    "measured_bytes": 3587639,
+    "absolute_relative_error": 0.47507316092839885,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 196984832
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d2",
+    "estimated_bytes": 5158824,
+    "measured_bytes": 3491820,
+    "absolute_relative_error": 0.4774026152550819,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 196952064
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d0",
+    "estimated_bytes": 4121407,
+    "measured_bytes": 1891313,
+    "absolute_relative_error": 1.1791247667625613,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 178176000
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d4",
+    "estimated_bytes": 5621220,
+    "measured_bytes": 2629440,
+    "absolute_relative_error": 1.1378012048192772,
+    "estimated_memory_bytes": 223481856,
+    "observed_lifecycle_peak_bytes": 163168256
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c7_d2",
+    "estimated_bytes": 23931064,
+    "measured_bytes": 18998158,
+    "absolute_relative_error": 0.2596518041380643,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 201195520
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d4",
+    "estimated_bytes": 24446052,
+    "measured_bytes": 19336489,
+    "absolute_relative_error": 0.26424461028059437,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 195870720
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c1_d2",
+    "estimated_bytes": 4753908,
+    "measured_bytes": 2595120,
+    "absolute_relative_error": 0.831864422454453,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 156844032
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c3_d0",
+    "estimated_bytes": 18249280,
+    "measured_bytes": 14419457,
+    "absolute_relative_error": 0.2656010555737293,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 197443584
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d0",
+    "estimated_bytes": 3799332,
+    "measured_bytes": 2641575,
+    "absolute_relative_error": 0.4382828426222992,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 195346432
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d4",
+    "estimated_bytes": 5191901,
+    "measured_bytes": 3559618,
+    "absolute_relative_error": 0.4585556652427311,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 204079104
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c0_d0",
+    "estimated_bytes": 3572086,
+    "measured_bytes": 1897049,
+    "absolute_relative_error": 0.8829698125878668,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 150601728
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d2",
+    "estimated_bytes": 24230032,
+    "measured_bytes": 19036435,
+    "absolute_relative_error": 0.27282403454218185,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 193069056
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d4",
+    "estimated_bytes": 4825519,
+    "measured_bytes": 2609308,
+    "absolute_relative_error": 0.8493481796706254,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 171868160
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d2",
+    "estimated_bytes": 4666818,
+    "measured_bytes": 2564467,
+    "absolute_relative_error": 0.8198003717731599,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 180895744
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c1_d4",
+    "estimated_bytes": 24953208,
+    "measured_bytes": 19594213,
+    "absolute_relative_error": 0.27349886417994945,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 182435840
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c6_d0",
+    "estimated_bytes": 18188648,
+    "measured_bytes": 14419201,
+    "absolute_relative_error": 0.26141857652168105,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 193708032
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d0",
+    "estimated_bytes": 3743520,
+    "measured_bytes": 2642676,
+    "absolute_relative_error": 0.41656411909746033,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 186728448
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c3_d4",
+    "estimated_bytes": 5385040,
+    "measured_bytes": 3574003,
+    "absolute_relative_error": 0.5067250922844777,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 195936256
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c0_d2",
+    "estimated_bytes": 5537056,
+    "measured_bytes": 3555601,
+    "absolute_relative_error": 0.5572770960521161,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 179601408
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d4",
+    "estimated_bytes": 24273513,
+    "measured_bytes": 19274903,
+    "absolute_relative_error": 0.25933256317813896,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 210108416
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c0_d4",
+    "estimated_bytes": 5194268,
+    "measured_bytes": 3227799,
+    "absolute_relative_error": 0.6092290752924826,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 179945472
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c7_d0",
+    "estimated_bytes": 3076208,
+    "measured_bytes": 2376353,
+    "absolute_relative_error": 0.29450801290885653,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 203587584
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d2",
+    "estimated_bytes": 5269632,
+    "measured_bytes": 3505892,
+    "absolute_relative_error": 0.5030788170314431,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 190365696
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c1_d4",
+    "estimated_bytes": 4979768,
+    "measured_bytes": 3585216,
+    "absolute_relative_error": 0.3889729377532623,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180273152
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c3_d2",
+    "estimated_bytes": 4385680,
+    "measured_bytes": 3149581,
+    "absolute_relative_error": 0.3924645849717788,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 194691072
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c6_d0",
+    "estimated_bytes": 3708948,
+    "measured_bytes": 2647712,
+    "absolute_relative_error": 0.4008124750728176,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 190201856
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d4",
+    "estimated_bytes": 5389416,
+    "measured_bytes": 3572750,
+    "absolute_relative_error": 0.5084783430130851,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 190431232
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d0",
+    "estimated_bytes": 3871308,
+    "measured_bytes": 2641703,
+    "absolute_relative_error": 0.4654592132423668,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 187023360
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c1_d2",
+    "estimated_bytes": 5192096,
+    "measured_bytes": 3542601,
+    "absolute_relative_error": 0.46561692948203875,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 179535872
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c6_d0",
+    "estimated_bytes": 3017628,
+    "measured_bytes": 2365586,
+    "absolute_relative_error": 0.27563656531616265,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 192086016
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c3_d2",
+    "estimated_bytes": 5010640,
+    "measured_bytes": 3509926,
+    "absolute_relative_error": 0.4275628602996189,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 192839680
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c1_d4",
+    "estimated_bytes": 5256668,
+    "measured_bytes": 3240387,
+    "absolute_relative_error": 0.6222346281478107,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180174848
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d2",
+    "estimated_bytes": 4868272,
+    "measured_bytes": 3120245,
+    "absolute_relative_error": 0.5602210723837391,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 190300160
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c7_d0",
+    "estimated_bytes": 3572348,
+    "measured_bytes": 2621860,
+    "absolute_relative_error": 0.3625243147994172,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 192282624
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d0",
+    "estimated_bytes": 4120051,
+    "measured_bytes": 1891169,
+    "absolute_relative_error": 1.1785736758586884,
+    "estimated_memory_bytes": 245501952,
+    "observed_lifecycle_peak_bytes": 177258496
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c0_d4",
+    "estimated_bytes": 5277848,
+    "measured_bytes": 3618440,
+    "absolute_relative_error": 0.45859762770696766,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 183730176
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d2",
+    "estimated_bytes": 5071996,
+    "measured_bytes": 3494311,
+    "absolute_relative_error": 0.45150102552405896,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 203210752
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c3_d2",
+    "estimated_bytes": 24067440,
+    "measured_bytes": 19024518,
+    "absolute_relative_error": 0.2650748891509367,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 205996032
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d4",
+    "estimated_bytes": 4805307,
+    "measured_bytes": 2600341,
+    "absolute_relative_error": 0.8479526339045533,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 175128576
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c1_d0",
+    "estimated_bytes": 3445936,
+    "measured_bytes": 1902301,
+    "absolute_relative_error": 0.8114567568434228,
+    "estimated_memory_bytes": 221908992,
+    "observed_lifecycle_peak_bytes": 153223168
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c7_d0",
+    "estimated_bytes": 18196208,
+    "measured_bytes": 14443554,
+    "absolute_relative_error": 0.2598151396809954,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 212008960
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d2",
+    "estimated_bytes": 5507819,
+    "measured_bytes": 2553822,
+    "absolute_relative_error": 1.1566965121296628,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 170622976
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d4",
+    "estimated_bytes": 4067251,
+    "measured_bytes": 3174953,
+    "absolute_relative_error": 0.28104290047758185,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 204275712
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c0_d4",
+    "estimated_bytes": 25000088,
+    "measured_bytes": 19586182,
+    "absolute_relative_error": 0.2764145661466844,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 179011584
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c3_d2",
+    "estimated_bytes": 5278680,
+    "measured_bytes": 3514356,
+    "absolute_relative_error": 0.502033373966667,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 192593920
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c0_d4",
+    "estimated_bytes": 5690120,
+    "measured_bytes": 3622097,
+    "absolute_relative_error": 0.5709463330220036,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180273152
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c7_d0",
+    "estimated_bytes": 3701708,
+    "measured_bytes": 2642420,
+    "absolute_relative_error": 0.400877983060982,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 186925056
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d0",
+    "estimated_bytes": 3918388,
+    "measured_bytes": 2644169,
+    "absolute_relative_error": 0.4818977153124479,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 206946304
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d2",
+    "estimated_bytes": 23898926,
+    "measured_bytes": 18985131,
+    "absolute_relative_error": 0.2588233391700063,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 214745088
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c0_d2",
+    "estimated_bytes": 5060896,
+    "measured_bytes": 3166261,
+    "absolute_relative_error": 0.5983824454143231,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 179273728
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d4",
+    "estimated_bytes": 5413304,
+    "measured_bytes": 3571138,
+    "absolute_relative_error": 0.5158484494298456,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 193773568
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c1_d2",
+    "estimated_bytes": 4836096,
+    "measured_bytes": 3519970,
+    "absolute_relative_error": 0.37390261848822576,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180862976
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d0",
+    "estimated_bytes": 3347800,
+    "measured_bytes": 2376609,
+    "absolute_relative_error": 0.40864567962167947,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 184631296
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c3_d4",
+    "estimated_bytes": 4476142,
+    "measured_bytes": 3205807,
+    "absolute_relative_error": 0.39626059834544003,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 194985984
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d2",
+    "estimated_bytes": 5090196,
+    "measured_bytes": 3499439,
+    "absolute_relative_error": 0.454574861856429,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 204619776
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d0",
+    "estimated_bytes": 18222448,
+    "measured_bytes": 14436304,
+    "absolute_relative_error": 0.2622654662855534,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 192167936
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d4",
+    "estimated_bytes": 24646024,
+    "measured_bytes": 19328548,
+    "absolute_relative_error": 0.27510995652648096,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 191774720
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d2",
+    "estimated_bytes": 4696654,
+    "measured_bytes": 2555739,
+    "absolute_relative_error": 0.8376892163088641,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 172212224
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d4",
+    "estimated_bytes": 4798405,
+    "measured_bytes": 2618657,
+    "absolute_relative_error": 0.8323915656002294,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 177799168
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c1_d2",
+    "estimated_bytes": 24537216,
+    "measured_bytes": 19302100,
+    "absolute_relative_error": 0.2712200226918315,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 182894592
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c3_d0",
+    "estimated_bytes": 3470506,
+    "measured_bytes": 1893961,
+    "absolute_relative_error": 0.8324062639093414,
+    "estimated_memory_bytes": 226627584,
+    "observed_lifecycle_peak_bytes": 173359104
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d4",
+    "estimated_bytes": 5171242,
+    "measured_bytes": 3553851,
+    "absolute_relative_error": 0.45510940104129294,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 206880768
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c3_d4",
+    "estimated_bytes": 24446812,
+    "measured_bytes": 19314029,
+    "absolute_relative_error": 0.26575413136223414,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 197230592
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d2",
+    "estimated_bytes": 4676442,
+    "measured_bytes": 2546772,
+    "absolute_relative_error": 0.8362232661581013,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 176177152
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d0",
+    "estimated_bytes": 18254760,
+    "measured_bytes": 14443810,
+    "absolute_relative_error": 0.2638465889540225,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 189710336
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d0",
+    "estimated_bytes": 3978280,
+    "measured_bytes": 1892176,
+    "absolute_relative_error": 1.1024894090190342,
+    "estimated_memory_bytes": 223481856,
+    "observed_lifecycle_peak_bytes": 161054720
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d4",
+    "estimated_bytes": 5639406,
+    "measured_bytes": 2608012,
+    "absolute_relative_error": 1.1623389769678973,
+    "estimated_memory_bytes": 232919040,
+    "observed_lifecycle_peak_bytes": 177799168
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d2",
+    "estimated_bytes": 3983786,
+    "measured_bytes": 3118355,
+    "absolute_relative_error": 0.27752805565755023,
+    "estimated_memory_bytes": 293601280,
+    "observed_lifecycle_peak_bytes": 207994880
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c0_d2",
+    "estimated_bytes": 24584096,
+    "measured_bytes": 19294069,
+    "absolute_relative_error": 0.2741789199572159,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180649984
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d2",
+    "estimated_bytes": 5236352,
+    "measured_bytes": 3506254,
+    "absolute_relative_error": 0.4934320217531303,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 194658304
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c6_d0",
+    "estimated_bytes": 3836068,
+    "measured_bytes": 2648803,
+    "absolute_relative_error": 0.4482269915882759,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 196902912
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c1_d4",
+    "estimated_bytes": 5345160,
+    "measured_bytes": 3609097,
+    "absolute_relative_error": 0.4810242007903916,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 180371456
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c3_d4",
+    "estimated_bytes": 5115417,
+    "measured_bytes": 3569557,
+    "absolute_relative_error": 0.43306774482099597,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 192561152
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d0",
+    "estimated_bytes": 3493120,
+    "measured_bytes": 2622116,
+    "absolute_relative_error": 0.332175998315864,
+    "estimated_memory_bytes": 274726912,
+    "observed_lifecycle_peak_bytes": 185827328
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c1_d2",
+    "estimated_bytes": 5123296,
+    "measured_bytes": 3178849,
+    "absolute_relative_error": 0.6116827191225503,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 181174272
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d4",
+    "estimated_bytes": 5001644,
+    "measured_bytes": 3181783,
+    "absolute_relative_error": 0.5719626385583177,
+    "estimated_memory_bytes": 271581184,
+    "observed_lifecycle_peak_bytes": 191889408
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c0_d2",
+    "estimated_bytes": 5134176,
+    "measured_bytes": 3553194,
+    "absolute_relative_error": 0.4449467155466321,
+    "estimated_memory_bytes": 270008320,
+    "observed_lifecycle_peak_bytes": 181649408
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d0",
+    "estimated_bytes": 3236448,
+    "measured_bytes": 2345242,
+    "absolute_relative_error": 0.38000598658901724,
+    "estimated_memory_bytes": 281018368,
+    "observed_lifecycle_peak_bytes": 188203008
+  }
+]

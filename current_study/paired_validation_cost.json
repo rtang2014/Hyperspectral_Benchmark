@@ -1,0 +1,7 @@
+{
+  "wall_s": 348.36361025000224,
+  "verified_outputs": 16200,
+  "blocks": 20,
+  "seed": 20261125,
+  "design": "All dataset-configuration-operation calls randomly permuted within each block; immediate identical warm read; hash checks outside timing"
+}
