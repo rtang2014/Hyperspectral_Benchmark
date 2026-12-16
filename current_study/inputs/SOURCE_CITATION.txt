@@ -1,0 +1,4 @@
+Baumgardner, Marion F.; Biehl, Larry L.; Landgrebe, David A. (2015). 220 Band AVIRIS Hyperspectral Image Data Set: June 12, 1992 Indian Pine Test Site 3. Version 1. Purdue University Research Repository. DOI: 10.4231/R7RX991C
+Repository: https://purr.purdue.edu/publications/1947/1
+Source license: CC0 1.0 Universal, as stated by the repository record.
+The TIFF and its exact promoted derivatives are included with the source manifest and checksums. The two arrays are spectral selections from one acquisition.
