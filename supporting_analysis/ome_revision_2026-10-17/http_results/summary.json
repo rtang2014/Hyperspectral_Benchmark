@@ -1,0 +1,282 @@
+{
+  "timed_outputs": 720,
+  "all_hashes_match": true,
+  "cases": {
+    "Beef/overview/open_array": {
+      "median_paired_ratio": 19.51775767218302,
+      "ci95": [
+        18.9619822924459,
+        19.832556855326885
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.003696499508805573,
+          "requests": 8.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 939455.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.07191027101362124,
+          "requests": 64.0,
+          "payload_requests": 64.0,
+          "payload_bytes": 54900180.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Beef/overview/fresh_reader": {
+      "median_paired_ratio": 13.675948476153344,
+      "ci95": [
+        13.19543093962266,
+        13.845897127131588
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.005409020493971184,
+          "requests": 9.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 939455.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.0737268129887525,
+          "requests": 65.0,
+          "payload_requests": 64.0,
+          "payload_bytes": 54900180.0,
+          "metadata_requests": 1.0
+        }
+      }
+    },
+    "Beef/viewport/open_array": {
+      "median_paired_ratio": 3.1279026242655057,
+      "ci95": [
+        3.059822464343439,
+        3.165042021079807
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.003289332991698757,
+          "requests": 4.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1779797.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.010208146006334573,
+          "requests": 8.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 6833914.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Beef/viewport/fresh_reader": {
+      "median_paired_ratio": 2.3294743877272515,
+      "ci95": [
+        2.2498629595386452,
+        2.373015652880558
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.0052504784980556,
+          "requests": 5.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1779797.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.011961604017415084,
+          "requests": 9.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 6833914.0,
+          "metadata_requests": 1.0
+        }
+      }
+    },
+    "Canola/overview/open_array": {
+      "median_paired_ratio": 23.21409602932929,
+      "ci95": [
+        22.317827893637997,
+        24.15692303382185
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.0019119584903819486,
+          "requests": 4.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1436695.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.04472166650521103,
+          "requests": 64.0,
+          "payload_requests": 64.0,
+          "payload_bytes": 88685538.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Canola/overview/fresh_reader": {
+      "median_paired_ratio": 11.977361147684194,
+      "ci95": [
+        11.813403884620922,
+        12.190332624302615
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.00377679149096366,
+          "requests": 5.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1436695.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.045152500504627824,
+          "requests": 65.0,
+          "payload_requests": 64.0,
+          "payload_bytes": 88685538.0,
+          "metadata_requests": 1.0
+        }
+      }
+    },
+    "Canola/viewport/open_array": {
+      "median_paired_ratio": 4.111053651423166,
+      "ci95": [
+        4.0054958024239,
+        4.186239645524795
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.003822771002887748,
+          "requests": 6.0,
+          "payload_requests": 6.0,
+          "payload_bytes": 4491427.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.015685583493905142,
+          "requests": 20.0,
+          "payload_requests": 20.0,
+          "payload_bytes": 28483362.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Canola/viewport/fresh_reader": {
+      "median_paired_ratio": 2.8387382101206224,
+      "ci95": [
+        2.790642154663576,
+        2.9561367977115793
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.005676020999089815,
+          "requests": 7.0,
+          "payload_requests": 6.0,
+          "payload_bytes": 4491427.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.016234021502896212,
+          "requests": 21.0,
+          "payload_requests": 20.0,
+          "payload_bytes": 28483362.0,
+          "metadata_requests": 1.0
+        }
+      }
+    },
+    "Geo/overview/open_array": {
+      "median_paired_ratio": 35.721231960598345,
+      "ci95": [
+        35.421528461665766,
+        36.92390946807264
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.009689625003375113,
+          "requests": 16.0,
+          "payload_requests": 16.0,
+          "payload_bytes": 2924218.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.3513432290055789,
+          "requests": 256.0,
+          "payload_requests": 256.0,
+          "payload_bytes": 179916968.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Geo/overview/fresh_reader": {
+      "median_paired_ratio": 32.18970452387855,
+      "ci95": [
+        31.1608651112822,
+        33.173544299752535
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.011009021021891385,
+          "requests": 17.0,
+          "payload_requests": 16.0,
+          "payload_bytes": 2924218.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.3486627079983009,
+          "requests": 257.0,
+          "payload_requests": 256.0,
+          "payload_bytes": 179916968.0,
+          "metadata_requests": 1.0
+        }
+      }
+    },
+    "Geo/viewport/open_array": {
+      "median_paired_ratio": 3.2455799346167,
+      "ci95": [
+        3.20485387700929,
+        3.293888745742569
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.00386802050343249,
+          "requests": 4.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1405784.0,
+          "metadata_requests": 0.0
+        },
+        "exact": {
+          "elapsed_s": 0.012660791500820778,
+          "requests": 8.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 5539813.0,
+          "metadata_requests": 0.0
+        }
+      }
+    },
+    "Geo/viewport/fresh_reader": {
+      "median_paired_ratio": 2.462581013720216,
+      "ci95": [
+        2.411270724635421,
+        2.4964803267451456
+      ],
+      "conditions": {
+        "stored": {
+          "elapsed_s": 0.005813625000882894,
+          "requests": 5.0,
+          "payload_requests": 4.0,
+          "payload_bytes": 1405784.0,
+          "metadata_requests": 1.0
+        },
+        "exact": {
+          "elapsed_s": 0.014339791508973576,
+          "requests": 9.0,
+          "payload_requests": 8.0,
+          "payload_bytes": 5539813.0,
+          "metadata_requests": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "blocks": 30,
+  "seed": 20261017,
+  "backend": "HTTP/1.1 loopback; read-only existing empirical Zarr v3 chunk objects",
+  "cache": "No fsspec payload/block cache; server Cache-Control no-store; server OS cache not evicted",
+  "open_array": "Array metadata already opened; immediately identical untimed read",
+  "fresh_reader": "New HTTP filesystem and session plus array metadata opening per call; no immediate warm call",
+  "boundary": "Fresh reader is cold client state only, not cold server storage; no S3/WAN inference",
+  "timing": "Dense materialization; fresh_reader also includes metadata open and session close",
+  "request_count": "Observed successful GET/HEAD responses; bytes exclude headers and TCP overhead",
+  "selections": {
+    "Beef/overview": {
+      "dataset": "Beef",
+      "task": "overview",
+      "level": 4,
+      "sha": "b64fbf653876dcafcf0133b5928b9606f589edc43acc94acc31b589bcc64378f",
+      "ys": [
+        0,
+        39
+      ],
+      "xs": [
+        0,
+        94
+      ]
+    },
+    "Beef/viewport": {
+      "dataset": "Beef",
+      "task": "viewport",
+      "level": 2,
+      "sha": "8fde891c455d3279116c7bcd6f66bc7c37dc70cc1afc70a2ba409f60d8b5159a",
+      "ys": [
+        47,
+        111
+      ],
+      "xs": [
+        157,
+        221
+      ]
+    },
+    "Canola/overview": {
+      "dataset": "Canola",
+      "task": "overview",
+      "level": 4,
+      "sha": "10eda5a45271c57a18bd14188038e6c9b7e9749cab39727ced7554dbca792b15",
+      "ys": [
+        0,
+        30
+      ],
+      "xs": [
+        0,
+        57
+      ]
+    },
+    "Canola/viewport": {
+      "dataset": "Canola",
+      "task": "viewport",
+      "level": 2,
+      "sha": "d7bfb3709408b6f6394346e22f5654f9f56dbcc9513639f893eeb77c6afdfcad",
+      "ys": [
+        29,
+        93
+      ],
+      "xs": [
+        83,
+        147
+      ]
+    },
+    "Geo/overview": {
+      "dataset": "Geo",
+      "task": "overview",
+      "level": 4,
+      "sha": "ed4cc1e8c3897aa4c5fe4d2648359f57d88b7db64823710f8b250d31e2ecfa5a",
+      "ys": [
+        0,
+        64
+      ],
+      "xs": [
+        0,
+        1913
+      ]
+    },
+    "Geo/viewport": {
+      "dataset": "Geo",
+      "task": "viewport",
+      "level": 2,
+      "sha": "680462dc768f2caa1285574995c731da2c32d18d8d83f95aab19e57ddb185e35",
+      "ys": [
+        96,
+        160
+      ],
+      "xs": [
+        3795,
+        3859
+      ]
+    }
+  }
+}

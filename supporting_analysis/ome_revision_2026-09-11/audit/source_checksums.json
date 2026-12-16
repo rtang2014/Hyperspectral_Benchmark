@@ -1,0 +1,32 @@
+{
+  "Beef.raw": {
+    "sha256_file": "ef4e53407be503e64983418f5bbbb91b7006ff3053997cd4cea47712f0382035",
+    "bytes": 985250640,
+    "elapsed_s": 0.37276824999571545,
+    "role": "original local sensor raw candidate"
+  },
+  "Beef.hdr": {
+    "sha256_file": "2fb132a382c483312d1074070831fbb16dfa039bc5f2cdf2a8e60005d26e1f97",
+    "bytes": 10489,
+    "elapsed_s": 0.00027637500170385465,
+    "role": "original local ENVI header"
+  },
+  "Beef.mat": {
+    "sha256_file": "c1f148c842aa96c0f7cbcdf9772c28788c33265279dbe4b4467e51056a8126b1",
+    "bytes": 987899120,
+    "elapsed_s": 0.37357116600469453,
+    "role": "processed local MATLAB derivative used for canonical sources"
+  },
+  "canola.npy": {
+    "sha256_file": "c1116f60869ab4690a48ba2ea5e714e12c02f7bed3f4a3d73cdfcc22d76d90c1",
+    "bytes": 818080384,
+    "elapsed_s": 0.32515795799554326,
+    "role": "local NPY derivative used for conversion; public archive member unresolved"
+  },
+  "canola.hdr": {
+    "sha256_file": "c57ad92b36eaa305c27f72f014e1b0b6fea731d397606ceb9cf5dace9e8dadc9",
+    "bytes": 137,
+    "elapsed_s": 0.00027425000007497147,
+    "role": "generated float64 BIP export header"
+  }
+}

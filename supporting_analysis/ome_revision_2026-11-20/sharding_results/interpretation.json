@@ -1,0 +1,37 @@
+{
+  "local/warm_array": {
+    "comparisons": 51,
+    "sharded_lower_median": 29,
+    "ratio_range": [
+      0.7253745615393736,
+      1.1323428029904719
+    ],
+    "ci_entirely_below_one": 27,
+    "ci_entirely_above_one": 17
+  },
+  "http/open_array": {
+    "comparisons": 51,
+    "sharded_lower_median": 35,
+    "ratio_range": [
+      0.7058424172427593,
+      1.1209485532561896
+    ],
+    "ci_entirely_below_one": 35,
+    "ci_entirely_above_one": 16
+  },
+  "http/fresh_reader": {
+    "comparisons": 51,
+    "sharded_lower_median": 36,
+    "ratio_range": [
+      0.7176427760206543,
+      1.112235594525223
+    ],
+    "ci_entirely_below_one": 34,
+    "ci_entirely_above_one": 15
+  },
+  "object_reduction_factors": {
+    "full_spectrum": 4.0,
+    "balanced": 3.3333333333333335,
+    "shallow_spectrum": 3.0
+  }
+}

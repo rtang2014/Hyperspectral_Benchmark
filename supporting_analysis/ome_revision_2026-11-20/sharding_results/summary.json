@@ -1,0 +1,5719 @@
+{
+  "blocks": 30,
+  "timed_outputs": 9180,
+  "all_timed_output_hashes_verified": true,
+  "contrasts": {
+    "local/warm_array/Beef/all_band_crop/s128/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9078866789729437,
+      "pointwise_ci95": [
+        0.8994915896539557,
+        0.9199578859915838
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 40.263645503728185,
+          "iqr_ms": [
+            39.94318749391823,
+            40.67960374595714
+          ]
+        },
+        "sharded": {
+          "median_ms": 36.54658349842066,
+          "iqr_ms": [
+            36.136073500529164,
+            36.897968253470026
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0022172068981816,
+      "pointwise_ci95": [
+        0.9980042251967596,
+        1.0052334536003578
+      ],
+      "sharded_faster_blocks": 12,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 100.04843748902204,
+          "iqr_ms": [
+            99.73939574047108,
+            100.3170732583385
+          ]
+        },
+        "sharded": {
+          "median_ms": 100.19375049887458,
+          "iqr_ms": [
+            99.91239600276458,
+            100.81814574368764
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9896203137665074,
+      "pointwise_ci95": [
+        0.9857716048823029,
+        0.9935301913832595
+      ],
+      "sharded_faster_blocks": 25,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 195.38133349851705,
+          "iqr_ms": [
+            194.98101050703553,
+            195.8786557406711
+          ]
+        },
+        "sharded": {
+          "median_ms": 193.4296249964973,
+          "iqr_ms": [
+            192.30814600086887,
+            194.44732275223942
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9004537579669374,
+      "pointwise_ci95": [
+        0.8922113968972344,
+        0.9087184989724854
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 41.21377050614683,
+          "iqr_ms": [
+            40.99465575200156,
+            41.5353122552915
+          ]
+        },
+        "sharded": {
+          "median_ms": 36.97122900484828,
+          "iqr_ms": [
+            36.63687500011292,
+            37.907666748651536
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0059704678099848,
+      "pointwise_ci95": [
+        1.0010073925356227,
+        1.012149412785735
+      ],
+      "sharded_faster_blocks": 10,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 101.86306249670452,
+          "iqr_ms": [
+            101.5493647500989,
+            102.60130175447557
+          ]
+        },
+        "sharded": {
+          "median_ms": 102.54708350112196,
+          "iqr_ms": [
+            102.01431224413682,
+            103.0482394999126
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9815620952079653,
+      "pointwise_ci95": [
+        0.9766233541318661,
+        0.986089686752303
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 197.21114599815337,
+          "iqr_ms": [
+            196.46582325003692,
+            198.66819774688338
+          ]
+        },
+        "sharded": {
+          "median_ms": 194.24839549901662,
+          "iqr_ms": [
+            193.14738549292088,
+            194.68420874909498
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9392200914516939,
+      "pointwise_ci95": [
+        0.9317136343172954,
+        0.9460547997339248
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 37.17752050579293,
+          "iqr_ms": [
+            36.948093758837786,
+            37.55712525526178
+          ]
+        },
+        "sharded": {
+          "median_ms": 35.07110349892173,
+          "iqr_ms": [
+            34.64647875080118,
+            35.34662499805563
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0537835739026107,
+      "pointwise_ci95": [
+        1.0467121105021162,
+        1.0591824865547217
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 49.726416502380744,
+          "iqr_ms": [
+            49.65745799563592,
+            50.00513599225087
+          ]
+        },
+        "sharded": {
+          "median_ms": 52.33635449985741,
+          "iqr_ms": [
+            52.13543749778182,
+            52.91253099858295
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.021545839789329,
+      "pointwise_ci95": [
+        1.0165358038383383,
+        1.0270055700708163
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 87.58843749819789,
+          "iqr_ms": [
+            87.29148900238215,
+            87.90583325389889
+          ]
+        },
+        "sharded": {
+          "median_ms": 89.40147949761013,
+          "iqr_ms": [
+            89.12442700238898,
+            89.8306662493269
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.1323428029904719,
+      "pointwise_ci95": [
+        1.1195100711238748,
+        1.1529370581333254
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 15.542978995654266,
+          "iqr_ms": [
+            15.424114746565465,
+            15.720698251243448
+          ]
+        },
+        "sharded": {
+          "median_ms": 17.747500001860317,
+          "iqr_ms": [
+            17.397718500433257,
+            18.19203174454742
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0679678659676632,
+      "pointwise_ci95": [
+        1.062416482755756,
+        1.0760064080943352
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 28.15335400373442,
+          "iqr_ms": [
+            28.01296874167747,
+            28.74073925704579
+          ]
+        },
+        "sharded": {
+          "median_ms": 30.207146002794616,
+          "iqr_ms": [
+            29.96089575026417,
+            30.48562500043772
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s128/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0493987539571514,
+      "pointwise_ci95": [
+        1.0432997796332715,
+        1.060491522312959
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 52.23147950164275,
+          "iqr_ms": [
+            52.11081225206726,
+            52.541385502991034
+          ]
+        },
+        "sharded": {
+          "median_ms": 54.79583350097528,
+          "iqr_ms": [
+            54.58621850266354,
+            55.33462449966464
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7381793023059176,
+      "pointwise_ci95": [
+        0.7317850446763791,
+        0.7461647885193557
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 112.43058350373758,
+          "iqr_ms": [
+            109.5211872489017,
+            114.02186449777219
+          ]
+        },
+        "sharded": {
+          "median_ms": 82.86047900037374,
+          "iqr_ms": [
+            82.37511425249977,
+            83.18407250044402
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.000863164296279,
+      "pointwise_ci95": [
+        0.9941179366444725,
+        1.0100651435896228
+      ],
+      "sharded_faster_blocks": 14,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 149.49060449725948,
+          "iqr_ms": [
+            148.61125049355906,
+            150.15230249991873
+          ]
+        },
+        "sharded": {
+          "median_ms": 149.14799999678507,
+          "iqr_ms": [
+            148.7420317462238,
+            151.09292700435617
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.985748993667672,
+      "pointwise_ci95": [
+        0.9795424213593888,
+        0.9925687484458086
+      ],
+      "sharded_faster_blocks": 26,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 197.94966650079004,
+          "iqr_ms": [
+            197.4477184994612,
+            198.8038335039164
+          ]
+        },
+        "sharded": {
+          "median_ms": 194.87447949359193,
+          "iqr_ms": [
+            193.98276100037037,
+            196.26597900423803
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9245888668705298,
+      "pointwise_ci95": [
+        0.8343527860294906,
+        0.9327228153868682
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 96.57847900234628,
+          "iqr_ms": [
+            96.33131275040796,
+            111.3492500007851
+          ]
+        },
+        "sharded": {
+          "median_ms": 89.64731250307523,
+          "iqr_ms": [
+            89.2731354906573,
+            90.56185350709711
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9788642027242994,
+      "pointwise_ci95": [
+        0.9719090367907431,
+        0.9815264617529587
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 153.23364600044442,
+          "iqr_ms": [
+            152.09276050518383,
+            154.31808324865415
+          ]
+        },
+        "sharded": {
+          "median_ms": 149.7672914993018,
+          "iqr_ms": [
+            148.93806249892805,
+            150.42918725885102
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9751418770593797,
+      "pointwise_ci95": [
+        0.9727021598878571,
+        0.9796697189013686
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 200.56327099882765,
+          "iqr_ms": [
+            199.66794799256604,
+            201.62760400489788
+          ]
+        },
+        "sharded": {
+          "median_ms": 196.02491700061364,
+          "iqr_ms": [
+            195.11833349679364,
+            196.932479248062
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8963598180295249,
+      "pointwise_ci95": [
+        0.890626046683339,
+        0.9021304877505483
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 91.3571875062189,
+          "iqr_ms": [
+            90.80480225020438,
+            91.9844899981399
+          ]
+        },
+        "sharded": {
+          "median_ms": 81.88304150098702,
+          "iqr_ms": [
+            81.57004224995035,
+            82.30060425557895
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9855952773325682,
+      "pointwise_ci95": [
+        0.9806986038852867,
+        0.993682710976674
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 149.24647950101644,
+          "iqr_ms": [
+            148.23269825137686,
+            149.86128150121658
+          ]
+        },
+        "sharded": {
+          "median_ms": 147.13799949822715,
+          "iqr_ms": [
+            146.53568724679644,
+            147.9367184911098
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0020057346717923,
+      "pointwise_ci95": [
+        0.9993355226528062,
+        1.0096654627553279
+      ],
+      "sharded_faster_blocks": 11,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 175.58331249892944,
+          "iqr_ms": [
+            174.65658324363176,
+            176.811978501064
+          ]
+        },
+        "sharded": {
+          "median_ms": 176.47922899777768,
+          "iqr_ms": [
+            175.68027100423933,
+            177.53733324934728
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7253745615393736,
+      "pointwise_ci95": [
+        0.7216918847244377,
+        0.7296085685474449
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 75.00593699660385,
+          "iqr_ms": [
+            74.6674162473937,
+            75.50247974722879
+          ]
+        },
+        "sharded": {
+          "median_ms": 54.411666496889666,
+          "iqr_ms": [
+            54.261364250123734,
+            54.732135497033596
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0253170616328366,
+      "pointwise_ci95": [
+        0.9879836402666,
+        1.0445192432758708
+      ],
+      "sharded_faster_blocks": 12,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 53.6576669983333,
+          "iqr_ms": [
+            53.02552125431248,
+            56.392989248706726
+          ]
+        },
+        "sharded": {
+          "median_ms": 55.48308350262232,
+          "iqr_ms": [
+            54.69172925222665,
+            57.35938549696584
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s256/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.1130893396534016,
+      "pointwise_ci95": [
+        1.1098715014132456,
+        1.1206897237355844
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 53.245375005644746,
+          "iqr_ms": [
+            52.883864500472555,
+            53.50661500051501
+          ]
+        },
+        "sharded": {
+          "median_ms": 59.078354002849665,
+          "iqr_ms": [
+            58.8410000091244,
+            60.866177242132835
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0928047572907522,
+      "pointwise_ci95": [
+        1.083451256233443,
+        1.096474342551156
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 13.300166494445875,
+          "iqr_ms": [
+            13.224937250924995,
+            13.409333758318098
+          ]
+        },
+        "sharded": {
+          "median_ms": 14.492041489575058,
+          "iqr_ms": [
+            14.361332745465916,
+            14.671969249320682
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0026686298676757,
+      "pointwise_ci95": [
+        1.0003944656768353,
+        1.0076026404757101
+      ],
+      "sharded_faster_blocks": 10,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 98.02774999843678,
+          "iqr_ms": [
+            97.71388499939349,
+            98.50120850387611
+          ]
+        },
+        "sharded": {
+          "median_ms": 98.44175000034738,
+          "iqr_ms": [
+            98.07237449422246,
+            98.87804175014026
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9933077171682081,
+      "pointwise_ci95": [
+        0.989132965031338,
+        0.9955910244440487
+      ],
+      "sharded_faster_blocks": 25,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 193.07066650071647,
+          "iqr_ms": [
+            192.71646850029356,
+            193.6964687483851
+          ]
+        },
+        "sharded": {
+          "median_ms": 191.4011045009829,
+          "iqr_ms": [
+            190.6280830007745,
+            192.82979124545818
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0691856038617382,
+      "pointwise_ci95": [
+        1.0594881388755215,
+        1.079271594692416
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 14.307249992270954,
+          "iqr_ms": [
+            14.205750252585858,
+            14.494437757093692
+          ]
+        },
+        "sharded": {
+          "median_ms": 15.334582996729296,
+          "iqr_ms": [
+            15.234218750265427,
+            15.435636003530817
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0123299867336812,
+      "pointwise_ci95": [
+        1.0075923633327282,
+        1.016396308548798
+      ],
+      "sharded_faster_blocks": 5,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 50.221437006257474,
+          "iqr_ms": [
+            49.90613575137104,
+            50.4525000033027
+          ]
+        },
+        "sharded": {
+          "median_ms": 50.81366700323997,
+          "iqr_ms": [
+            50.58746875147335,
+            51.145520996215055
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0007911330642338,
+      "pointwise_ci95": [
+        0.9975898918344424,
+        1.0044798188162933
+      ],
+      "sharded_faster_blocks": 13,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 98.42593750363449,
+          "iqr_ms": [
+            97.94812500331318,
+            98.88589600086561
+          ]
+        },
+        "sharded": {
+          "median_ms": 98.47197950875852,
+          "iqr_ms": [
+            97.96146874941769,
+            98.9500002542627
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.058454520101856,
+      "pointwise_ci95": [
+        1.0466422385954286,
+        1.0666587710150364
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 13.086145503621083,
+          "iqr_ms": [
+            13.028260247665457,
+            13.255572248453973
+          ]
+        },
+        "sharded": {
+          "median_ms": 13.83739599987166,
+          "iqr_ms": [
+            13.72474950767355,
+            13.969489504233934
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0426754784483228,
+      "pointwise_ci95": [
+        1.0389914405964835,
+        1.0441643408910717
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 24.937937494541984,
+          "iqr_ms": [
+            24.78280200739391,
+            25.073500251892256
+          ]
+        },
+        "sharded": {
+          "median_ms": 26.029104003100656,
+          "iqr_ms": [
+            25.887676991260378,
+            26.21169799749623
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.04130819257878,
+      "pointwise_ci95": [
+        1.0392966516261226,
+        1.044100183916038
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 39.21697899932042,
+          "iqr_ms": [
+            39.11737449016073,
+            39.267000000108965
+          ]
+        },
+        "sharded": {
+          "median_ms": 40.78195850161137,
+          "iqr_ms": [
+            40.653916003066115,
+            40.94948899000883
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0549406059610233,
+      "pointwise_ci95": [
+        1.046564724391792,
+        1.060292694016924
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 12.215062502946239,
+          "iqr_ms": [
+            12.14139599687769,
+            12.37046825553989
+          ]
+        },
+        "sharded": {
+          "median_ms": 12.876562497694977,
+          "iqr_ms": [
+            12.781676752638305,
+            13.040374746196903
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0394215225124033,
+      "pointwise_ci95": [
+        1.0347140023478805,
+        1.046232927647374
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 26.78647950233426,
+          "iqr_ms": [
+            26.645250003639376,
+            26.956010249705287
+          ]
+        },
+        "sharded": {
+          "median_ms": 27.881624999281485,
+          "iqr_ms": [
+            27.78693749496597,
+            28.010291502141627
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/all_band_crop/s64/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0323061656387953,
+      "pointwise_ci95": [
+        1.029146797284989,
+        1.034468670823497
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 50.66918749798788,
+          "iqr_ms": [
+            50.58742649634951,
+            50.80181274752249
+          ]
+        },
+        "sharded": {
+          "median_ms": 52.35660400649067,
+          "iqr_ms": [
+            52.11417675309349,
+            52.50275999424048
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c0/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9787523759026705,
+      "pointwise_ci95": [
+        0.9766786202603428,
+        0.9814396349209599
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 729.537083498144,
+          "iqr_ms": [
+            726.670563009975,
+            731.5576457549469
+          ]
+        },
+        "sharded": {
+          "median_ms": 713.0993329992634,
+          "iqr_ms": [
+            711.4601670073171,
+            715.5757497494051
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c0/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9930788728016458,
+      "pointwise_ci95": [
+        0.989387913483203,
+        0.9975050054009149
+      ],
+      "sharded_faster_blocks": 22,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 192.21016650408274,
+          "iqr_ms": [
+            191.57596824516077,
+            193.0718020121276
+          ]
+        },
+        "sharded": {
+          "median_ms": 191.07881300442386,
+          "iqr_ms": [
+            190.56821874619345,
+            192.0061769997119
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c0/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9896074315629475,
+      "pointwise_ci95": [
+        0.9880515157209664,
+        0.9920161467083157
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 110.41489600029308,
+          "iqr_ms": [
+            110.21323975000996,
+            110.7526765044895
+          ]
+        },
+        "sharded": {
+          "median_ms": 109.18808299902594,
+          "iqr_ms": [
+            109.0141565000522,
+            109.57658349434496
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c255/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9791774609360153,
+      "pointwise_ci95": [
+        0.9749693565930805,
+        0.9819268311214604
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 729.2165420003585,
+          "iqr_ms": [
+            727.8849165086285,
+            732.0452917447255
+          ]
+        },
+        "sharded": {
+          "median_ms": 714.7881250057253,
+          "iqr_ms": [
+            712.5392917514546,
+            716.0500520076312
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c255/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9997392860661691,
+      "pointwise_ci95": [
+        0.9951686918797396,
+        1.0024862268418255
+      ],
+      "sharded_faster_blocks": 16,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 188.91258299845504,
+          "iqr_ms": [
+            188.49442699502106,
+            189.28560399945127
+          ]
+        },
+        "sharded": {
+          "median_ms": 188.86314599512843,
+          "iqr_ms": [
+            188.19935374995111,
+            189.3652709914022
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c255/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9862405925028686,
+      "pointwise_ci95": [
+        0.9830245809874341,
+        0.9906133011409317
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 108.96437499468448,
+          "iqr_ms": [
+            108.76240599827725,
+            109.37906249819207
+          ]
+        },
+        "sharded": {
+          "median_ms": 107.41345800488489,
+          "iqr_ms": [
+            106.96196849676198,
+            108.04485400149133
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c509/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9809206436307238,
+      "pointwise_ci95": [
+        0.9776235771190734,
+        0.9818160402630856
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 728.6712084969622,
+          "iqr_ms": [
+            727.6487500021176,
+            731.4130619961361
+          ]
+        },
+        "sharded": {
+          "median_ms": 713.9133544987999,
+          "iqr_ms": [
+            712.2732812495087,
+            714.9845422500221
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c509/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9970887709245719,
+      "pointwise_ci95": [
+        0.9915281759528197,
+        1.001555210839796
+      ],
+      "sharded_faster_blocks": 19,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 190.0585420007701,
+          "iqr_ms": [
+            189.47490624850616,
+            190.54536450494197
+          ]
+        },
+        "sharded": {
+          "median_ms": 189.56197949592024,
+          "iqr_ms": [
+            188.52667674946133,
+            190.26271874827216
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c509/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9863958477780435,
+      "pointwise_ci95": [
+        0.9835495043293169,
+        0.9890243948234843
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 108.2654795027338,
+          "iqr_ms": [
+            107.95963525015395,
+            108.41233375685988
+          ]
+        },
+        "sharded": {
+          "median_ms": 106.62152100121602,
+          "iqr_ms": [
+            106.31370875853463,
+            107.04807349975454
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c63/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.98115555334425,
+      "pointwise_ci95": [
+        0.9801500850570749,
+        0.983255514670126
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 728.068833501311,
+          "iqr_ms": [
+            726.3075725059025,
+            730.9990939902491
+          ]
+        },
+        "sharded": {
+          "median_ms": 715.7940209945082,
+          "iqr_ms": [
+            713.0183962544834,
+            717.5716559941065
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c63/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9940366336842839,
+      "pointwise_ci95": [
+        0.99197062504697,
+        0.9961435052731142
+      ],
+      "sharded_faster_blocks": 24,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 191.91297899669735,
+          "iqr_ms": [
+            191.5179172428907,
+            192.75723975806613
+          ]
+        },
+        "sharded": {
+          "median_ms": 191.0732714968617,
+          "iqr_ms": [
+            190.52863574688672,
+            191.75695800004178
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c63/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9875601085565737,
+      "pointwise_ci95": [
+        0.9829038400167311,
+        0.9902872600050172
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 110.56743749941234,
+          "iqr_ms": [
+            110.30647874940769,
+            110.91630249939044
+          ]
+        },
+        "sharded": {
+          "median_ms": 109.25104150373954,
+          "iqr_ms": [
+            108.82258400306455,
+            109.61267650418449
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c64/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.979448328332835,
+      "pointwise_ci95": [
+        0.9770910345145474,
+        0.9813973556010607
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 729.2407294953591,
+          "iqr_ms": [
+            727.3207705038658,
+            732.7748755051289
+          ]
+        },
+        "sharded": {
+          "median_ms": 714.678541997273,
+          "iqr_ms": [
+            713.0594377558737,
+            717.3860525072087
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c64/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9938670606255483,
+      "pointwise_ci95": [
+        0.9908487952159402,
+        0.9977864541713777
+      ],
+      "sharded_faster_blocks": 23,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 192.19264600542374,
+          "iqr_ms": [
+            191.96867700156872,
+            192.95690650324104
+          ]
+        },
+        "sharded": {
+          "median_ms": 191.26043749565724,
+          "iqr_ms": [
+            190.5613229937444,
+            192.4788542492024
+          ]
+        }
+      }
+    },
+    "local/warm_array/Beef/single_band/c64/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9899029825886456,
+      "pointwise_ci95": [
+        0.9876033657235276,
+        0.9917221180275411
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 110.1966665009968,
+          "iqr_ms": [
+            109.9081774991646,
+            110.4849582479801
+          ]
+        },
+        "sharded": {
+          "median_ms": 109.18875000061234,
+          "iqr_ms": [
+            108.8194480034872,
+            109.58443699564668
+          ]
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9333389118306923,
+      "pointwise_ci95": [
+        0.9251802359168797,
+        0.9374280168905182
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 45.48824999801582,
+          "iqr_ms": [
+            45.25369750263053,
+            45.607103740621824
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 27883205.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 27883205.0
+        },
+        "sharded": {
+          "median_ms": 42.24168750079116,
+          "iqr_ms": [
+            42.07787549967179,
+            42.6912392504164
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 27883477.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 27883273.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9091338419316898,
+      "pointwise_ci95": [
+        0.9070231708989822,
+        0.9145886281451721
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 114.78587499732384,
+          "iqr_ms": [
+            114.39885374784353,
+            115.15556250378722
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 101184128.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 101184128.0
+        },
+        "sharded": {
+          "median_ms": 104.61439550272189,
+          "iqr_ms": [
+            104.16972900202381,
+            105.0499787525041
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 101184672.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 101184128.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9023007443266364,
+      "pointwise_ci95": [
+        0.8991817881377342,
+        0.9041968635934348
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 223.20237498934148,
+          "iqr_ms": [
+            222.69159350253176,
+            224.07749024569057
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200410560.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 201.24812499125255,
+          "iqr_ms": [
+            200.87316599529004,
+            201.91613500355743
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411104.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9134462705336803,
+      "pointwise_ci95": [
+        0.8993204120780074,
+        0.9194134265955753
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 46.84514600376133,
+          "iqr_ms": [
+            46.56615650310414,
+            47.05512500004261
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 28718469.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 28718469.0
+        },
+        "sharded": {
+          "median_ms": 42.51199999998789,
+          "iqr_ms": [
+            42.2121459923801,
+            42.83803125508712
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 28718741.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 28718537.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9005202339145786,
+      "pointwise_ci95": [
+        0.8981413703835819,
+        0.9030866944587435
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 117.07464600476669,
+          "iqr_ms": [
+            116.48778100061463,
+            117.4655625000014
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 103898227.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 103898227.0
+        },
+        "sharded": {
+          "median_ms": 105.41420849767746,
+          "iqr_ms": [
+            105.14448901085416,
+            105.72590649826452
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 103898771.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 103898227.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9140528832273473,
+      "pointwise_ci95": [
+        0.9123094274830367,
+        0.916305477262158
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 221.6583539993735,
+          "iqr_ms": [
+            221.079969254788,
+            222.69652075556223
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 205793648.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205793648.0
+        },
+        "sharded": {
+          "median_ms": 202.93670800310792,
+          "iqr_ms": [
+            202.0252297479601,
+            204.13202099734917
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 205794192.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205794192.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9357440778890642,
+      "pointwise_ci95": [
+        0.9320762084374358,
+        0.9415919317393782
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 42.29458300687838,
+          "iqr_ms": [
+            41.984302493801806,
+            42.596156756189885
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 19688295.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 19688295.0
+        },
+        "sharded": {
+          "median_ms": 39.591479500813875,
+          "iqr_ms": [
+            39.280417000554735,
+            40.015365251747426
+          ],
+          "requests": 9.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 19688567.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 19688363.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0712433284752414,
+      "pointwise_ci95": [
+        1.0678532814218353,
+        1.0749797538027588
+      ],
+      "sharded_faster_blocks": 3,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 55.5943545041373,
+          "iqr_ms": [
+            55.33875025503221,
+            55.771270741388435
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 36243752.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 36243752.0
+        },
+        "sharded": {
+          "median_ms": 59.51639550039545,
+          "iqr_ms": [
+            59.28973949630745,
+            59.83065600594273
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 36244296.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 36243752.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0433653925545747,
+      "pointwise_ci95": [
+        1.0411606078560691,
+        1.046193800538258
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 93.250520498259,
+          "iqr_ms": [
+            92.87047924954095,
+            93.65662475465797
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 55164721.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 55164721.0
+        },
+        "sharded": {
+          "median_ms": 97.24097899743356,
+          "iqr_ms": [
+            96.99330225339509,
+            97.55211425363086
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 16.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 32.0,
+          "body_bytes": 55165809.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 1088.0,
+          "data_bytes": 55164721.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0927453324033896,
+      "pointwise_ci95": [
+        1.081380260912821,
+        1.1004634587508701
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 17.48427049460588,
+          "iqr_ms": [
+            17.360219000693178,
+            17.661197500274284
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 9747256.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 9747256.0
+        },
+        "sharded": {
+          "median_ms": 19.10645800671773,
+          "iqr_ms": [
+            18.993906494870316,
+            19.228208755521337
+          ],
+          "requests": 1.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 0.0,
+          "body_bytes": 9747324.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 9747324.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.080176441963809,
+      "pointwise_ci95": [
+        1.0712466506969132,
+        1.0870908594722166
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 31.706666995887645,
+          "iqr_ms": [
+            31.498333752097096,
+            32.02527100438601
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 22181907.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 22181907.0
+        },
+        "sharded": {
+          "median_ms": 34.264312009327114,
+          "iqr_ms": [
+            34.033229254418984,
+            34.472417006327305
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 22182179.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 22181907.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s128/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0655642944847628,
+      "pointwise_ci95": [
+        1.059481518329282,
+        1.06860373936217
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 59.25310400198214,
+          "iqr_ms": [
+            58.920728999510175,
+            59.55397924844874
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45935690.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 62.94027098920196,
+          "iqr_ms": [
+            62.49247874438879,
+            63.531864259857684
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45936234.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7058424172427593,
+      "pointwise_ci95": [
+        0.7041485677818902,
+        0.7075668761093155
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 126.34643699857406,
+          "iqr_ms": [
+            126.13259349382133,
+            127.09930199707742
+          ],
+          "requests": 25.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79520864.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79520864.0
+        },
+        "sharded": {
+          "median_ms": 89.35112499602837,
+          "iqr_ms": [
+            89.06787550222361,
+            89.5959582485375
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 79521476.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 340.0,
+          "data_bytes": 79521136.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8816858895937438,
+      "pointwise_ci95": [
+        0.8799687062109733,
+        0.8867241598981053
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 172.15704199770698,
+          "iqr_ms": [
+            171.4486772470991,
+            173.17547899801866
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 153067284.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 153067284.0
+        },
+        "sharded": {
+          "median_ms": 152.01081250415882,
+          "iqr_ms": [
+            151.78740600094898,
+            152.42105174911558
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 153067828.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 153067556.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8905123901177426,
+      "pointwise_ci95": [
+        0.8873428229960838,
+        0.8930292513388305
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 227.43541649833787,
+          "iqr_ms": [
+            227.05690650400356,
+            227.86797874141484
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200410560.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 202.32997900166083,
+          "iqr_ms": [
+            201.59207249889732,
+            202.95452076243237
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411104.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7182176956847259,
+      "pointwise_ci95": [
+        0.7172444422678421,
+        0.7215217470584561
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 127.55660450056894,
+          "iqr_ms": [
+            127.09364549664315,
+            127.87121899600606
+          ],
+          "requests": 25.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79574745.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79574745.0
+        },
+        "sharded": {
+          "median_ms": 91.73818749695783,
+          "iqr_ms": [
+            91.37524999823654,
+            92.1186769992346
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 79575357.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 340.0,
+          "data_bytes": 79575017.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8636458994244973,
+      "pointwise_ci95": [
+        0.8612035372057707,
+        0.8655318533257976
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 177.2636044988758,
+          "iqr_ms": [
+            176.7680417469819,
+            178.03864650340984
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 155957144.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 155957144.0
+        },
+        "sharded": {
+          "median_ms": 153.22520799963968,
+          "iqr_ms": [
+            152.45069750380935,
+            153.4855934951338
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 155957688.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 155957416.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8887949970690852,
+      "pointwise_ci95": [
+        0.8818521472169882,
+        0.894015405217861
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 229.99472900119144,
+          "iqr_ms": [
+            227.4475932426867,
+            230.99364600420813
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 205793648.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205793648.0
+        },
+        "sharded": {
+          "median_ms": 203.8301039938233,
+          "iqr_ms": [
+            203.3143852459034,
+            204.36959375729202
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 205794192.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205794192.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8724112503591368,
+      "pointwise_ci95": [
+        0.8704392436276569,
+        0.8754232878584258
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 101.30474999459693,
+          "iqr_ms": [
+            100.76123975159135,
+            101.9049582464504
+          ],
+          "requests": 25.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 58043687.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 58043687.0
+        },
+        "sharded": {
+          "median_ms": 88.41497850517044,
+          "iqr_ms": [
+            88.02764550637221,
+            88.82342674769461
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 58044299.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 340.0,
+          "data_bytes": 58043959.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8974147343038892,
+      "pointwise_ci95": [
+        0.8952979248072943,
+        0.8991023430393019
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 167.4318749937811,
+          "iqr_ms": [
+            166.89958325150656,
+            167.84683274818235
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 129191804.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 129191804.0
+        },
+        "sharded": {
+          "median_ms": 150.02410399756627,
+          "iqr_ms": [
+            149.80844825549866,
+            150.53142699616728
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 129192348.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 129192076.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9251586189789945,
+      "pointwise_ci95": [
+        0.9238415573935541,
+        0.9281758303424014
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 190.94616650545504,
+          "iqr_ms": [
+            190.63268725585658,
+            191.36493749829242
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 129225724.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 129225724.0
+        },
+        "sharded": {
+          "median_ms": 176.9538954977179,
+          "iqr_ms": [
+            176.4348435026477,
+            177.4331774940947
+          ],
+          "requests": 48.0,
+          "metadata_requests": 0.0,
+          "index_requests": 16.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 48.0,
+          "body_bytes": 129226812.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 1088.0,
+          "data_bytes": 129225724.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7289843387566609,
+      "pointwise_ci95": [
+        0.7260027900519712,
+        0.7313272315565795
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 82.73668799665757,
+          "iqr_ms": [
+            82.33151049353182,
+            83.00134374076151
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 43004140.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 43004140.0
+        },
+        "sharded": {
+          "median_ms": 60.29018750268733,
+          "iqr_ms": [
+            59.998405991791515,
+            60.74270824683481
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 0.0,
+          "body_bytes": 43004412.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 43004412.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.018169862396793,
+      "pointwise_ci95": [
+        1.0112538022948239,
+        1.0237948593880581
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 60.364291501173284,
+          "iqr_ms": [
+            60.170697506691795,
+            60.556562752026366
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45935690.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 61.47704149771016,
+          "iqr_ms": [
+            61.17726000229595,
+            61.82012499994016
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 12.0,
+          "body_bytes": 45935962.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s256/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.1187533819357578,
+      "pointwise_ci95": [
+        1.1143069237027055,
+        1.124018988977236
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 60.27629150048597,
+          "iqr_ms": [
+            60.027791503671324,
+            60.50526025137515
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45935690.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 67.50810399535112,
+          "iqr_ms": [
+            67.2420727496501,
+            67.60183350343141
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45936234.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.1209485532561896,
+      "pointwise_ci95": [
+        1.1128080920795667,
+        1.131539886825551
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 15.659541997592896,
+          "iqr_ms": [
+            15.553645745967515,
+            15.748718495160574
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 12037156.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 12037156.0
+        },
+        "sharded": {
+          "median_ms": 17.552020501170773,
+          "iqr_ms": [
+            17.38750974254799,
+            17.67163574550068
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 12037428.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 12037156.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9197511898492965,
+      "pointwise_ci95": [
+        0.9165503099014557,
+        0.9250916351440804
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 112.42579149984522,
+          "iqr_ms": [
+            112.13997950471821,
+            113.07707274681889
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 101184128.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 101184128.0
+        },
+        "sharded": {
+          "median_ms": 103.64564600604353,
+          "iqr_ms": [
+            103.31657300412189,
+            104.00866675263387
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 101184672.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 101184128.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9111971002246069,
+      "pointwise_ci95": [
+        0.9091204500768295,
+        0.9128351536670778
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 220.52947899646824,
+          "iqr_ms": [
+            219.89146900523338,
+            220.90501049751765
+          ],
+          "requests": 32.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200410560.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 200.70354199560825,
+          "iqr_ms": [
+            200.5783234963019,
+            201.50094775453908
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411104.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0891615685201108,
+      "pointwise_ci95": [
+        1.079593328687738,
+        1.1005877105140476
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 16.726020498026628,
+          "iqr_ms": [
+            16.60490649737767,
+            16.846802005602513
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 12849026.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 12849026.0
+        },
+        "sharded": {
+          "median_ms": 18.2692495000083,
+          "iqr_ms": [
+            17.976729010115378,
+            18.459426995832473
+          ],
+          "requests": 6.0,
+          "metadata_requests": 0.0,
+          "index_requests": 2.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 6.0,
+          "body_bytes": 12849162.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 136.0,
+          "data_bytes": 12849026.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0051726654243418,
+      "pointwise_ci95": [
+        1.0000180983450695,
+        1.015507814219188
+      ],
+      "sharded_faster_blocks": 10,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 57.78289600129938,
+          "iqr_ms": [
+            57.537208253052086,
+            58.23171925294446
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 52448892.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 52448892.0
+        },
+        "sharded": {
+          "median_ms": 58.341958007076755,
+          "iqr_ms": [
+            57.96231249769335,
+            58.67265650158515
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 12.0,
+          "body_bytes": 52449164.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 52448892.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9359879143052525,
+      "pointwise_ci95": [
+        0.9320284372715815,
+        0.9400735509868385
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 112.33174999506446,
+          "iqr_ms": [
+            111.92485399442376,
+            112.91081250237767
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 104507809.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 104507809.0
+        },
+        "sharded": {
+          "median_ms": 105.31439599435544,
+          "iqr_ms": [
+            104.69053075939883,
+            105.59985374857206
+          ],
+          "requests": 24.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 104508353.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 104507809.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0291027489217845,
+      "pointwise_ci95": [
+        1.023502567486572,
+        1.034957145323048
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 14.97618749999674,
+          "iqr_ms": [
+            14.89600025161053,
+            15.12226074555656
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 8279615.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 8279615.0
+        },
+        "sharded": {
+          "median_ms": 15.439708506164607,
+          "iqr_ms": [
+            15.289635757653741,
+            15.559448245767271
+          ],
+          "requests": 1.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 0.0,
+          "body_bytes": 8279683.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 8279683.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0618289128494407,
+      "pointwise_ci95": [
+        1.0588889499490475,
+        1.0715554754008205
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 27.944104505877476,
+          "iqr_ms": [
+            27.822885505884187,
+            28.085874757380225
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 17927676.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 17927676.0
+        },
+        "sharded": {
+          "median_ms": 29.728979505307507,
+          "iqr_ms": [
+            29.5196874976682,
+            29.981603751366492
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 17927948.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 17927676.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0736022725044423,
+      "pointwise_ci95": [
+        1.0700567864957424,
+        1.0763270242253262
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 42.82299999613315,
+          "iqr_ms": [
+            42.58787449725787,
+            42.95789625030011
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 17944636.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 17944636.0
+        },
+        "sharded": {
+          "median_ms": 45.97300000023097,
+          "iqr_ms": [
+            45.78461450364557,
+            46.17156200038153
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 17945180.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 17944636.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0558496536003772,
+      "pointwise_ci95": [
+        1.0448438314241486,
+        1.0703130437834414
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 13.244333007605746,
+          "iqr_ms": [
+            13.136208759533474,
+            13.361385739699472
+          ],
+          "requests": 1.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 2430116.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 2430116.0
+        },
+        "sharded": {
+          "median_ms": 14.041937494766898,
+          "iqr_ms": [
+            13.915437746618409,
+            14.16539525234839
+          ],
+          "requests": 2.0,
+          "metadata_requests": 0.0,
+          "index_requests": 1.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 2.0,
+          "body_bytes": 2430184.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 68.0,
+          "data_bytes": 2430116.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0532030252452174,
+      "pointwise_ci95": [
+        1.0477412785813027,
+        1.0608922690577993
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 30.382166492927354,
+          "iqr_ms": [
+            30.239468251238577,
+            30.58660375609179
+          ],
+          "requests": 4.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 22181907.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 22181907.0
+        },
+        "sharded": {
+          "median_ms": 32.18943750107428,
+          "iqr_ms": [
+            31.82922899577534,
+            32.29064599509002
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 22182179.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 272.0,
+          "data_bytes": 22181907.0
+        }
+      }
+    },
+    "http/open_array/Beef/all_band_crop/s64/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.055340152087306,
+      "pointwise_ci95": [
+        1.0508218291709923,
+        1.0598342855329417
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 57.95189550553914,
+          "iqr_ms": [
+            57.649020993267186,
+            58.08295824317611
+          ],
+          "requests": 8.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45935690.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 61.054041994793806,
+          "iqr_ms": [
+            60.62631299573695,
+            61.3131045101909
+          ],
+          "requests": 16.0,
+          "metadata_requests": 0.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45936234.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c0/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8943000800202714,
+      "pointwise_ci95": [
+        0.8919920040558426,
+        0.8976876811299159
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 787.3092079971684,
+          "iqr_ms": [
+            783.6793232418131,
+            791.0396874940488
+          ],
+          "requests": 240.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694936522.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 704.2237084970111,
+          "iqr_ms": [
+            703.6422182463866,
+            704.699072510266
+          ],
+          "requests": 60.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694940602.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c0/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.953643055184503,
+      "pointwise_ci95": [
+        0.9507874061597997,
+        0.9560903607467574
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 209.08035400498193,
+          "iqr_ms": [
+            208.27375974840834,
+            210.18382299735094
+          ],
+          "requests": 30.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174660506.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 199.10166650515748,
+          "iqr_ms": [
+            198.75169775696122,
+            199.79616625641938
+          ],
+          "requests": 15.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174661118.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c0/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9543766395294851,
+      "pointwise_ci95": [
+        0.9463343042592979,
+        0.9583348333506045
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 121.18262500007404,
+          "iqr_ms": [
+            120.5204164944007,
+            122.00797900004545
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 85135584.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 85135584.0
+        },
+        "sharded": {
+          "median_ms": 115.81343750003725,
+          "iqr_ms": [
+            115.37482299900148,
+            116.35579199355561
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 85135992.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 85135788.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c255/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8925780458465569,
+      "pointwise_ci95": [
+        0.889033671073,
+        0.8959081771548161
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 789.0118329960387,
+          "iqr_ms": [
+            786.6412504990876,
+            794.4258860115951
+          ],
+          "requests": 240.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694936522.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 704.0578539963462,
+          "iqr_ms": [
+            703.1443022424355,
+            704.8326142503356
+          ],
+          "requests": 60.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694940602.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c255/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9447715915722179,
+      "pointwise_ci95": [
+        0.9366752501483491,
+        0.9505569637898398
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 208.97120849986095,
+          "iqr_ms": [
+            207.06000999780372,
+            211.64358324676869
+          ],
+          "requests": 30.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 187326656.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 187326656.0
+        },
+        "sharded": {
+          "median_ms": 197.25725049647735,
+          "iqr_ms": [
+            196.86300000466872,
+            197.86919775651768
+          ],
+          "requests": 15.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 187327268.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 187327064.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c255/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9347662759172735,
+      "pointwise_ci95": [
+        0.9310552590644989,
+        0.9392547489021501
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 121.59981250442797,
+          "iqr_ms": [
+            120.90708274627104,
+            122.21235450851964
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 93833892.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 93833892.0
+        },
+        "sharded": {
+          "median_ms": 113.74214600073174,
+          "iqr_ms": [
+            112.97440600174014,
+            114.02635350168566
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 93834300.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 93834096.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c509/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.891594708921666,
+      "pointwise_ci95": [
+        0.8874750964991642,
+        0.897088635583713
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 790.1319790034904,
+          "iqr_ms": [
+            785.911593498895,
+            794.8175519923097
+          ],
+          "requests": 240.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694936522.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 704.861312508001,
+          "iqr_ms": [
+            703.535364507843,
+            706.1893857426185
+          ],
+          "requests": 60.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694940602.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c509/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9484741161034604,
+      "pointwise_ci95": [
+        0.9431626324853171,
+        0.9518517941583758
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 208.11787449929398,
+          "iqr_ms": [
+            206.93915600713808,
+            210.1540730072884
+          ],
+          "requests": 30.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 171289394.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 171289394.0
+        },
+        "sharded": {
+          "median_ms": 197.1357500005979,
+          "iqr_ms": [
+            196.75025024844217,
+            197.89647899960983
+          ],
+          "requests": 15.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 171290006.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 171289802.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c509/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9484432410441634,
+      "pointwise_ci95": [
+        0.9438236135335027,
+        0.953818990164595
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 119.08697949547786,
+          "iqr_ms": [
+            118.46070800675079,
+            120.4550834991096
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79482185.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79482185.0
+        },
+        "sharded": {
+          "median_ms": 112.94325000199024,
+          "iqr_ms": [
+            112.56885424518259,
+            113.36882300747675
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 79482593.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 79482389.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c63/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8926887473567082,
+      "pointwise_ci95": [
+        0.887226109343928,
+        0.8943112259735574
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 790.8517494943226,
+          "iqr_ms": [
+            787.384937506431,
+            794.0935832448304
+          ],
+          "requests": 240.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694936522.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 704.4003539995174,
+          "iqr_ms": [
+            703.5293332446599,
+            704.9473544939246
+          ],
+          "requests": 60.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694940602.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c63/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9489796937076931,
+      "pointwise_ci95": [
+        0.9428976809650893,
+        0.9570226236056962
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 210.55724999314407,
+          "iqr_ms": [
+            208.00198974757222,
+            212.5982392426522
+          ],
+          "requests": 30.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174660506.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 199.54018750286195,
+          "iqr_ms": [
+            199.04695824880037,
+            200.55752049665898
+          ],
+          "requests": 15.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174661118.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c63/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9539634873490648,
+      "pointwise_ci95": [
+        0.9500789904143846,
+        0.9572107246364403
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 121.05608300771564,
+          "iqr_ms": [
+            120.80308324948419,
+            121.57803124864586
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 85135584.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 85135584.0
+        },
+        "sharded": {
+          "median_ms": 115.60006249783328,
+          "iqr_ms": [
+            115.11173949475051,
+            116.10908325383207
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 85135992.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 85135788.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c64/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8919809682874561,
+      "pointwise_ci95": [
+        0.8895489062340244,
+        0.8935653903678494
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 789.9403539995546,
+          "iqr_ms": [
+            786.0504267446231,
+            793.0883752451336
+          ],
+          "requests": 240.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694936522.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 703.8698540054611,
+          "iqr_ms": [
+            703.1698437567684,
+            704.4939065053768
+          ],
+          "requests": 60.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694940602.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c64/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9520156386778025,
+      "pointwise_ci95": [
+        0.9428531138522331,
+        0.9571017794612422
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 210.25627099879785,
+          "iqr_ms": [
+            208.17654200800462,
+            212.63013550196774
+          ],
+          "requests": 30.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174660506.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 199.75756249186816,
+          "iqr_ms": [
+            199.07550025527598,
+            200.1047710000421
+          ],
+          "requests": 15.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174661118.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/open_array/Beef/single_band/c64/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9395279538035004,
+      "pointwise_ci95": [
+        0.935521128422722,
+        0.944124212784155
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 122.91864600410918,
+          "iqr_ms": [
+            122.23746849849704,
+            123.76029174993164
+          ],
+          "requests": 18.0,
+          "metadata_requests": 0.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 89550362.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 0.0,
+          "data_bytes": 89550362.0
+        },
+        "sharded": {
+          "median_ms": 115.59327100258088,
+          "iqr_ms": [
+            115.20551000648993,
+            115.79856275056954
+          ],
+          "requests": 12.0,
+          "metadata_requests": 0.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 89550770.0,
+          "metadata_bytes": 0.0,
+          "index_bytes": 204.0,
+          "data_bytes": 89550566.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9595537300943988,
+      "pointwise_ci95": [
+        0.9130935560558104,
+        1.0047492198484442
+      ],
+      "sharded_faster_blocks": 20,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 46.17216649785405,
+          "iqr_ms": [
+            43.26665673943353,
+            47.662937991844956
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 27884106.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 27883205.0
+        },
+        "sharded": {
+          "median_ms": 43.773124503786676,
+          "iqr_ms": [
+            42.55342674878193,
+            44.426395746995695
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 27884918.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 27883273.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9181581499064513,
+      "pointwise_ci95": [
+        0.9119841979527086,
+        0.9229213210451109
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 117.08474999613827,
+          "iqr_ms": [
+            116.15837474528234,
+            117.7701560081914
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 101185031.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 101184128.0
+        },
+        "sharded": {
+          "median_ms": 107.39714550436474,
+          "iqr_ms": [
+            106.9306557510572,
+            107.850249758485
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 101186115.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 544.0,
+          "data_bytes": 101184128.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9007645394365564,
+      "pointwise_ci95": [
+        0.8970996766797148,
+        0.9151890772300776
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 224.98391649423866,
+          "iqr_ms": [
+            219.53647924601682,
+            226.13465625909157
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411462.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 202.2081250033807,
+          "iqr_ms": [
+            201.40006225847173,
+            203.03154149951297
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200412545.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9489496142003565,
+      "pointwise_ci95": [
+        0.9374237518199677,
+        1.0215289235082805
+      ],
+      "sharded_faster_blocks": 17,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 47.46481250185752,
+          "iqr_ms": [
+            43.77912474592449,
+            48.56329150425154
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 28719370.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 28718469.0
+        },
+        "sharded": {
+          "median_ms": 45.06191700056661,
+          "iqr_ms": [
+            44.789239753299626,
+            45.67441650215187
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 28720182.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 28718537.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9146116081286887,
+      "pointwise_ci95": [
+        0.9050737765661898,
+        0.9193787578915107
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 119.19508350547403,
+          "iqr_ms": [
+            118.20844799876795,
+            119.97487550252117
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 103899130.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 103898227.0
+        },
+        "sharded": {
+          "median_ms": 108.82808350288542,
+          "iqr_ms": [
+            108.35064575803699,
+            109.85137500756537
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 103900214.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 544.0,
+          "data_bytes": 103898227.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9123486740034176,
+      "pointwise_ci95": [
+        0.9041590762402569,
+        0.9218578742831711
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 222.88914600358112,
+          "iqr_ms": [
+            221.5716767568665,
+            226.49896850634832
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 205794550.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205793648.0
+        },
+        "sharded": {
+          "median_ms": 203.8500415001181,
+          "iqr_ms": [
+            202.36836450203555,
+            206.09939625501283
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 205795633.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205794192.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9407243690456359,
+      "pointwise_ci95": [
+        0.9217478404118096,
+        0.9755597050566405
+      ],
+      "sharded_faster_blocks": 23,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 44.577854496310465,
+          "iqr_ms": [
+            42.127521006477764,
+            45.125520999135915
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 19689196.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 19688295.0
+        },
+        "sharded": {
+          "median_ms": 41.29268749966286,
+          "iqr_ms": [
+            40.67816700626281,
+            42.09974975674413
+          ],
+          "requests": 10.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 6.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 8.0,
+          "body_bytes": 19690008.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 19688363.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.071923664655392,
+      "pointwise_ci95": [
+        1.0619963752507138,
+        1.0840963708443243
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 57.84039599529933,
+          "iqr_ms": [
+            57.65563575187116,
+            58.472072501899675
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 36244655.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 36243752.0
+        },
+        "sharded": {
+          "median_ms": 62.21672899846453,
+          "iqr_ms": [
+            61.72390625215485,
+            62.825615001202095
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 36245739.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 544.0,
+          "data_bytes": 36243752.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0481547027447111,
+      "pointwise_ci95": [
+        1.039133688137719,
+        1.059743188956313
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 96.06558349332772,
+          "iqr_ms": [
+            95.20480225546635,
+            96.5677605017845
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 55165623.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 55164721.0
+        },
+        "sharded": {
+          "median_ms": 100.11347900581313,
+          "iqr_ms": [
+            99.75685400422662,
+            101.69822900206782
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 16.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 32.0,
+          "body_bytes": 55167250.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 1088.0,
+          "data_bytes": 55164721.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0638758382807292,
+      "pointwise_ci95": [
+        1.0558333665069561,
+        1.0745344353140105
+      ],
+      "sharded_faster_blocks": 2,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 19.51504199678311,
+          "iqr_ms": [
+            19.248666747444076,
+            19.822374746581772
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 9748157.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 9747256.0
+        },
+        "sharded": {
+          "median_ms": 20.821479498408735,
+          "iqr_ms": [
+            20.691333251306787,
+            20.962770740879932
+          ],
+          "requests": 2.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 0.0,
+          "body_bytes": 9748765.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 9747324.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0808409147863849,
+      "pointwise_ci95": [
+        1.0720430965924699,
+        1.0912845253653412
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 34.0366254968103,
+          "iqr_ms": [
+            33.87797974937712,
+            34.29769775539171
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 22182810.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 22181907.0
+        },
+        "sharded": {
+          "median_ms": 36.82039550039917,
+          "iqr_ms": [
+            36.29573925718432,
+            37.356718497903785
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 22183622.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 22181907.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s128/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.068956496533715,
+      "pointwise_ci95": [
+        1.0608221496132129,
+        1.0744659976517208
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 61.189520500192884,
+          "iqr_ms": [
+            60.70964574973914,
+            61.71783275931375
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45936592.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 65.66606200794922,
+          "iqr_ms": [
+            65.05562500387896,
+            66.12658325684606
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45937675.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.7176427760206543,
+      "pointwise_ci95": [
+        0.7079719447912359,
+        0.8119047526535809
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 128.2963954945444,
+          "iqr_ms": [
+            110.28811501091695,
+            129.52343775032205
+          ],
+          "requests": 26.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79521765.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79520864.0
+        },
+        "sharded": {
+          "median_ms": 91.03441650222521,
+          "iqr_ms": [
+            90.33946874842513,
+            91.99163549783407
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 79522917.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 340.0,
+          "data_bytes": 79521136.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8994704685256112,
+      "pointwise_ci95": [
+        0.8917722089343902,
+        0.9111103355548806
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 173.85347899835324,
+          "iqr_ms": [
+            170.60585400395212,
+            175.23379149497487
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 153068187.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 153067284.0
+        },
+        "sharded": {
+          "median_ms": 155.57383350096643,
+          "iqr_ms": [
+            155.09612525056582,
+            156.39858349459246
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 153069271.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 153067556.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.893214839546944,
+      "pointwise_ci95": [
+        0.8863183127638907,
+        0.9046614755684227
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 227.77174999646377,
+          "iqr_ms": [
+            221.91519800253445,
+            230.08043724985328
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411462.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 203.44639600079972,
+          "iqr_ms": [
+            202.46652075002203,
+            204.0581662513432
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200412545.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8348347707711112,
+      "pointwise_ci95": [
+        0.7475600152274688,
+        0.8402776872299332
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 113.13022949616425,
+          "iqr_ms": [
+            112.20504174707457,
+            128.69518700244953
+          ],
+          "requests": 26.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79575646.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79574745.0
+        },
+        "sharded": {
+          "median_ms": 94.50974949868396,
+          "iqr_ms": [
+            93.81279175067903,
+            95.1020417487598
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 79576798.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 340.0,
+          "data_bytes": 79575017.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8785847027551521,
+      "pointwise_ci95": [
+        0.8710978483056835,
+        0.8909998362164958
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 179.84425000759074,
+          "iqr_ms": [
+            176.90679174484103,
+            180.92009400061215
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 155958047.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 155957144.0
+        },
+        "sharded": {
+          "median_ms": 157.44856250967132,
+          "iqr_ms": [
+            156.58909375270014,
+            158.12075024223304
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 155959131.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 155957416.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8868676591908746,
+      "pointwise_ci95": [
+        0.8744006802824011,
+        0.8947174178534696
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 232.04629200336058,
+          "iqr_ms": [
+            228.0461562477285,
+            234.65655249674455
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 205794550.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205793648.0
+        },
+        "sharded": {
+          "median_ms": 204.99935450061457,
+          "iqr_ms": [
+            203.49147949673352,
+            206.64665649746894
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 205795633.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 205794192.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8602501406420668,
+      "pointwise_ci95": [
+        0.8547094948901968,
+        0.8646949517689637
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 104.00462499819696,
+          "iqr_ms": [
+            103.64699025376467,
+            104.45048925612355
+          ],
+          "requests": 26.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 25.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 58044588.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 58043687.0
+        },
+        "sharded": {
+          "median_ms": 89.66545799921732,
+          "iqr_ms": [
+            88.81173975532874,
+            90.24820775448461
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 5.0,
+          "data_requests": 13.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 14.0,
+          "body_bytes": 58045740.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 340.0,
+          "data_bytes": 58043959.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9057525058822649,
+      "pointwise_ci95": [
+        0.9008088286300344,
+        0.9072827298448314
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 170.47666649887105,
+          "iqr_ms": [
+            170.16649974902975,
+            171.46365574808442
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 24.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 129192707.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 129191804.0
+        },
+        "sharded": {
+          "median_ms": 154.49793750303797,
+          "iqr_ms": [
+            153.41525999610894,
+            154.89847924254718
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 12.0,
+          "body_bytes": 129193791.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 129192076.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9207061496479687,
+      "pointwise_ci95": [
+        0.9120509599169451,
+        0.9248948670855128
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 194.9312709912192,
+          "iqr_ms": [
+            194.3984267563792,
+            196.02977050089976
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 129226626.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 129225724.0
+        },
+        "sharded": {
+          "median_ms": 179.8399379986222,
+          "iqr_ms": [
+            178.58774024716695,
+            180.31401025291416
+          ],
+          "requests": 49.0,
+          "metadata_requests": 1.0,
+          "index_requests": 16.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 48.0,
+          "body_bytes": 129228253.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 1088.0,
+          "data_bytes": 129225724.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.72945224828821,
+      "pointwise_ci95": [
+        0.7231816465433509,
+        0.7387438644253037
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 84.610812496976,
+          "iqr_ms": [
+            84.18751024146331,
+            85.06547874276293
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 43005041.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 43004140.0
+        },
+        "sharded": {
+          "median_ms": 61.61877049453324,
+          "iqr_ms": [
+            60.980353999184445,
+            62.68857249597204
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 4.0,
+          "range_requests": 0.0,
+          "body_bytes": 43005853.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 43004412.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.032057712233918,
+      "pointwise_ci95": [
+        1.026575273515134,
+        1.0354540868284055
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 62.53158350591548,
+          "iqr_ms": [
+            62.10898925201036,
+            63.117135996435536
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45936593.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 64.35322949982947,
+          "iqr_ms": [
+            63.9398014973267,
+            64.96605249776621
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 12.0,
+          "body_bytes": 45937405.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s256/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.112235594525223,
+      "pointwise_ci95": [
+        1.0984910487510637,
+        1.1244942190652023
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 62.459020999085624,
+          "iqr_ms": [
+            61.98463599503157,
+            62.948124494141666
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45936592.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 69.35808299749624,
+          "iqr_ms": [
+            68.42432300254586,
+            70.28792675555451
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45937675.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/boundary_offset/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.1035420271275047,
+      "pointwise_ci95": [
+        1.094858912411621,
+        1.1129402854020536
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 18.329292004636955,
+          "iqr_ms": [
+            18.106302748492453,
+            18.550677003077
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 12038057.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 12037156.0
+        },
+        "sharded": {
+          "median_ms": 20.143687004747335,
+          "iqr_ms": [
+            19.957010248617735,
+            20.341094001196325
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 12038869.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 272.0,
+          "data_bytes": 12037156.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/boundary_offset/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9339697274766393,
+      "pointwise_ci95": [
+        0.9267442582637024,
+        0.9447157018880694
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 114.41327050852124,
+          "iqr_ms": [
+            112.82672850211384,
+            115.64408349659061
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 101185031.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 101184128.0
+        },
+        "sharded": {
+          "median_ms": 106.83808299654629,
+          "iqr_ms": [
+            106.15164549381007,
+            107.20802101059235
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 101186115.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 544.0,
+          "data_bytes": 101184128.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/boundary_offset/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.911808343149462,
+      "pointwise_ci95": [
+        0.9064845311884364,
+        0.9236632581524767
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 222.4349375028396,
+          "iqr_ms": [
+            220.0811455040821,
+            223.0618852445332
+          ],
+          "requests": 33.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 32.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 200411462.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200410560.0
+        },
+        "sharded": {
+          "median_ms": 202.43127099092817,
+          "iqr_ms": [
+            201.12764549412532,
+            203.38090624500182
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 8.0,
+          "range_requests": 0.0,
+          "body_bytes": 200412545.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 200411104.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/center/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.070809273058342,
+      "pointwise_ci95": [
+        1.0580645106352917,
+        1.0850213040470005
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 19.109687498712447,
+          "iqr_ms": [
+            18.944697505503427,
+            19.42962475004606
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 12849927.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 12849026.0
+        },
+        "sharded": {
+          "median_ms": 20.486645997152664,
+          "iqr_ms": [
+            20.17997924485826,
+            20.866771006694762
+          ],
+          "requests": 7.0,
+          "metadata_requests": 1.0,
+          "index_requests": 2.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 6.0,
+          "body_bytes": 12850603.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 136.0,
+          "data_bytes": 12849026.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/center/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0061271306788524,
+      "pointwise_ci95": [
+        1.0011186580743163,
+        1.022732728020067
+      ],
+      "sharded_faster_blocks": 9,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 60.70677100069588,
+          "iqr_ms": [
+            60.37527099761064,
+            61.29557324675261
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 52449795.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 52448892.0
+        },
+        "sharded": {
+          "median_ms": 61.36891699861735,
+          "iqr_ms": [
+            60.98103100521257,
+            62.15032324689673
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 12.0,
+          "body_bytes": 52450607.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 52448892.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/center/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9509143812480041,
+      "pointwise_ci95": [
+        0.9450190428045087,
+        0.9550407717671898
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 114.065229499829,
+          "iqr_ms": [
+            113.25540625693975,
+            115.06137549804407
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 104508711.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 104507809.0
+        },
+        "sharded": {
+          "median_ms": 108.22768750222167,
+          "iqr_ms": [
+            107.60117725294549,
+            109.12535400348133
+          ],
+          "requests": 25.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 16.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 24.0,
+          "body_bytes": 104509794.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 544.0,
+          "data_bytes": 104507809.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/far_edge/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9897053814480244,
+      "pointwise_ci95": [
+        0.9758666033245955,
+        0.9989080470079584
+      ],
+      "sharded_faster_blocks": 21,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 17.42339599877596,
+          "iqr_ms": [
+            17.155260749859735,
+            17.68332275969442
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 8280516.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 8279615.0
+        },
+        "sharded": {
+          "median_ms": 17.163083495688625,
+          "iqr_ms": [
+            17.046531251253327,
+            17.335177002678392
+          ],
+          "requests": 2.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 1.0,
+          "range_requests": 0.0,
+          "body_bytes": 8281124.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 8279683.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/far_edge/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0613513918967412,
+      "pointwise_ci95": [
+        1.0568493975363653,
+        1.0672654399698518
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 30.609333502070513,
+          "iqr_ms": [
+            30.327479005791247,
+            30.754229755984852
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 17928579.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 17927676.0
+        },
+        "sharded": {
+          "median_ms": 32.450687504024245,
+          "iqr_ms": [
+            32.15904149328708,
+            32.63794849772239
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 17929391.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 17927676.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/far_edge/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0766069482319067,
+      "pointwise_ci95": [
+        1.072497769612947,
+        1.084617800924357
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 44.59177050011931,
+          "iqr_ms": [
+            44.32950025511673,
+            45.09290599526139
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 17945538.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 17944636.0
+        },
+        "sharded": {
+          "median_ms": 48.142624502361286,
+          "iqr_ms": [
+            47.78094799257815,
+            48.589041751256445
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 17946621.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 544.0,
+          "data_bytes": 17944636.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/origin_aligned/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0519683404830156,
+      "pointwise_ci95": [
+        1.0417183520146551,
+        1.0613317514295368
+      ],
+      "sharded_faster_blocks": 1,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 14.698603998112958,
+          "iqr_ms": [
+            14.60937449519406,
+            14.81678100390127
+          ],
+          "requests": 2.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 2431017.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 2430116.0
+        },
+        "sharded": {
+          "median_ms": 15.43324999511242,
+          "iqr_ms": [
+            15.340697751526022,
+            15.561718253593426
+          ],
+          "requests": 3.0,
+          "metadata_requests": 1.0,
+          "index_requests": 1.0,
+          "data_requests": 1.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 2.0,
+          "body_bytes": 2431625.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 68.0,
+          "data_bytes": 2430116.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/origin_aligned/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0459267880850769,
+      "pointwise_ci95": [
+        1.0372824671195195,
+        1.0665673616453142
+      ],
+      "sharded_faster_blocks": 3,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 33.216916999663226,
+          "iqr_ms": [
+            32.84776024520397,
+            33.67012499802513
+          ],
+          "requests": 5.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 22182810.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 22181907.0
+        },
+        "sharded": {
+          "median_ms": 34.75508399424143,
+          "iqr_ms": [
+            34.655802497582044,
+            35.191343751648674
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 4.0,
+          "data_requests": 4.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 8.0,
+          "body_bytes": 22183622.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 272.0,
+          "data_bytes": 22181907.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/all_band_crop/s64/origin_aligned/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 1.0569813396437122,
+      "pointwise_ci95": [
+        1.0516098088648522,
+        1.0623130916870078
+      ],
+      "sharded_faster_blocks": 0,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 59.9760624972987,
+          "iqr_ms": [
+            59.60846850211965,
+            60.39783375308616
+          ],
+          "requests": 9.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 45936592.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 45935690.0
+        },
+        "sharded": {
+          "median_ms": 63.298958499217406,
+          "iqr_ms": [
+            62.8226872504456,
+            64.00260426016757
+          ],
+          "requests": 17.0,
+          "metadata_requests": 1.0,
+          "index_requests": 8.0,
+          "data_requests": 8.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 16.0,
+          "body_bytes": 45937675.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 544.0,
+          "data_bytes": 45935690.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c0/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8922145760721198,
+      "pointwise_ci95": [
+        0.889805846318312,
+        0.8979380118762492
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 791.665541997645,
+          "iqr_ms": [
+            788.72244800732,
+            796.9517287492636
+          ],
+          "requests": 241.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694937423.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 706.4230415053316,
+          "iqr_ms": [
+            704.8874684915063,
+            707.3906142504711
+          ],
+          "requests": 61.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694942043.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c0/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9507387530547375,
+      "pointwise_ci95": [
+        0.945394914055665,
+        0.9601966546305332
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 213.39633299794514,
+          "iqr_ms": [
+            211.24372849590145,
+            214.55487499406445
+          ],
+          "requests": 31.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174661409.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 202.2309794992907,
+          "iqr_ms": [
+            201.2681669984886,
+            202.94731300964486
+          ],
+          "requests": 16.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174662561.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c0/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9721678056954126,
+      "pointwise_ci95": [
+        0.9573837391196163,
+        0.9799031306060106
+      ],
+      "sharded_faster_blocks": 26,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 124.25112500204705,
+          "iqr_ms": [
+            122.4086870024621,
+            125.37186450572335
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 85136486.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 85135584.0
+        },
+        "sharded": {
+          "median_ms": 120.504478996736,
+          "iqr_ms": [
+            119.16512524840073,
+            121.2757915018301
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 85137433.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 85135788.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c255/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8930876644135843,
+      "pointwise_ci95": [
+        0.889031483144627,
+        0.895315595939141
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 791.1744794982951,
+          "iqr_ms": [
+            787.1274375029316,
+            795.6400934999692
+          ],
+          "requests": 241.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694937423.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 706.3689375063404,
+          "iqr_ms": [
+            704.921208001906,
+            706.9377287552925
+          ],
+          "requests": 61.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694942043.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c255/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9411999840617951,
+      "pointwise_ci95": [
+        0.9276344003085009,
+        0.9476748943080687
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 211.07687500625616,
+          "iqr_ms": [
+            209.45552050397964,
+            213.871593503427
+          ],
+          "requests": 31.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 187327559.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 187326656.0
+        },
+        "sharded": {
+          "median_ms": 198.79787549871253,
+          "iqr_ms": [
+            197.48941674697562,
+            200.3080935064645
+          ],
+          "requests": 16.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 187328711.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 204.0,
+          "data_bytes": 187327064.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c255/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9545261591137724,
+      "pointwise_ci95": [
+        0.948442515501217,
+        0.958654341923566
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 125.01206249726238,
+          "iqr_ms": [
+            124.01443724957062,
+            126.35901075191214
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 93834794.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 93833892.0
+        },
+        "sharded": {
+          "median_ms": 119.13866650138516,
+          "iqr_ms": [
+            118.56304125467432,
+            119.72440624958836
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 93835741.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 93834096.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c509/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8912997083015967,
+      "pointwise_ci95": [
+        0.888943946036068,
+        0.8950919114542528
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 792.9544579965295,
+          "iqr_ms": [
+            788.5832920037501,
+            797.8854685097758
+          ],
+          "requests": 241.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694937423.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 706.458416498208,
+          "iqr_ms": [
+            704.717635500856,
+            707.6449585001683
+          ],
+          "requests": 61.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694942043.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c509/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9502952992507375,
+      "pointwise_ci95": [
+        0.9460556160953444,
+        0.9618559680351431
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 209.01175050676102,
+          "iqr_ms": [
+            207.88382249884307,
+            211.33739549986785
+          ],
+          "requests": 31.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 171290297.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 171289394.0
+        },
+        "sharded": {
+          "median_ms": 199.63014550012304,
+          "iqr_ms": [
+            197.36934374668635,
+            200.18512550086598
+          ],
+          "requests": 16.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 171291449.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 204.0,
+          "data_bytes": 171289802.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c509/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9700783827606534,
+      "pointwise_ci95": [
+        0.9514256839665023,
+        0.9746518289143818
+      ],
+      "sharded_faster_blocks": 27,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 121.97472900152206,
+          "iqr_ms": [
+            120.04606225309544,
+            123.64547850302188
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 79483087.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 79482185.0
+        },
+        "sharded": {
+          "median_ms": 117.81360450549982,
+          "iqr_ms": [
+            116.2392917467514,
+            118.37755200031097
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 79484034.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 79482389.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c63/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.8958752127503798,
+      "pointwise_ci95": [
+        0.8924334392983251,
+        0.8980353301589783
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 788.4507290000329,
+          "iqr_ms": [
+            785.418582996499,
+            792.4486147567222
+          ],
+          "requests": 241.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694937423.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 705.7963539991761,
+          "iqr_ms": [
+            704.3111670027429,
+            707.1475730008387
+          ],
+          "requests": 61.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694942043.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c63/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9496267146599304,
+      "pointwise_ci95": [
+        0.9438218846276011,
+        0.9546883819143923
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 212.9391045018565,
+          "iqr_ms": [
+            209.6816562479944,
+            214.2560207466886
+          ],
+          "requests": 31.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174661409.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 201.7590830073459,
+          "iqr_ms": [
+            200.97582275047898,
+            202.69281224318547
+          ],
+          "requests": 16.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174662561.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c63/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9706813349709875,
+      "pointwise_ci95": [
+        0.9631553662473966,
+        0.9819713059007493
+      ],
+      "sharded_faster_blocks": 28,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 123.70406249829102,
+          "iqr_ms": [
+            122.34884399731527,
+            125.45087524995324
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 85136486.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 85135584.0
+        },
+        "sharded": {
+          "median_ms": 120.23579150263686,
+          "iqr_ms": [
+            119.5419999967271,
+            121.18659424959333
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 85137433.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 85135788.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c64/full_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.893240959261699,
+      "pointwise_ci95": [
+        0.8885730391145708,
+        0.9006875231876512
+      ],
+      "sharded_faster_blocks": 30,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 792.122353996092,
+          "iqr_ms": [
+            784.3971667498408,
+            796.4843330009899
+          ],
+          "requests": 241.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 240.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 694937423.0,
+          "metadata_bytes": 901.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694936522.0
+        },
+        "sharded": {
+          "median_ms": 706.3744170081918,
+          "iqr_ms": [
+            704.8982397463988,
+            709.102802502457
+          ],
+          "requests": 61.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 60.0,
+          "whole_shard_requests": 60.0,
+          "range_requests": 0.0,
+          "body_bytes": 694942043.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 0.0,
+          "data_bytes": 694940602.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c64/balanced": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.948316245180318,
+      "pointwise_ci95": [
+        0.9425852808912897,
+        0.9547814116156922
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 212.1494375023758,
+          "iqr_ms": [
+            210.24207274604123,
+            214.7482082436909
+          ],
+          "requests": 31.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 30.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 174661409.0,
+          "metadata_bytes": 903.0,
+          "index_bytes": 0.0,
+          "data_bytes": 174660506.0
+        },
+        "sharded": {
+          "median_ms": 201.92099999985658,
+          "iqr_ms": [
+            200.72086525033228,
+            202.55407300282968
+          ],
+          "requests": 16.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 12.0,
+          "whole_shard_requests": 6.0,
+          "range_requests": 9.0,
+          "body_bytes": 174662561.0,
+          "metadata_bytes": 1443.0,
+          "index_bytes": 204.0,
+          "data_bytes": 174660914.0
+        }
+      }
+    },
+    "http/fresh_reader/Beef/single_band/c64/shallow_spectrum": {
+      "sharded_over_unsharded_median_paired_latency_ratio": 0.9543339347132693,
+      "pointwise_ci95": [
+        0.943513256223266,
+        0.9633310461321103
+      ],
+      "sharded_faster_blocks": 29,
+      "conditions": {
+        "unsharded": {
+          "median_ms": 126.24725000205217,
+          "iqr_ms": [
+            124.4464900046296,
+            127.34453150187619
+          ],
+          "requests": 19.0,
+          "metadata_requests": 1.0,
+          "index_requests": 0.0,
+          "data_requests": 18.0,
+          "whole_shard_requests": 0.0,
+          "range_requests": 0.0,
+          "body_bytes": 89551264.0,
+          "metadata_bytes": 902.0,
+          "index_bytes": 0.0,
+          "data_bytes": 89550362.0
+        },
+        "sharded": {
+          "median_ms": 120.6420210073702,
+          "iqr_ms": [
+            119.52507324895123,
+            121.1204067512881
+          ],
+          "requests": 13.0,
+          "metadata_requests": 1.0,
+          "index_requests": 3.0,
+          "data_requests": 9.0,
+          "whole_shard_requests": 3.0,
+          "range_requests": 9.0,
+          "body_bytes": 89552211.0,
+          "metadata_bytes": 1441.0,
+          "index_bytes": 204.0,
+          "data_bytes": 89550566.0
+        }
+      }
+    }
+  }
+}

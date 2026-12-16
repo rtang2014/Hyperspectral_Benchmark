@@ -1,0 +1,467 @@
+{
+  "cases": {
+    "Beef/viewport/c0/center": {
+      "dataset": "Beef",
+      "channel": 0,
+      "median_seconds": {
+        "stored": 0.0022858340016682632,
+        "roi_successive": 0.00801008399866987,
+        "chunk_aware_exact": 0.00793774999328889
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.482645216654339,
+          "min_paired_ratio": 3.4499696492876284,
+          "max_paired_ratio": 3.6109751443164324
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.451195649098824,
+          "min_paired_ratio": 3.4280667348483385,
+          "max_paired_ratio": 3.555339776538562
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0091126585546455,
+          "min_paired_ratio": 1.0010844964404744,
+          "max_paired_ratio": 1.0264218609256504
+        }
+      }
+    },
+    "Beef/viewport/c31/center": {
+      "dataset": "Beef",
+      "channel": 31,
+      "median_seconds": {
+        "stored": 0.0022646669967798516,
+        "roi_successive": 0.007980957998370286,
+        "chunk_aware_exact": 0.00800537499890197
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.5241198859339917,
+          "min_paired_ratio": 3.5069868960969495,
+          "max_paired_ratio": 3.562269049499972
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.534901603761117,
+          "min_paired_ratio": 3.4613478645685856,
+          "max_paired_ratio": 3.5609365585920747
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.006869468119028,
+          "min_paired_ratio": 0.9914190454594629,
+          "max_paired_ratio": 1.0131853351105038
+        }
+      }
+    },
+    "Beef/viewport/c32/center": {
+      "dataset": "Beef",
+      "channel": 32,
+      "median_seconds": {
+        "stored": 0.002290834003360942,
+        "roi_successive": 0.008023707996471785,
+        "chunk_aware_exact": 0.007915957998193335
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.513889946427445,
+          "min_paired_ratio": 3.473207569927591,
+          "max_paired_ratio": 3.5642437834859306
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.484400618023025,
+          "min_paired_ratio": 3.4233711348891065,
+          "max_paired_ratio": 3.516379720922405
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0145577073226386,
+          "min_paired_ratio": 1.0046541693002466,
+          "max_paired_ratio": 1.0171343383231009
+        }
+      }
+    },
+    "Beef/viewport/c255/center": {
+      "dataset": "Beef",
+      "channel": 255,
+      "median_seconds": {
+        "stored": 0.002249124998343177,
+        "roi_successive": 0.007995250001840759,
+        "chunk_aware_exact": 0.007962167001096532
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.535943600001967,
+          "min_paired_ratio": 3.481018027870404,
+          "max_paired_ratio": 3.554826880555984
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.5379991384628884,
+          "min_paired_ratio": 3.510742348697949,
+          "max_paired_ratio": 3.556742758024836
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 0.9986614389915682,
+          "min_paired_ratio": 0.9838945380248905,
+          "max_paired_ratio": 1.0072656331806429
+        }
+      }
+    },
+    "Beef/viewport/c509/center": {
+      "dataset": "Beef",
+      "channel": 509,
+      "median_seconds": {
+        "stored": 0.0023057079961290583,
+        "roi_successive": 0.008013958002266008,
+        "chunk_aware_exact": 0.007894916998338886
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.4957266985228195,
+          "min_paired_ratio": 3.3668765769429942,
+          "max_paired_ratio": 3.55941064609295
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.3980703597461175,
+          "min_paired_ratio": 3.3019925587975223,
+          "max_paired_ratio": 3.5825050759872203
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0063067170660362,
+          "min_paired_ratio": 0.9935535527781754,
+          "max_paired_ratio": 1.0287387630149007
+        }
+      }
+    },
+    "Canola/viewport/c0/center": {
+      "dataset": "Canola",
+      "channel": 0,
+      "median_seconds": {
+        "stored": 0.0021195000008447096,
+        "roi_successive": 0.009019791999890003,
+        "chunk_aware_exact": 0.008948540998972021
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 4.31461806790648,
+          "min_paired_ratio": 3.9833879194084,
+          "max_paired_ratio": 4.392055643170199
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 4.222005659545012,
+          "min_paired_ratio": 3.9833143840916816,
+          "max_paired_ratio": 4.455578971943288
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0098289300175165,
+          "min_paired_ratio": 0.9857429687200937,
+          "max_paired_ratio": 1.0361320772756677
+        }
+      }
+    },
+    "Canola/viewport/c27/center": {
+      "dataset": "Canola",
+      "channel": 27,
+      "median_seconds": {
+        "stored": 0.002108125001541339,
+        "roi_successive": 0.008800499999779277,
+        "chunk_aware_exact": 0.008873667000443675
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 4.2061510161346085,
+          "min_paired_ratio": 4.113860425776032,
+          "max_paired_ratio": 4.247461229759897
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 4.198399050144852,
+          "min_paired_ratio": 4.124565948753847,
+          "max_paired_ratio": 4.315163659432485
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 0.9873783866067254,
+          "min_paired_ratio": 0.9754943502323827,
+          "max_paired_ratio": 1.0297959306586384
+        }
+      }
+    },
+    "Canola/viewport/c28/center": {
+      "dataset": "Canola",
+      "channel": 28,
+      "median_seconds": {
+        "stored": 0.0020886249985778704,
+        "roi_successive": 0.008493499997712206,
+        "chunk_aware_exact": 0.008468166000966448
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 4.066550962233703,
+          "min_paired_ratio": 3.923399065322402,
+          "max_paired_ratio": 4.104001626314153
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 4.079651862350714,
+          "min_paired_ratio": 3.9020833256138565,
+          "max_paired_ratio": 4.1557043539086544
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0048769792170749,
+          "min_paired_ratio": 0.9773645377711537,
+          "max_paired_ratio": 1.0059685886896754
+        }
+      }
+    },
+    "Canola/viewport/c112/center": {
+      "dataset": "Canola",
+      "channel": 112,
+      "median_seconds": {
+        "stored": 0.0021595829966827296,
+        "roi_successive": 0.00848079099523602,
+        "chunk_aware_exact": 0.008597000000008848
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.9942507488111274,
+          "min_paired_ratio": 3.876285848219585,
+          "max_paired_ratio": 4.029325761836212
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.962376805804253,
+          "min_paired_ratio": 3.893054824445471,
+          "max_paired_ratio": 4.225191768408146
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 0.9782728998770237,
+          "min_paired_ratio": 0.9531789986141255,
+          "max_paired_ratio": 1.0259939633344544
+        }
+      }
+    },
+    "Canola/viewport/c223/center": {
+      "dataset": "Canola",
+      "channel": 223,
+      "median_seconds": {
+        "stored": 0.0021213330037426203,
+        "roi_successive": 0.008414707997872028,
+        "chunk_aware_exact": 0.008439999997790437
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.9506679160904445,
+          "min_paired_ratio": 3.7535375447133013,
+          "max_paired_ratio": 4.019043712877163
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.9002464829154775,
+          "min_paired_ratio": 3.6993871058790644,
+          "max_paired_ratio": 4.049372666552529
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0146376784273754,
+          "min_paired_ratio": 0.958103275598858,
+          "max_paired_ratio": 1.0302482896832574
+        }
+      }
+    },
+    "Geo/viewport/c0/center": {
+      "dataset": "Geo",
+      "channel": 0,
+      "median_seconds": {
+        "stored": 0.0029172080030548386,
+        "roi_successive": 0.010509500003536232,
+        "chunk_aware_exact": 0.010529375002079178
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.6025884998707345,
+          "min_paired_ratio": 3.4772815038522698,
+          "max_paired_ratio": 3.659682957654087
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.5968895566063996,
+          "min_paired_ratio": 3.5387410371510604,
+          "max_paired_ratio": 3.6472354415937684
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0015844087439014,
+          "min_paired_ratio": 0.9815420634039035,
+          "max_paired_ratio": 1.0131119981291
+        }
+      }
+    },
+    "Geo/viewport/c5/center": {
+      "dataset": "Geo",
+      "channel": 5,
+      "median_seconds": {
+        "stored": 0.0029925419948995113,
+        "roi_successive": 0.010527708996960428,
+        "chunk_aware_exact": 0.010400915998616256
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.5584155620495657,
+          "min_paired_ratio": 3.3034461442568213,
+          "max_paired_ratio": 3.5810876781071412
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.521258059738052,
+          "min_paired_ratio": 3.2364766947207464,
+          "max_paired_ratio": 3.550575455617816
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0102939148811505,
+          "min_paired_ratio": 1.007583939099747,
+          "max_paired_ratio": 1.020692084588563
+        }
+      }
+    },
+    "Geo/viewport/c6/center": {
+      "dataset": "Geo",
+      "channel": 6,
+      "median_seconds": {
+        "stored": 0.002955542004201561,
+        "roi_successive": 0.010414667005534284,
+        "chunk_aware_exact": 0.010550541999691632
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.590500486698148,
+          "min_paired_ratio": 3.459688072786322,
+          "max_paired_ratio": 3.621478090159377
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.6060540034924085,
+          "min_paired_ratio": 3.4547364706315116,
+          "max_paired_ratio": 3.670605314347225
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 0.9894983450061157,
+          "min_paired_ratio": 0.9765139523061517,
+          "max_paired_ratio": 1.0014332792665674
+        }
+      }
+    },
+    "Geo/viewport/c89/center": {
+      "dataset": "Geo",
+      "channel": 89,
+      "median_seconds": {
+        "stored": 0.0030030830021132715,
+        "roi_successive": 0.010871417005546391,
+        "chunk_aware_exact": 0.010726374996011145
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 3.62844160659275,
+          "min_paired_ratio": 3.574999194823524,
+          "max_paired_ratio": 3.665831419438392
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 3.5734543488503903,
+          "min_paired_ratio": 3.4398600395581664,
+          "max_paired_ratio": 3.706709661213167
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.015387703990132,
+          "min_paired_ratio": 0.9880199028799821,
+          "max_paired_ratio": 1.0392862365652282
+        }
+      }
+    },
+    "Geo/viewport/c177/center": {
+      "dataset": "Geo",
+      "channel": 177,
+      "median_seconds": {
+        "stored": 0.0027042920046369545,
+        "roi_successive": 0.00795545800065156,
+        "chunk_aware_exact": 0.007928541002911516
+      },
+      "paired_ratios": {
+        "roi_over_stored": {
+          "median_paired_ratio": 2.9772735277642233,
+          "min_paired_ratio": 2.6567505536022247,
+          "max_paired_ratio": 3.040432791379129
+        },
+        "exact_over_stored": {
+          "median_paired_ratio": 2.957751970570057,
+          "min_paired_ratio": 2.711075736585903,
+          "max_paired_ratio": 3.0239009995599755
+        },
+        "roi_over_exact": {
+          "median_paired_ratio": 1.0054670413553748,
+          "min_paired_ratio": 0.9799617612114034,
+          "max_paired_ratio": 1.0094371546126095
+        }
+      }
+    }
+  },
+  "aggregates": {
+    "Beef": {
+      "roi_over_stored": {
+        "median_across_channels": 3.513889946427445,
+        "range_across_channels": [
+          3.482645216654339,
+          3.535943600001967
+        ]
+      },
+      "exact_over_stored": {
+        "median_across_channels": 3.484400618023025,
+        "range_across_channels": [
+          3.3980703597461175,
+          3.5379991384628884
+        ]
+      },
+      "roi_over_exact": {
+        "median_across_channels": 1.006869468119028,
+        "range_across_channels": [
+          0.9986614389915682,
+          1.0145577073226386
+        ]
+      }
+    },
+    "Canola": {
+      "roi_over_stored": {
+        "median_across_channels": 4.066550962233703,
+        "range_across_channels": [
+          3.9506679160904445,
+          4.31461806790648
+        ]
+      },
+      "exact_over_stored": {
+        "median_across_channels": 4.079651862350714,
+        "range_across_channels": [
+          3.9002464829154775,
+          4.222005659545012
+        ]
+      },
+      "roi_over_exact": {
+        "median_across_channels": 1.0048769792170749,
+        "range_across_channels": [
+          0.9782728998770237,
+          1.0146376784273754
+        ]
+      }
+    },
+    "Geo": {
+      "roi_over_stored": {
+        "median_across_channels": 3.590500486698148,
+        "range_across_channels": [
+          2.9772735277642233,
+          3.62844160659275
+        ]
+      },
+      "exact_over_stored": {
+        "median_across_channels": 3.5734543488503903,
+        "range_across_channels": [
+          2.957751970570057,
+          3.6060540034924085
+        ]
+      },
+      "roi_over_exact": {
+        "median_across_channels": 1.0054670413553748,
+        "range_across_channels": [
+          0.9894983450061157,
+          1.015387703990132
+        ]
+      }
+    }
+  },
+  "timed_rows": 225,
+  "all_exact_equal": true
+}

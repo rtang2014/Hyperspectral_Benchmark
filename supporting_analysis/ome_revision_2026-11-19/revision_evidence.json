@@ -1,0 +1,526 @@
+{
+  "date": "2026-11-19",
+  "scope": "Metadata inspection and deterministic manifest analysis; no new timings or sharding experiment.",
+  "amplification_method": "Intersected nominal full chunks times float64 item size, including padded edge chunks; estimates, not decoder instrumentation.",
+  "read_amplification": [
+    {
+      "selection": "Beef/single_band/c0",
+      "logical_bytes": 7727456,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 4010803200,
+          "estimated_decoded_amplification": 519.0328097630061,
+          "intersected_compressed_payload_bytes": 683776979,
+          "intersecting_chunks": 240
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 1006632960,
+          "estimated_decoded_amplification": 130.2670581365976,
+          "intersected_compressed_payload_bytes": 171395050,
+          "intersecting_chunks": 30
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 603979776,
+          "estimated_decoded_amplification": 78.16023488195856,
+          "intersected_compressed_payload_bytes": 84193806,
+          "intersecting_chunks": 18
+        }
+      }
+    },
+    {
+      "selection": "Beef/single_band/c63",
+      "logical_bytes": 7727456,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 4010803200,
+          "estimated_decoded_amplification": 519.0328097630061,
+          "intersected_compressed_payload_bytes": 683776979,
+          "intersecting_chunks": 240
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 1006632960,
+          "estimated_decoded_amplification": 130.2670581365976,
+          "intersected_compressed_payload_bytes": 171395050,
+          "intersecting_chunks": 30
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 603979776,
+          "estimated_decoded_amplification": 78.16023488195856,
+          "intersected_compressed_payload_bytes": 84193806,
+          "intersecting_chunks": 18
+        }
+      }
+    },
+    {
+      "selection": "Beef/single_band/c64",
+      "logical_bytes": 7727456,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 4010803200,
+          "estimated_decoded_amplification": 519.0328097630061,
+          "intersected_compressed_payload_bytes": 683776979,
+          "intersecting_chunks": 240
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 1006632960,
+          "estimated_decoded_amplification": 130.2670581365976,
+          "intersected_compressed_payload_bytes": 171395050,
+          "intersecting_chunks": 30
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 603979776,
+          "estimated_decoded_amplification": 78.16023488195856,
+          "intersected_compressed_payload_bytes": 87226684,
+          "intersecting_chunks": 18
+        }
+      }
+    },
+    {
+      "selection": "Beef/single_band/c255",
+      "logical_bytes": 7727456,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 4010803200,
+          "estimated_decoded_amplification": 519.0328097630061,
+          "intersected_compressed_payload_bytes": 683776979,
+          "intersecting_chunks": 240
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 1006632960,
+          "estimated_decoded_amplification": 130.2670581365976,
+          "intersected_compressed_payload_bytes": 182390645,
+          "intersecting_chunks": 30
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 603979776,
+          "estimated_decoded_amplification": 78.16023488195856,
+          "intersected_compressed_payload_bytes": 91463561,
+          "intersecting_chunks": 18
+        }
+      }
+    },
+    {
+      "selection": "Beef/single_band/c509",
+      "logical_bytes": 7727456,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 4010803200,
+          "estimated_decoded_amplification": 519.0328097630061,
+          "intersected_compressed_payload_bytes": 683776979,
+          "intersecting_chunks": 240
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 1006632960,
+          "estimated_decoded_amplification": 130.2670581365976,
+          "intersected_compressed_payload_bytes": 171298333,
+          "intersecting_chunks": 30
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 603979776,
+          "estimated_decoded_amplification": 78.16023488195856,
+          "intersected_compressed_payload_bytes": 79540374,
+          "intersecting_chunks": 18
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s64/origin_aligned",
+      "logical_bytes": 16711680,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 16711680,
+          "estimated_decoded_amplification": 1.0,
+          "intersected_compressed_payload_bytes": 2430087,
+          "intersecting_chunks": 1
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 134217728,
+          "estimated_decoded_amplification": 8.031372549019608,
+          "intersected_compressed_payload_bytes": 22170399,
+          "intersecting_chunks": 4
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 16.062745098039215,
+          "intersected_compressed_payload_bytes": 45890158,
+          "intersecting_chunks": 8
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s64/center",
+      "logical_bytes": 16711680,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 66846720,
+          "estimated_decoded_amplification": 4.0,
+          "intersected_compressed_payload_bytes": 12512820,
+          "intersecting_chunks": 4
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 16.062745098039215,
+          "intersected_compressed_payload_bytes": 51301876,
+          "intersecting_chunks": 8
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 536870912,
+          "estimated_decoded_amplification": 32.12549019607843,
+          "intersected_compressed_payload_bytes": 102130711,
+          "intersecting_chunks": 16
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s64/far_edge",
+      "logical_bytes": 16711680,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 66846720,
+          "estimated_decoded_amplification": 4.0,
+          "intersected_compressed_payload_bytes": 8279077,
+          "intersecting_chunks": 4
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 134217728,
+          "estimated_decoded_amplification": 8.031372549019608,
+          "intersected_compressed_payload_bytes": 17927845,
+          "intersecting_chunks": 4
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 16.062745098039215,
+          "intersected_compressed_payload_bytes": 17944805,
+          "intersecting_chunks": 8
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s64/boundary_offset",
+      "logical_bytes": 16711680,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 66846720,
+          "estimated_decoded_amplification": 4.0,
+          "intersected_compressed_payload_bytes": 11727627,
+          "intersecting_chunks": 4
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 536870912,
+          "estimated_decoded_amplification": 32.12549019607843,
+          "intersected_compressed_payload_bytes": 99577800,
+          "intersecting_chunks": 16
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 64.25098039215686,
+          "intersected_compressed_payload_bytes": 197425164,
+          "intersecting_chunks": 32
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s128/origin_aligned",
+      "logical_bytes": 66846720,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 66846720,
+          "estimated_decoded_amplification": 1.0,
+          "intersected_compressed_payload_bytes": 9746747,
+          "intersecting_chunks": 4
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 134217728,
+          "estimated_decoded_amplification": 2.007843137254902,
+          "intersected_compressed_payload_bytes": 22170399,
+          "intersecting_chunks": 4
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 4.015686274509804,
+          "intersected_compressed_payload_bytes": 45890158,
+          "intersecting_chunks": 8
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s128/center",
+      "logical_bytes": 66846720,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 150405120,
+          "estimated_decoded_amplification": 2.25,
+          "intersected_compressed_payload_bytes": 28007960,
+          "intersecting_chunks": 9
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 536870912,
+          "estimated_decoded_amplification": 8.031372549019608,
+          "intersected_compressed_payload_bytes": 101474892,
+          "intersecting_chunks": 16
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 16.062745098039215,
+          "intersected_compressed_payload_bytes": 200651885,
+          "intersecting_chunks": 32
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s128/far_edge",
+      "logical_bytes": 66846720,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 150405120,
+          "estimated_decoded_amplification": 2.25,
+          "intersected_compressed_payload_bytes": 19690700,
+          "intersecting_chunks": 9
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 4.015686274509804,
+          "intersected_compressed_payload_bytes": 36243796,
+          "intersecting_chunks": 8
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 536870912,
+          "estimated_decoded_amplification": 8.031372549019608,
+          "intersected_compressed_payload_bytes": 55165968,
+          "intersecting_chunks": 16
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s128/boundary_offset",
+      "logical_bytes": 66846720,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 150405120,
+          "estimated_decoded_amplification": 2.25,
+          "intersected_compressed_payload_bytes": 27146459,
+          "intersecting_chunks": 9
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 536870912,
+          "estimated_decoded_amplification": 8.031372549019608,
+          "intersected_compressed_payload_bytes": 99577800,
+          "intersecting_chunks": 16
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 16.062745098039215,
+          "intersected_compressed_payload_bytes": 197425164,
+          "intersecting_chunks": 32
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s256/origin_aligned",
+      "logical_bytes": 267386880,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 267386880,
+          "estimated_decoded_amplification": 1.0,
+          "intersected_compressed_payload_bytes": 42733504,
+          "intersecting_chunks": 16
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 1.003921568627451,
+          "intersected_compressed_payload_bytes": 45890158,
+          "intersecting_chunks": 8
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 268435456,
+          "estimated_decoded_amplification": 1.003921568627451,
+          "intersected_compressed_payload_bytes": 45890158,
+          "intersecting_chunks": 8
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s256/center",
+      "logical_bytes": 267386880,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 417792000,
+          "estimated_decoded_amplification": 1.5625,
+          "intersected_compressed_payload_bytes": 77663964,
+          "intersecting_chunks": 25
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 805306368,
+          "estimated_decoded_amplification": 3.011764705882353,
+          "intersected_compressed_payload_bytes": 152303727,
+          "intersecting_chunks": 24
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 4.015686274509804,
+          "intersected_compressed_payload_bytes": 200651885,
+          "intersecting_chunks": 32
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s256/far_edge",
+      "logical_bytes": 267386880,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 417792000,
+          "estimated_decoded_amplification": 1.5625,
+          "intersected_compressed_payload_bytes": 58049344,
+          "intersecting_chunks": 25
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 805306368,
+          "estimated_decoded_amplification": 3.011764705882353,
+          "intersected_compressed_payload_bytes": 128523129,
+          "intersecting_chunks": 24
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 4.015686274509804,
+          "intersected_compressed_payload_bytes": 128557049,
+          "intersecting_chunks": 32
+        }
+      }
+    },
+    {
+      "selection": "Beef/all_band_crop/s256/boundary_offset",
+      "logical_bytes": 267386880,
+      "layouts": {
+        "full_spectrum": {
+          "estimated_decoded_bytes": 417792000,
+          "estimated_decoded_amplification": 1.5625,
+          "intersected_compressed_payload_bytes": 77360399,
+          "intersecting_chunks": 25
+        },
+        "balanced": {
+          "estimated_decoded_bytes": 805306368,
+          "estimated_decoded_amplification": 3.011764705882353,
+          "intersected_compressed_payload_bytes": 150663160,
+          "intersecting_chunks": 24
+        },
+        "shallow_spectrum": {
+          "estimated_decoded_bytes": 1073741824,
+          "estimated_decoded_amplification": 4.015686274509804,
+          "intersected_compressed_payload_bytes": 197425164,
+          "intersecting_chunks": 32
+        }
+      }
+    }
+  ],
+  "consolidation": [
+    {
+      "path": "Beef_fixed.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_plain_single-scale.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_ome_single-scale.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_plain_pyramid.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "canola.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Canola_plain_single-scale.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Canola_ome_single-scale.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Canola_plain_pyramid.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "Geo.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Geo_plain_single-scale.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Geo_ome_single-scale.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Geo_plain_pyramid.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "Beef_canonical_chunked_spectral.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_full-spectrum-tile.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "Beef_canonical_chunked_balanced.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_balanced.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "Beef_canonical_chunked_spatial.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    },
+    {
+      "path": "ome_advantage_controls/Beef_shallow-spectrum-large-spatial-tile.ome.zarr",
+      "v2_zmetadata_present": false,
+      "v3_consolidated_metadata_present": false
+    }
+  ],
+  "beef_wavelength": {
+    "stored_location": "Beef_fixed.ome.zarr/zarr.json attributes.wavelength_nm",
+    "processed_source": "Beef.mat Wavelength",
+    "count": 510,
+    "matches_processed_vector_exactly": true,
+    "maximum_difference_from_header_nm": 0.0500000000001819,
+    "source_fwhm_count": 510,
+    "source_fwhm_range": [
+      1.6194,
+      1.6458
+    ],
+    "fwhm_in_original_pyramid_root": false
+  },
+  "inputs_sha256": {
+    "ome_revision_2026-10-17/chunk_results/manifest.json": "70137556a0fc89aef44b922018e4d606a369205beac6e3b0fdd2062951f5b4cd",
+    "ome_revision_2026-10-17/chunk_results/environment.json": "ffc1915ca0e8a45b4bfa7e1afcfab5f54ccc013f701fed4a0b1ae54d5ee901bb",
+    "ome_revision_2026-09-11/audit/supplementary_store_manifest.json": "99ab1c30c0f587e6b41c0dae6f17664fd10b716ecc3677b64c8800e994244df9",
+    "ome_revision_2026-09-11/audit/source_checksums.json": "3f208be464e581569c9113726e676a3169140740c24daf85147c007be55bc241"
+  }
+}

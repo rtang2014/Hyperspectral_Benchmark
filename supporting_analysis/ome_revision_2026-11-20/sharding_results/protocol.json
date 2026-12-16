@@ -1,0 +1,343 @@
+{
+  "blocks_per_backend_and_client_state": 30,
+  "seed": 20261120,
+  "bootstrap_resamples": 10000,
+  "cases": {
+    "Beef/single_band/c0": {
+      "selection": [
+        0,
+        [
+          0,
+          638,
+          1
+        ],
+        [
+          0,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "b44eddfc02c563b72a3a70bd7bbe432d719848accf78d322a3dedbb387d82fa6"
+    },
+    "Beef/single_band/c63": {
+      "selection": [
+        63,
+        [
+          0,
+          638,
+          1
+        ],
+        [
+          0,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "30d52a9961b0988e93fb648b618be66f1584924286dcba9924b8bae084e7b00a"
+    },
+    "Beef/single_band/c64": {
+      "selection": [
+        64,
+        [
+          0,
+          638,
+          1
+        ],
+        [
+          0,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "9c1ef2bc0b9c0d283a9dd8098d3a9c28ffadac904e37f01bf4077f620ed3994f"
+    },
+    "Beef/single_band/c255": {
+      "selection": [
+        255,
+        [
+          0,
+          638,
+          1
+        ],
+        [
+          0,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "4d15de85d6943c68108fa366f77a95f1a260bb2f77fe6ee6d1dc208f5789d2be"
+    },
+    "Beef/single_band/c509": {
+      "selection": [
+        509,
+        [
+          0,
+          638,
+          1
+        ],
+        [
+          0,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "2f5a71ed6a14e5a2da0fea0c61e520d907de4b1ad84fb0ae493c00e09418e217"
+    },
+    "Beef/all_band_crop/s64/origin_aligned": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          0,
+          64,
+          1
+        ],
+        [
+          0,
+          64,
+          1
+        ]
+      ],
+      "reference_sha256": "52eba025ff1c27f455ead1a5cd55d98c44e33bb5081419b0dee33b5ad3bbe06d"
+    },
+    "Beef/all_band_crop/s64/center": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          287,
+          351,
+          1
+        ],
+        [
+          725,
+          789,
+          1
+        ]
+      ],
+      "reference_sha256": "c5277067de8f053c071c72bf5f7f89be40c03eeddb5437b39e18003d1c058eb6"
+    },
+    "Beef/all_band_crop/s64/far_edge": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          574,
+          638,
+          1
+        ],
+        [
+          1450,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "e5a9bea662ce3d0dbe6c5eada938925570b5ea1d1eaa1413cbc3062e65917779"
+    },
+    "Beef/all_band_crop/s64/boundary_offset": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          255,
+          319,
+          1
+        ],
+        [
+          255,
+          319,
+          1
+        ]
+      ],
+      "reference_sha256": "36915ba5567f6b1df581f7b3805b7300b1cebb6b1b28d65e549583b9805ed0da"
+    },
+    "Beef/all_band_crop/s128/origin_aligned": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          0,
+          128,
+          1
+        ],
+        [
+          0,
+          128,
+          1
+        ]
+      ],
+      "reference_sha256": "f17ab3ece95e12edf47883992ffcc61a13e705644d7683a83f4082afa9b48e46"
+    },
+    "Beef/all_band_crop/s128/center": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          255,
+          383,
+          1
+        ],
+        [
+          693,
+          821,
+          1
+        ]
+      ],
+      "reference_sha256": "759b9d17364ac166db5776d47d92fb9d80c05517f2ebe4c640faaf9e90cdd140"
+    },
+    "Beef/all_band_crop/s128/far_edge": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          510,
+          638,
+          1
+        ],
+        [
+          1386,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "ba7d7b8c16cdb62ab0bd3f93f2c42a5b27b032b188e09c6d83aecfcfabc3bd29"
+    },
+    "Beef/all_band_crop/s128/boundary_offset": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          255,
+          383,
+          1
+        ],
+        [
+          255,
+          383,
+          1
+        ]
+      ],
+      "reference_sha256": "7e1c623c88de4ce10e156008d1dcc88d4c4311f72e1548adfca4583fdafdfaec"
+    },
+    "Beef/all_band_crop/s256/origin_aligned": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          0,
+          256,
+          1
+        ],
+        [
+          0,
+          256,
+          1
+        ]
+      ],
+      "reference_sha256": "81cb03fb0da51c733b07de14fa7a0b234bec413cdaf72c7e397ee226713e9faa"
+    },
+    "Beef/all_band_crop/s256/center": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          191,
+          447,
+          1
+        ],
+        [
+          629,
+          885,
+          1
+        ]
+      ],
+      "reference_sha256": "17b2a72a8c1d45db7f6858ccff5a0ef433566468861aba57d125f4cdf6e1d0fd"
+    },
+    "Beef/all_band_crop/s256/far_edge": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          382,
+          638,
+          1
+        ],
+        [
+          1258,
+          1514,
+          1
+        ]
+      ],
+      "reference_sha256": "cae8606724eb91deefdbf3d9956a89eda2d96c2d1d38d3273b72b8d514a154de"
+    },
+    "Beef/all_band_crop/s256/boundary_offset": {
+      "selection": [
+        [
+          0,
+          510,
+          1
+        ],
+        [
+          255,
+          511,
+          1
+        ],
+        [
+          255,
+          511,
+          1
+        ]
+      ],
+      "reference_sha256": "493f7900e33eb2375197a13bd04b067b7691c2c66578fb8199bf0b3cd27ead14"
+    }
+  },
+  "shard_inner_chunk_multiples": [
+    1,
+    2,
+    2
+  ],
+  "local": "Metadata retained; immediate identical untimed read before timed dense materialization",
+  "http_open_array": "Metadata retained; immediate identical untimed read; no fsspec payload cache",
+  "http_fresh_reader": "New HTTP filesystem/session and array metadata per call; no immediate warm read",
+  "randomization": "All selection-configuration operations shuffled within each paired block",
+  "cache": "OS cache not evicted; loopback server Cache-Control no-store; block caching disabled",
+  "range_verification": "Exact prefix, interior and suffix response-body equality; record Range/status/Content-Range for every response",
+  "transport": "127.0.0.1 only; no injected latency; not deployed cloud or cold server storage",
+  "output_hashing": "SHA-256 after timing, checked against retained canonical selection manifest",
+  "interval": "Median within-block sharded/unsharded ratios; pointwise percentile paired bootstrap",
+  "script_sha256": "44b2e84bfb6b061f2f662afc968fa0e3148ffdb77e4a781d64cfb06df2949c4b",
+  "historical_manifest_sha256": "70137556a0fc89aef44b922018e4d606a369205beac6e3b0fdd2062951f5b4cd"
+}

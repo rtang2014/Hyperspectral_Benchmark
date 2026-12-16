@@ -1,0 +1,236 @@
+{
+  "bootstrap_resamples": 10000,
+  "metadata": {
+    "Beef": {
+      "ome_attribute_same_work": {
+        "n_paired_blocks": 500,
+        "ratio": 0.9983591085333603,
+        "ratio_ci_low": 0.9906352132560264,
+        "ratio_ci_high": 1.0054540263362897,
+        "difference_s": -2.207510988249924e-06,
+        "difference_ci_low_s": -1.2625989620535059e-05,
+        "difference_ci_high_s": 7.313492824284936e-06
+      },
+      "semantic_reader_vs_ome_generic": {
+        "n_paired_blocks": 500,
+        "ratio": 2.481905185710625,
+        "ratio_ci_low": 2.467656354048175,
+        "ratio_ci_high": 2.500156867083205,
+        "difference_s": 0.0019903535139747,
+        "difference_ci_low_s": 0.0019805839870968528,
+        "difference_ci_high_s": 0.0020052700238011516
+      },
+      "semantic_reader_vs_direct": {
+        "n_paired_blocks": 500,
+        "ratio": 10.525318756264896,
+        "ratio_ci_low": 10.42802436629201,
+        "ratio_ci_high": 10.590255792994048,
+        "difference_s": 0.0030167494987836502,
+        "difference_ci_low_s": 0.00300733248404871,
+        "difference_ci_high_s": 0.0030307505076053
+      },
+      "interpretation": "The plain-versus-OME generic-group contrast uses the same Zarr API and returned work and isolates the OME root attribute. The official OME reader contrasts include additional semantic work and API overhead."
+    },
+    "Canola": {
+      "ome_attribute_same_work": {
+        "n_paired_blocks": 500,
+        "ratio": 1.0012645824076905,
+        "ratio_ci_low": 0.9924688407207255,
+        "ratio_ci_high": 1.0092405580400503,
+        "difference_s": 1.6670092008999257e-06,
+        "difference_ci_low_s": -9.938509902016523e-06,
+        "difference_ci_high_s": 1.214603544216378e-05
+      },
+      "semantic_reader_vs_ome_generic": {
+        "n_paired_blocks": 500,
+        "ratio": 2.5076153581239673,
+        "ratio_ci_low": 2.492683128868936,
+        "ratio_ci_high": 2.5276489252902037,
+        "difference_s": 0.0019898954924429,
+        "difference_ci_low_s": 0.0019775215034315025,
+        "difference_ci_high_s": 0.0020049585444212427
+      },
+      "semantic_reader_vs_direct": {
+        "n_paired_blocks": 500,
+        "ratio": 10.442366137237912,
+        "ratio_ci_low": 10.365341713035386,
+        "ratio_ci_high": 10.51169672360073,
+        "difference_s": 0.00299283349886535,
+        "difference_ci_low_s": 0.002981541498957011,
+        "difference_ci_high_s": 0.0030067079940636937
+      },
+      "interpretation": "The plain-versus-OME generic-group contrast uses the same Zarr API and returned work and isolates the OME root attribute. The official OME reader contrasts include additional semantic work and API overhead."
+    },
+    "Geo": {
+      "ome_attribute_same_work": {
+        "n_paired_blocks": 500,
+        "ratio": 1.0478341022207454,
+        "ratio_ci_low": 1.0425177739886122,
+        "ratio_ci_high": 1.0586776632536232,
+        "difference_s": 6.443751044565003e-05,
+        "difference_ci_low_s": 5.737501451220238e-05,
+        "difference_ci_high_s": 7.866800988262618e-05
+      },
+      "semantic_reader_vs_ome_generic": {
+        "n_paired_blocks": 500,
+        "ratio": 2.344998340934654,
+        "ratio_ci_low": 2.325391052604442,
+        "ratio_ci_high": 2.356505018461088,
+        "difference_s": 0.0018985209899256002,
+        "difference_ci_low_s": 0.0018853539950214485,
+        "difference_ci_high_s": 0.0019102504938927863
+      },
+      "semantic_reader_vs_direct": {
+        "n_paired_blocks": 500,
+        "ratio": 10.456945974276476,
+        "ratio_ci_low": 10.388916017902835,
+        "ratio_ci_high": 10.52344227245829,
+        "difference_s": 0.0029935205093352003,
+        "difference_ci_low_s": 0.002983000495078125,
+        "difference_ci_high_s": 0.0030062700079724275
+      },
+      "interpretation": "The plain-versus-OME generic-group contrast uses the same Zarr API and returned work and isolates the OME root attribute. The official OME reader contrasts include additional semantic work and API overhead."
+    }
+  },
+  "multiscale": {
+    "Beef-overview": {
+      "n_paired_blocks": 30,
+      "ratio": 18.71423161412929,
+      "ratio_ci_low": 18.157686460497903,
+      "ratio_ci_high": 18.985646857027202,
+      "difference_s": 0.03011825050634795,
+      "difference_ci_low_s": 0.029770667024422402,
+      "difference_ci_high_s": 0.030262562504503848,
+      "stored_condition": "stored-level4",
+      "latency_reduction_percent": 94.65647310229399,
+      "payload_ratio": 58.43832860541484,
+      "chunk_object_ratio": 8.0,
+      "exact_output_checksum_match": true
+    },
+    "Beef-viewport": {
+      "n_paired_blocks": 30,
+      "ratio": 2.2056325563812194,
+      "ratio_ci_low": 2.165830956265398,
+      "ratio_ci_high": 2.2359430705003045,
+      "difference_s": 0.00275868801691105,
+      "difference_ci_low_s": 0.0027010009798687,
+      "difference_ci_high_s": 0.002806358665839051,
+      "stored_condition": "stored-level2",
+      "latency_reduction_percent": 54.66153248840778,
+      "payload_ratio": 3.8397154282201846,
+      "chunk_object_ratio": 2.0,
+      "exact_output_checksum_match": true
+    },
+    "Canola-overview": {
+      "n_paired_blocks": 30,
+      "ratio": 17.28816537898339,
+      "ratio_ci_low": 17.074506880125604,
+      "ratio_ci_high": 17.7262019755248,
+      "difference_s": 0.01596070801315365,
+      "difference_ci_low_s": 0.015851354474216383,
+      "difference_ci_high_s": 0.016107096205087146,
+      "stored_condition": "stored-level4",
+      "latency_reduction_percent": 94.21569624029821,
+      "payload_ratio": 61.728855463407335,
+      "chunk_object_ratio": 16.0,
+      "exact_output_checksum_match": true
+    },
+    "Canola-viewport": {
+      "n_paired_blocks": 30,
+      "ratio": 3.5927425941686373,
+      "ratio_ci_low": 3.5141415518351655,
+      "ratio_ci_high": 3.7539624755301046,
+      "difference_s": 0.00403268700756595,
+      "difference_ci_low_s": 0.0039654984517256036,
+      "difference_ci_high_s": 0.004186938011116564,
+      "stored_condition": "stored-level2",
+      "latency_reduction_percent": 72.16611060243795,
+      "payload_ratio": 6.34171767680962,
+      "chunk_object_ratio": 3.3333333333333335,
+      "exact_output_checksum_match": true
+    },
+    "Geo-overview": {
+      "n_paired_blocks": 30,
+      "ratio": 40.906847915053255,
+      "ratio_ci_low": 40.55669454669506,
+      "ratio_ci_high": 41.34588375498496,
+      "difference_s": 0.18065331201069063,
+      "difference_ci_low_s": 0.1802201669779607,
+      "difference_ci_high_s": 0.18158754199976102,
+      "stored_condition": "stored-level4",
+      "latency_reduction_percent": 97.55542152239012,
+      "payload_ratio": 61.52652367231171,
+      "chunk_object_ratio": 16.0,
+      "exact_output_checksum_match": true
+    },
+    "Geo-viewport": {
+      "n_paired_blocks": 30,
+      "ratio": 2.183830206270545,
+      "ratio_ci_low": 2.1632197338388965,
+      "ratio_ci_high": 2.2036507888686403,
+      "difference_s": 0.0034886244975496005,
+      "difference_ci_low_s": 0.0034412285021972,
+      "difference_ci_high_s": 0.0035264159960207,
+      "stored_condition": "stored-level2",
+      "latency_reduction_percent": 54.208894211251035,
+      "payload_ratio": 3.9407284476135738,
+      "chunk_object_ratio": 2.0,
+      "exact_output_checksum_match": true
+    }
+  },
+  "beef_chunks": {
+    "all-band-crop": {
+      "full-spectrum tile": {
+        "n_paired_blocks": 30,
+        "ratio": 0.3317578931871448,
+        "ratio_ci_low": 0.32502658109564825,
+        "ratio_ci_high": 0.3361208124692333,
+        "difference_s": -0.0379859165113885,
+        "difference_ci_low_s": -0.0387859590118751,
+        "difference_ci_high_s": -0.03763871807714169,
+        "latency_change_percent": -66.82421068128552
+      },
+      "shallow-spectrum/large-spatial tile": {
+        "n_paired_blocks": 30,
+        "ratio": 1.849135321865624,
+        "ratio_ci_low": 1.82572632397572,
+        "ratio_ci_high": 1.863166524184179,
+        "difference_s": 0.0482687084731879,
+        "difference_ci_low_s": 0.04739996601383607,
+        "difference_ci_high_s": 0.049024395513697555,
+        "latency_change_percent": 84.91353218656239
+      }
+    },
+    "single-band": {
+      "full-spectrum tile": {
+        "n_paired_blocks": 30,
+        "ratio": 3.900672575144643,
+        "ratio_ci_low": 3.874320128447429,
+        "ratio_ci_high": 3.9303039145812573,
+        "difference_s": 0.2452376659930451,
+        "difference_ci_low_s": 0.24339077151671518,
+        "difference_ci_high_s": 0.2467345420154743,
+        "latency_change_percent": 290.0672575144643
+      },
+      "shallow-spectrum/large-spatial tile": {
+        "n_paired_blocks": 30,
+        "ratio": 0.6192752060420842,
+        "ratio_ci_low": 0.613357164303685,
+        "ratio_ci_high": 0.6269739833780233,
+        "difference_s": -0.03218841749185236,
+        "difference_ci_low_s": -0.03279937447223355,
+        "difference_ci_high_s": -0.031373520992929116,
+        "latency_change_percent": -38.07247939579158
+      }
+    }
+  },
+  "geo_out_of_core": {
+    "timed_runs": 3,
+    "median_wall_s": 6.2108081670012325,
+    "median_peak_rss_bytes": 1697218560.0,
+    "logical_bytes": 44646432768,
+    "logical_to_peak_rss_ratio": 26.305647263249348,
+    "mean_checksum_stable": true,
+    "logical_sha256_validated": true
+  }
+}

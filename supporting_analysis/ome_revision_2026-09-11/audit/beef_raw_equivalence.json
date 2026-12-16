@@ -1,0 +1,135 @@
+{
+  "comparison": "Beef_canonical.npy[c,y,x] versus Beef.raw BIL[x,c,y] cast to float64",
+  "elements_compared": 492625320,
+  "mismatches": 1570669,
+  "mismatch_percent": 0.3188364333363945,
+  "raw_zero_at_mismatch": 1570669,
+  "full_array_equal": false,
+  "source_raw_shape_line_band_sample": [
+    1514,
+    510,
+    638
+  ],
+  "source_raw_dtype": "<u2",
+  "canonical_shape_c_y_x": [
+    510,
+    638,
+    1514
+  ],
+  "canonical_dtype": "float64",
+  "candidate_transform": "Transpose raw BIL (lines,bands,samples) to (bands,samples,lines); cast float64; for interior channels only, replace a zero raw value with average of its two original neighboring-channel values at that pixel; endpoints unchanged.",
+  "candidate_transform_mismatches": 132477,
+  "candidate_transform_exact_match": false,
+  "interpretation": "Empirical numerical comparison, not documentary evidence of historical processing. Benchmark y,x are ENVI samples,lines respectively.",
+  "elapsed_s": 9.450433040998178,
+  "mismatch_examples": [
+    {
+      "c_y_x": [
+        1,
+        0,
+        10
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        13
+      ],
+      "raw": 0,
+      "canonical": 201.5
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        18
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        26
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        27
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        28
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        31
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        32
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        34
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        41
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        42
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    },
+    {
+      "c_y_x": [
+        1,
+        0,
+        54
+      ],
+      "raw": 0,
+      "canonical": 269.0
+    }
+  ]
+}

@@ -1,0 +1,3789 @@
+{
+  "blocks": 5,
+  "raw_timed_rows": 1380,
+  "cases": {
+    "Beef/overview/c0/full": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "overview",
+      "channel": 0,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.06202687499899184,
+        "stored": 0.0021075409968034364,
+        "full_plane_successive": 0.06393058300454868
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 30.39609317970639,
+          "min_paired_ratio": 29.201725029737787,
+          "max_paired_ratio": 31.884453390576386,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 29.549362688378615,
+          "min_paired_ratio": 28.66582139193787,
+          "max_paired_ratio": 29.82838392966906,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0234536030883097,
+          "min_paired_ratio": 1.0130432509475278,
+          "max_paired_ratio": 1.0830480491223384,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c0/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 0,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "stored": 0.002235790998383891,
+        "chunk_aware_exact": 0.008359540996025316,
+        "full_plane_successive": 0.06233304199849954
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.89522058312365,
+          "min_paired_ratio": 27.272962589947042,
+          "max_paired_ratio": 29.4324692688163,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.6922250143963034,
+          "min_paired_ratio": 3.681471123976123,
+          "max_paired_ratio": 4.318182169160843,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.387646406811347,
+          "min_paired_ratio": 6.815939697730711,
+          "max_paired_ratio": 7.782883853972579,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c0/center": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 0,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.007958792004501447,
+        "stored": 0.0023131249981815927,
+        "full_plane_successive": 0.06392499999492429
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.713104589692467,
+          "min_paired_ratio": 26.563608277678583,
+          "max_paired_ratio": 28.356735516842445,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.514138169188471,
+          "min_paired_ratio": 3.308206722365564,
+          "max_paired_ratio": 3.685022213229279,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.993576821535326,
+          "min_paired_ratio": 7.520471515803093,
+          "max_paired_ratio": 8.312971154648276,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c0/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 0,
+      "position": "far_edge",
+      "median_seconds": {
+        "chunk_aware_exact": 0.008147042004566174,
+        "stored": 0.0021636250021401793,
+        "full_plane_successive": 0.06349391699768603
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.317801010898236,
+          "min_paired_ratio": 28.31173311422732,
+          "max_paired_ratio": 29.815645008610186,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.7942490844795813,
+          "min_paired_ratio": 3.5308212083208947,
+          "max_paired_ratio": 3.9361181178419518,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.816575242404761,
+          "min_paired_ratio": 7.491394678486571,
+          "max_paired_ratio": 8.018455606731543,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c0/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 0,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.06398849999823142,
+        "stored": 0.004304374997445848,
+        "chunk_aware_exact": 0.015752125000290107
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 14.884653457122022,
+          "min_paired_ratio": 14.396058652621662,
+          "max_paired_ratio": 15.277606240442077,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.689323780162373,
+          "min_paired_ratio": 3.5001578397320072,
+          "max_paired_ratio": 3.745326196671296,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 4.06643317833727,
+          "min_paired_ratio": 3.9741941490572805,
+          "max_paired_ratio": 4.141031568600814,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/overview/c31/full": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "overview",
+      "channel": 31,
+      "position": "full",
+      "median_seconds": {
+        "stored": 0.002088666005874984,
+        "chunk_aware_exact": 0.06128933300351491,
+        "full_plane_successive": 0.06315712499781512
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 30.316280355854886,
+          "min_paired_ratio": 28.70321141067485,
+          "max_paired_ratio": 32.259542006699576,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 29.11138440975912,
+          "min_paired_ratio": 27.420003501111317,
+          "max_paired_ratio": 31.89459271228317,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0335655118453702,
+          "min_paired_ratio": 1.0031143543926353,
+          "max_paired_ratio": 1.0592551398949925,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c31/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 31,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.06375104100152384,
+        "chunk_aware_exact": 0.008169207998435013,
+        "stored": 0.002155457994376775
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.414785238558725,
+          "min_paired_ratio": 27.564718589975865,
+          "max_paired_ratio": 29.921862192232638,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.7826067711215687,
+          "min_paired_ratio": 3.5905736648268562,
+          "max_paired_ratio": 3.861938728298779,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.738063834194354,
+          "min_paired_ratio": 7.671388219272109,
+          "max_paired_ratio": 7.839247386201065,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c31/center": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 31,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.002359250000154134,
+        "chunk_aware_exact": 0.008151541995175648,
+        "full_plane_successive": 0.06363554199924693
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.911881594099707,
+          "min_paired_ratio": 26.547350215135307,
+          "max_paired_ratio": 72.43401885770929,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.600504410903073,
+          "min_paired_ratio": 3.3690224842383203,
+          "max_paired_ratio": 3.779654806262403,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.7522142479750205,
+          "min_paired_ratio": 7.023749939055216,
+          "max_paired_ratio": 21.42149283002693,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c31/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 31,
+      "position": "far_edge",
+      "median_seconds": {
+        "full_plane_successive": 0.063108791000559,
+        "chunk_aware_exact": 0.008333416997629683,
+        "stored": 0.002195125001890119
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.059637032063918,
+          "min_paired_ratio": 28.229259522121335,
+          "max_paired_ratio": 30.404893861796005,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.8166347504550506,
+          "min_paired_ratio": 3.7635082604177605,
+          "max_paired_ratio": 3.9054513758468326,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.572978889513071,
+          "min_paired_ratio": 7.5007831971618435,
+          "max_paired_ratio": 7.966414354470488,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c31/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 31,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.06605004100129008,
+        "chunk_aware_exact": 0.015573958000459243,
+        "stored": 0.004342500003986061
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 15.181097653753833,
+          "min_paired_ratio": 14.10248253461753,
+          "max_paired_ratio": 15.658686369989518,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.597032698548074,
+          "min_paired_ratio": 3.4789461794630623,
+          "max_paired_ratio": 3.6781328693439947,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 4.1352888490999655,
+          "min_paired_ratio": 4.053665048878134,
+          "max_paired_ratio": 4.309893319420168,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/overview/c32/full": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "overview",
+      "channel": 32,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.06250362499849871,
+        "stored": 0.0020679169974755496,
+        "full_plane_successive": 0.06384950000210665
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 30.917354300038454,
+          "min_paired_ratio": 29.14388224787881,
+          "max_paired_ratio": 34.27325566601166,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 30.309078947535085,
+          "min_paired_ratio": 28.6477727037728,
+          "max_paired_ratio": 31.226309414255287,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.019156888910969,
+          "min_paired_ratio": 0.9987180333888666,
+          "max_paired_ratio": 1.1577642220910862,
+          "numerator_faster_blocks": 1,
+          "denominator_faster_blocks": 4
+        }
+      }
+    },
+    "Beef/viewport/c32/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 32,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "stored": 0.0022101670037955046,
+        "full_plane_successive": 0.06367658300587209,
+        "chunk_aware_exact": 0.008107207999273669
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.457179306215608,
+          "min_paired_ratio": 27.751630696786375,
+          "max_paired_ratio": 30.065526217409467,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.6901514825558066,
+          "min_paired_ratio": 3.586996715233325,
+          "max_paired_ratio": 3.8723040951504397,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.736731561233448,
+          "min_paired_ratio": 7.647352881550845,
+          "max_paired_ratio": 8.291589412080862,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c32/center": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 32,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.002294417005032301,
+        "full_plane_successive": 0.06335745799879078,
+        "chunk_aware_exact": 0.008152667003741954
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.61375018570298,
+          "min_paired_ratio": 27.38215834422426,
+          "max_paired_ratio": 28.329682698557363,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.55878148106098,
+          "min_paired_ratio": 3.528341078561765,
+          "max_paired_ratio": 4.120346728020836,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.745448187431723,
+          "min_paired_ratio": 6.776122153012995,
+          "max_paired_ratio": 7.771378123221596,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c32/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 32,
+      "position": "far_edge",
+      "median_seconds": {
+        "stored": 0.002232875005574897,
+        "chunk_aware_exact": 0.008024333001230843,
+        "full_plane_successive": 0.0638607079963549
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 28.869592950155283,
+          "min_paired_ratio": 27.741743118214593,
+          "max_paired_ratio": 35.84321415462241,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.585250846114482,
+          "min_paired_ratio": 3.5047113136721175,
+          "max_paired_ratio": 3.7031664834678346,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.915557270007422,
+          "min_paired_ratio": 7.813463448970955,
+          "max_paired_ratio": 9.997407627270354,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c32/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 32,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.06251141699613072,
+        "stored": 0.004335541998443659,
+        "chunk_aware_exact": 0.015620165999280289
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 14.593648273882415,
+          "min_paired_ratio": 14.182025139817886,
+          "max_paired_ratio": 14.772112061252123,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.6062736702333904,
+          "min_paired_ratio": 3.5301595428026755,
+          "max_paired_ratio": 3.7584985839798097,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 4.017389290161784,
+          "min_paired_ratio": 3.9303226358037326,
+          "max_paired_ratio": 4.092532440664615,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/overview/c255/full": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "overview",
+      "channel": 255,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.0636486250004964,
+        "stored": 0.002050166003755294,
+        "full_plane_successive": 0.06416004199854797
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 31.53593818618628,
+          "min_paired_ratio": 30.43079723427858,
+          "max_paired_ratio": 31.744057795028386,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 31.045595763421627,
+          "min_paired_ratio": 30.31602019724385,
+          "max_paired_ratio": 32.66532143895591,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0172806526799791,
+          "min_paired_ratio": 0.9654256194943561,
+          "max_paired_ratio": 1.0188736209469569,
+          "numerator_faster_blocks": 1,
+          "denominator_faster_blocks": 4
+        }
+      }
+    },
+    "Beef/viewport/c255/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 255,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.06526487499650102,
+        "stored": 0.002154041998437606,
+        "chunk_aware_exact": 0.00825441699998919
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.293392278318372,
+          "min_paired_ratio": 28.996431787789152,
+          "max_paired_ratio": 31.0379472872756,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.796075357907177,
+          "min_paired_ratio": 3.749168583342302,
+          "max_paired_ratio": 3.938097716976497,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.734096545197086,
+          "min_paired_ratio": 7.664938981882459,
+          "max_paired_ratio": 8.216550215398122,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c255/center": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 255,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.008235166998929344,
+        "stored": 0.0022646249999525025,
+        "full_plane_successive": 0.06440341700363206
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 28.375199294322115,
+          "min_paired_ratio": 27.919118619000834,
+          "max_paired_ratio": 29.921172031492198,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.636437378860547,
+          "min_paired_ratio": 3.5023606790829698,
+          "max_paired_ratio": 3.824643025051656,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.823258755263331,
+          "min_paired_ratio": 7.5174096736855205,
+          "max_paired_ratio": 8.269889874716736,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c255/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 255,
+      "position": "far_edge",
+      "median_seconds": {
+        "full_plane_successive": 0.06404225000005681,
+        "chunk_aware_exact": 0.008233833003032487,
+        "stored": 0.0021937499986961484
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.412709358152778,
+          "min_paired_ratio": 27.961529033825656,
+          "max_paired_ratio": 30.37937778391493,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.753314191647294,
+          "min_paired_ratio": 3.6591488367068146,
+          "max_paired_ratio": 3.8945058941465733,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.7828475489366475,
+          "min_paired_ratio": 7.55235969789132,
+          "max_paired_ratio": 8.000442661035832,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c255/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 255,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.06497174999822164,
+        "chunk_aware_exact": 0.015887000001384877,
+        "stored": 0.004211499996017665
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 15.168648316909527,
+          "min_paired_ratio": 14.45439883506066,
+          "max_paired_ratio": 17.087952370415934,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.7061324724396947,
+          "min_paired_ratio": 3.603652238490181,
+          "max_paired_ratio": 3.827421360206088,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 4.089929857652013,
+          "min_paired_ratio": 3.972643003921225,
+          "max_paired_ratio": 4.46461227083078,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/overview/c509/full": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "overview",
+      "channel": 509,
+      "position": "full",
+      "median_seconds": {
+        "full_plane_successive": 0.06199999999807915,
+        "stored": 0.0021315830017556436,
+        "chunk_aware_exact": 0.06212854100158438
+      },
+      "median_ranking": [
+        "stored",
+        "full_plane_successive",
+        "chunk_aware_exact"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.086364428227217,
+          "min_paired_ratio": 26.974184600946973,
+          "max_paired_ratio": 33.99141767178633,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 29.419868893843812,
+          "min_paired_ratio": 26.5601724417512,
+          "max_paired_ratio": 31.115057482324687,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0155877059948966,
+          "min_paired_ratio": 0.9655811426522963,
+          "max_paired_ratio": 1.0924427085212873,
+          "numerator_faster_blocks": 2,
+          "denominator_faster_blocks": 3
+        }
+      }
+    },
+    "Beef/viewport/c509/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 509,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.06262904200411867,
+        "stored": 0.0021972079994156957,
+        "chunk_aware_exact": 0.007963500000187196
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 28.93270475020459,
+          "min_paired_ratio": 25.6434384044291,
+          "max_paired_ratio": 30.042084327366197,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.657315063486495,
+          "min_paired_ratio": 3.25571736033696,
+          "max_paired_ratio": 3.7064959136863482,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.876432615690896,
+          "min_paired_ratio": 7.652815421948869,
+          "max_paired_ratio": 8.252076681019224,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c509/center": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 509,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.007876540999859571,
+        "stored": 0.0023599580017616972,
+        "full_plane_successive": 0.06266612499894109
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 26.553915346019348,
+          "min_paired_ratio": 25.418138013287546,
+          "max_paired_ratio": 27.913234372721995,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.3353531090698,
+          "min_paired_ratio": 3.196648136410953,
+          "max_paired_ratio": 3.4092768027423053,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.9514969832825715,
+          "min_paired_ratio": 7.877880119315483,
+          "max_paired_ratio": 8.187435631588949,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c509/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 509,
+      "position": "far_edge",
+      "median_seconds": {
+        "full_plane_successive": 0.0629858750035055,
+        "chunk_aware_exact": 0.00823008400038816,
+        "stored": 0.002189457998611033
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 28.771492435479903,
+          "min_paired_ratio": 26.582993832300723,
+          "max_paired_ratio": 30.330151080433748,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.756782540153743,
+          "min_paired_ratio": 3.553702945068358,
+          "max_paired_ratio": 4.7688555829993895,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 7.480364634638695,
+          "min_paired_ratio": 6.0324312060967795,
+          "max_paired_ratio": 8.381336978600496,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/viewport/c509/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Beef",
+      "task": "viewport",
+      "channel": 509,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "stored": 0.0042931670031975955,
+        "full_plane_successive": 0.06340404199727345,
+        "chunk_aware_exact": 0.015449624996108469
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 14.768594361703018,
+          "min_paired_ratio": 14.218879714701654,
+          "max_paired_ratio": 15.085416479634587,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.5986545560891128,
+          "min_paired_ratio": 3.524909355863725,
+          "max_paired_ratio": 3.6988201825289533,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 4.103921099265775,
+          "min_paired_ratio": 3.844166251136852,
+          "max_paired_ratio": 4.242907245352613,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/overview/c0/full": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "overview",
+      "channel": 0,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.02803216699976474,
+        "full_plane_successive": 0.028580333004356362,
+        "stored": 0.0010010830010287464
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 28.549413959667934,
+          "min_paired_ratio": 26.887532227930812,
+          "max_paired_ratio": 29.67263303245811,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 27.896870660043987,
+          "min_paired_ratio": 26.928583177291745,
+          "max_paired_ratio": 29.86653301328211,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 0.9984755622272934,
+          "min_paired_ratio": 0.9565395582310696,
+          "max_paired_ratio": 1.062119801689555,
+          "numerator_faster_blocks": 3,
+          "denominator_faster_blocks": 2
+        }
+      }
+    },
+    "Canola/viewport/c0/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 0,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "stored": 0.0021522500028368086,
+        "full_plane_successive": 0.027977874997304752,
+        "chunk_aware_exact": 0.007185458001913503
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.904963627345102,
+          "min_paired_ratio": 12.050863052280407,
+          "max_paired_ratio": 13.718326261543963,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.312656980327731,
+          "min_paired_ratio": 3.141670022140006,
+          "max_paired_ratio": 3.567452560764878,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.8910844109361644,
+          "min_paired_ratio": 3.835814381318043,
+          "max_paired_ratio": 3.8956534600417267,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c0/center": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 0,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.00215258399839513,
+        "full_plane_successive": 0.02787458399689058,
+        "chunk_aware_exact": 0.009268083005736116
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.895131254286305,
+          "min_paired_ratio": 8.636173875785966,
+          "max_paired_ratio": 13.489793797940441,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 4.209882175255873,
+          "min_paired_ratio": 2.800409095498588,
+          "max_paired_ratio": 4.562426403589159,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.9567148277347166,
+          "min_paired_ratio": 2.9440705920359203,
+          "max_paired_ratio": 3.0952270001503193,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c0/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 0,
+      "position": "far_edge",
+      "median_seconds": {
+        "chunk_aware_exact": 0.007194624995463528,
+        "full_plane_successive": 0.02789158399536973,
+        "stored": 0.0020817500044358894
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 13.292641825341814,
+          "min_paired_ratio": 11.60698457229932,
+          "max_paired_ratio": 13.723189593032265,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.432023580066646,
+          "min_paired_ratio": 2.9572059845638394,
+          "max_paired_ratio": 3.5173930495048014,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.9015229176518376,
+          "min_paired_ratio": 3.8464884575301554,
+          "max_paired_ratio": 3.9249834583339793,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c0/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 0,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "chunk_aware_exact": 0.010713625000789762,
+        "stored": 0.003536500000336673,
+        "full_plane_successive": 0.027973333999398164
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 7.7864883354178565,
+          "min_paired_ratio": 7.338149475584357,
+          "max_paired_ratio": 8.086898142510817,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.0294429520061725,
+          "min_paired_ratio": 2.792378992867508,
+          "max_paired_ratio": 3.0955369593022923,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.6124379223479,
+          "min_paired_ratio": 2.570270659911734,
+          "max_paired_ratio": 2.6916014576094014,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/overview/c27/full": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "overview",
+      "channel": 27,
+      "position": "full",
+      "median_seconds": {
+        "full_plane_successive": 0.028006708998873364,
+        "stored": 0.0009740829991642386,
+        "chunk_aware_exact": 0.02702304199920036
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 29.047570475969863,
+          "min_paired_ratio": 27.943037524042076,
+          "max_paired_ratio": 30.749935581796187,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 27.9731964380184,
+          "min_paired_ratio": 26.97023426929574,
+          "max_paired_ratio": 29.298444985863558,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.038407267483071,
+          "min_paired_ratio": 1.009563747317061,
+          "max_paired_ratio": 1.065039619740205,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c27/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 27,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "chunk_aware_exact": 0.007279375000507571,
+        "full_plane_successive": 0.028368749997753184,
+        "stored": 0.0023010419972706586
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.544911850078172,
+          "min_paired_ratio": 12.141558592379251,
+          "max_paired_ratio": 18.121097196597006,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.2086487247066984,
+          "min_paired_ratio": 3.0253519658407484,
+          "max_paired_ratio": 3.5565541744105706,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.9097180546695394,
+          "min_paired_ratio": 3.68552658102021,
+          "max_paired_ratio": 5.989748432976503,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c27/center": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 27,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.00220604200148955,
+        "chunk_aware_exact": 0.009206999995512888,
+        "full_plane_successive": 0.027851041995745618
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.690569749552745,
+          "min_paired_ratio": 12.346652642861638,
+          "max_paired_ratio": 12.833599260233239,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 4.241306372459192,
+          "min_paired_ratio": 3.917319338526691,
+          "max_paired_ratio": 4.255010016623414,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.0258599905840016,
+          "min_paired_ratio": 2.9376025969945108,
+          "max_paired_ratio": 3.161164194344795,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c27/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 27,
+      "position": "far_edge",
+      "median_seconds": {
+        "stored": 0.0021484159951796755,
+        "full_plane_successive": 0.028422374998626765,
+        "chunk_aware_exact": 0.007134209001378622
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.99197504832478,
+          "min_paired_ratio": 11.673032088472304,
+          "max_paired_ratio": 13.524992887696083,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.3764890026367076,
+          "min_paired_ratio": 2.9921708443670187,
+          "max_paired_ratio": 3.435537355714782,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.9011917085040926,
+          "min_paired_ratio": 3.803374015825961,
+          "max_paired_ratio": 4.030321418022376,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c27/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 27,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "stored": 0.003451249998761341,
+        "full_plane_successive": 0.02794312500191154,
+        "chunk_aware_exact": 0.01089874999888707
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 8.200555164051703,
+          "min_paired_ratio": 7.919572904033474,
+          "max_paired_ratio": 8.39611111515805,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.157913800158971,
+          "min_paired_ratio": 3.032107034294964,
+          "max_paired_ratio": 3.2744538093443576,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.5968267923079105,
+          "min_paired_ratio": 2.5153181336769586,
+          "max_paired_ratio": 2.628666524131295,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/overview/c28/full": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "overview",
+      "channel": 28,
+      "position": "full",
+      "median_seconds": {
+        "stored": 0.0009830420021899045,
+        "chunk_aware_exact": 0.026084915996761993,
+        "full_plane_successive": 0.026747292002255563
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.533464881228454,
+          "min_paired_ratio": 26.82773670306355,
+          "max_paired_ratio": 28.670602030885625,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 26.626763524557948,
+          "min_paired_ratio": 26.08590005946145,
+          "max_paired_ratio": 28.067743468494438,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0233500465728058,
+          "min_paired_ratio": 0.9616829076274361,
+          "max_paired_ratio": 1.0714955727830546,
+          "numerator_faster_blocks": 1,
+          "denominator_faster_blocks": 4
+        }
+      }
+    },
+    "Canola/viewport/c28/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 28,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.026568749999569263,
+        "chunk_aware_exact": 0.006981500002439134,
+        "stored": 0.0021590420001302846
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.202185721894974,
+          "min_paired_ratio": 11.603560336596082,
+          "max_paired_ratio": 12.462135761013748,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.143601191215884,
+          "min_paired_ratio": 3.068800315397807,
+          "max_paired_ratio": 3.2746892814801156,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.795130331472522,
+          "min_paired_ratio": 3.7361581785392093,
+          "max_paired_ratio": 3.9331333650214377,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c28/center": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 28,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.0021204999939072877,
+        "full_plane_successive": 0.02666795800178079,
+        "chunk_aware_exact": 0.008664749999297783
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.581710226580814,
+          "min_paired_ratio": 12.247053050879869,
+          "max_paired_ratio": 13.085239368884018,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 4.0945492462967525,
+          "min_paired_ratio": 3.9464789946979604,
+          "max_paired_ratio": 4.1849799701001205,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.0773000563867607,
+          "min_paired_ratio": 3.070644978664553,
+          "max_paired_ratio": 3.126714933493689,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c28/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 28,
+      "position": "far_edge",
+      "median_seconds": {
+        "stored": 0.002198582995333709,
+        "full_plane_successive": 0.026905333004833665,
+        "chunk_aware_exact": 0.007120457994460594
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.251931255495549,
+          "min_paired_ratio": 11.985939607840391,
+          "max_paired_ratio": 12.800035110420065,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.238657812587978,
+          "min_paired_ratio": 3.0624766860795902,
+          "max_paired_ratio": 3.9633201274128025,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.7465930937556697,
+          "min_paired_ratio": 3.2296243298357385,
+          "max_paired_ratio": 3.9566974009431104,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c28/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 28,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.02696099999593571,
+        "chunk_aware_exact": 0.010371458003646694,
+        "stored": 0.003452041004493367
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 7.804042298305284,
+          "min_paired_ratio": 7.659043726727527,
+          "max_paired_ratio": 8.121024882016412,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.002318045768952,
+          "min_paired_ratio": 2.8368415513368332,
+          "max_paired_ratio": 3.63452742387736,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.59587757778363,
+          "min_paired_ratio": 2.147195876700755,
+          "max_paired_ratio": 2.862699496977355,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/overview/c112/full": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "overview",
+      "channel": 112,
+      "position": "full",
+      "median_seconds": {
+        "full_plane_successive": 0.026242457999615,
+        "stored": 0.00097795799956657,
+        "chunk_aware_exact": 0.025462124998739455
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 26.90180253893318,
+          "min_paired_ratio": 25.529744084970453,
+          "max_paired_ratio": 27.97654547932685,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 26.036010759178048,
+          "min_paired_ratio": 24.584912938792215,
+          "max_paired_ratio": 27.146114018594186,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0305911726504886,
+          "min_paired_ratio": 1.0011577816441641,
+          "max_paired_ratio": 1.03843133992504,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c112/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 112,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "chunk_aware_exact": 0.006767416998627596,
+        "stored": 0.0020810829955735244,
+        "full_plane_successive": 0.025761125005374197
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.579254850948363,
+          "min_paired_ratio": 11.763515610345046,
+          "max_paired_ratio": 12.963687937950745,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.278741413300813,
+          "min_paired_ratio": 3.103669429410788,
+          "max_paired_ratio": 3.3297384398524823,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.790196049512359,
+          "min_paired_ratio": 3.77544595836585,
+          "max_paired_ratio": 3.9379900685888085,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c112/center": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 112,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.0021250419958960265,
+        "chunk_aware_exact": 0.008483042001898866,
+        "full_plane_successive": 0.02687862500170013
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.670128005238539,
+          "min_paired_ratio": 12.254970839323127,
+          "max_paired_ratio": 13.735291656854162,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.9919408737717585,
+          "min_paired_ratio": 3.950346861024112,
+          "max_paired_ratio": 4.04002442507095,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.207345696715315,
+          "min_paired_ratio": 3.0803690900940426,
+          "max_paired_ratio": 3.4320141059695226,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c112/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 112,
+      "position": "far_edge",
+      "median_seconds": {
+        "chunk_aware_exact": 0.006806625002354849,
+        "full_plane_successive": 0.026203541994618718,
+        "stored": 0.002219041001808364
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 11.808498343773124,
+          "min_paired_ratio": 11.282182311811248,
+          "max_paired_ratio": 12.86763904825055,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.1577086264391396,
+          "min_paired_ratio": 2.9673042294394945,
+          "max_paired_ratio": 3.288104839029599,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.8319070933303125,
+          "min_paired_ratio": 3.7038683925278955,
+          "max_paired_ratio": 3.9133907457914603,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c112/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 112,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "stored": 0.003456083002674859,
+        "full_plane_successive": 0.026067624996358063,
+        "chunk_aware_exact": 0.010309750003216323
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 7.462170488632869,
+          "min_paired_ratio": 7.322195869767736,
+          "max_paired_ratio": 7.917539307710484,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.966857600342025,
+          "min_paired_ratio": 2.9219251929478776,
+          "max_paired_ratio": 3.002038291437483,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.485701301651191,
+          "min_paired_ratio": 2.4528558516981875,
+          "max_paired_ratio": 2.6872182690140827,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/overview/c223/full": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "overview",
+      "channel": 223,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.02590266700281063,
+        "full_plane_successive": 0.026245500004733913,
+        "stored": 0.0009568749956088141
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 27.486976735885424,
+          "min_paired_ratio": 26.68326069449675,
+          "max_paired_ratio": 28.41333642362721,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 26.956195981617785,
+          "min_paired_ratio": 25.792910939938185,
+          "max_paired_ratio": 30.24828451020587,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.0027442649826879,
+          "min_paired_ratio": 0.9393371189047253,
+          "max_paired_ratio": 1.0558506389929083,
+          "numerator_faster_blocks": 2,
+          "denominator_faster_blocks": 3
+        }
+      }
+    },
+    "Canola/viewport/c223/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 223,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "chunk_aware_exact": 0.006759124997188337,
+        "full_plane_successive": 0.025793624998186715,
+        "stored": 0.0021241249996819533
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.34795485617374,
+          "min_paired_ratio": 12.007532578286348,
+          "max_paired_ratio": 12.487080148363066,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.2053414495752532,
+          "min_paired_ratio": 3.1301514734743736,
+          "max_paired_ratio": 3.2764494914832576,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.8119456303739403,
+          "min_paired_ratio": 3.8039129258211264,
+          "max_paired_ratio": 3.9117454161894236,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c223/center": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 223,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.00211575000139419,
+        "full_plane_successive": 0.02647574999718927,
+        "chunk_aware_exact": 0.008609083000919782
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.513647633105455,
+          "min_paired_ratio": 11.947643090966727,
+          "max_paired_ratio": 13.626724827684924,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 4.062395610105675,
+          "min_paired_ratio": 3.8914329948374933,
+          "max_paired_ratio": 4.673206910681647,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.0702425319456546,
+          "min_paired_ratio": 2.5822768927851554,
+          "max_paired_ratio": 3.3543569202829198,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c223/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 223,
+      "position": "far_edge",
+      "median_seconds": {
+        "full_plane_successive": 0.025875167004414834,
+        "chunk_aware_exact": 0.006957290999707766,
+        "stored": 0.0021621670020977035
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 12.183783664731195,
+          "min_paired_ratio": 11.941536345574693,
+          "max_paired_ratio": 12.603339461802426,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.2219080117865087,
+          "min_paired_ratio": 3.124005303135427,
+          "max_paired_ratio": 3.362541400497786,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 3.748158895511783,
+          "min_paired_ratio": 3.7063554582842535,
+          "max_paired_ratio": 3.8302145182813594,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Canola/viewport/c223/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Canola",
+      "task": "viewport",
+      "channel": 223,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.026735416999144945,
+        "stored": 0.0034344169980613515,
+        "chunk_aware_exact": 0.01010554200183833
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 7.784557616106741,
+          "min_paired_ratio": 7.428283192689734,
+          "max_paired_ratio": 8.111762678373333,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.9267794805458887,
+          "min_paired_ratio": 2.8457460390406295,
+          "max_paired_ratio": 3.1072667597167603,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 2.6456193041680915,
+          "min_paired_ratio": 2.610311352728436,
+          "max_paired_ratio": 2.684511524976851,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/overview/c0/full": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "overview",
+      "channel": 0,
+      "position": "full",
+      "median_seconds": {
+        "full_plane_successive": 0.37591804100520676,
+        "chunk_aware_exact": 0.3373954170019715,
+        "stored": 0.00673866699798964
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 55.785222970263284,
+          "min_paired_ratio": 36.82715001622343,
+          "max_paired_ratio": 57.44976735746915,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 49.320506067127326,
+          "min_paired_ratio": 34.20373796485204,
+          "max_paired_ratio": 52.04553563211309,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.1166216907994782,
+          "min_paired_ratio": 1.0766995716686645,
+          "max_paired_ratio": 1.152071030270454,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c0/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 0,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "stored": 0.0027458749973447993,
+        "full_plane_successive": 0.37053937499877065,
+        "chunk_aware_exact": 0.005702709000615869
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 133.59754124060194,
+          "min_paired_ratio": 128.88334492735356,
+          "max_paired_ratio": 135.7957532498378,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.0369430083552613,
+          "min_paired_ratio": 2.0001820927055056,
+          "max_paired_ratio": 2.0793204765292033,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 65.30775548197732,
+          "min_paired_ratio": 64.08328004294528,
+          "max_paired_ratio": 66.65039375578927,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c0/center": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 0,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.010566875003860332,
+        "full_plane_successive": 0.3731575409983634,
+        "stored": 0.0029271669991430826
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 128.3301972259429,
+          "min_paired_ratio": 125.10521095481366,
+          "max_paired_ratio": 128.88055637457066,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.6190103694632545,
+          "min_paired_ratio": 3.5679479468783364,
+          "max_paired_ratio": 3.7233229176988636,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 35.09689999485184,
+          "min_paired_ratio": 33.600419227707704,
+          "max_paired_ratio": 36.03268305113957,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c0/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 0,
+      "position": "far_edge",
+      "median_seconds": {
+        "stored": 0.0028528750044642948,
+        "full_plane_successive": 0.37245558299764525,
+        "chunk_aware_exact": 0.0055766669975128025
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 132.68613376548782,
+          "min_paired_ratio": 122.24062256749716,
+          "max_paired_ratio": 133.71395638380244,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.9560531013113351,
+          "min_paired_ratio": 1.8270398493734763,
+          "max_paired_ratio": 2.062796723636284,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 66.90638007124781,
+          "min_paired_ratio": 64.82168351910721,
+          "max_paired_ratio": 68.9509109003923,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c0/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 0,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "chunk_aware_exact": 0.015489833000174258,
+        "full_plane_successive": 0.377585165995697,
+        "stored": 0.0055995000002440065
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 68.0737413731403,
+          "min_paired_ratio": 61.562629411892964,
+          "max_paired_ratio": 69.56412018631961,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.8125912565157574,
+          "min_paired_ratio": 2.543051835093756,
+          "max_paired_ratio": 2.8848792831147185,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 24.20816931937343,
+          "min_paired_ratio": 23.596738266165197,
+          "max_paired_ratio": 24.71971325615168,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/overview/c5/full": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "overview",
+      "channel": 5,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.3316374589994666,
+        "full_plane_successive": 0.3907223329952103,
+        "stored": 0.006735124996339437
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 58.161596160571,
+          "min_paired_ratio": 54.818637397321226,
+          "max_paired_ratio": 73.6518112161113,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 48.45675835509913,
+          "min_paired_ratio": 48.14576569525836,
+          "max_paired_ratio": 51.17199141650639,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.1786252503656776,
+          "min_paired_ratio": 1.1365904384524306,
+          "max_paired_ratio": 1.474356452306783,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c5/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 5,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.3752380420046393,
+        "stored": 0.002810916004818864,
+        "chunk_aware_exact": 0.005535083000722807
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 135.47420264533696,
+          "min_paired_ratio": 130.74930827101892,
+          "max_paired_ratio": 138.39400358530315,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.9752281224001953,
+          "min_paired_ratio": 1.9307168877465106,
+          "max_paired_ratio": 2.5380757405268444,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 67.46269963089324,
+          "min_paired_ratio": 51.65158399623563,
+          "max_paired_ratio": 70.38002734704672,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c5/center": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 5,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.0029634590027853847,
+        "full_plane_successive": 0.38223754199862015,
+        "chunk_aware_exact": 0.010744166997028515
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 129.8188948727694,
+          "min_paired_ratio": 122.23166345353009,
+          "max_paired_ratio": 132.2220924915377,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.6316655617500984,
+          "min_paired_ratio": 3.538001173770857,
+          "max_paired_ratio": 3.698981101663605,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 35.74554420731461,
+          "min_paired_ratio": 34.291796852071464,
+          "max_paired_ratio": 36.69272238663685,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c5/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 5,
+      "position": "far_edge",
+      "median_seconds": {
+        "chunk_aware_exact": 0.005603999998129439,
+        "stored": 0.002799791000143159,
+        "full_plane_successive": 0.3701025420014048
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 131.58830426204528,
+          "min_paired_ratio": 101.62186203335992,
+          "max_paired_ratio": 136.45668545583325,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.001577974156962,
+          "min_paired_ratio": 1.609842696185148,
+          "max_paired_ratio": 2.0337484139193984,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 66.2762257969021,
+          "min_paired_ratio": 63.125336577402095,
+          "max_paired_ratio": 69.30487966734687,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c5/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 5,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.374909584003035,
+        "chunk_aware_exact": 0.015503041999181733,
+        "stored": 0.005578208998485934
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 67.81588603422034,
+          "min_paired_ratio": 65.77647765458273,
+          "max_paired_ratio": 80.79568291908409,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.8233760239829016,
+          "min_paired_ratio": 2.591741344549459,
+          "max_paired_ratio": 3.0183447775654115,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 24.209118820594362,
+          "min_paired_ratio": 22.26706178342337,
+          "max_paired_ratio": 27.32425633333337,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/overview/c6/full": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "overview",
+      "channel": 6,
+      "position": "full",
+      "median_seconds": {
+        "stored": 0.006756374998076353,
+        "chunk_aware_exact": 0.3342089579964522,
+        "full_plane_successive": 0.37382725000497885
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 55.3295591365804,
+          "min_paired_ratio": 54.66580548451853,
+          "max_paired_ratio": 60.23490569248391,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 49.50688999377659,
+          "min_paired_ratio": 48.47206661671066,
+          "max_paired_ratio": 53.49994460020621,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.1146530728249304,
+          "min_paired_ratio": 1.0629150334126924,
+          "max_paired_ratio": 1.2185800233917983,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c6/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 6,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "stored": 0.002835416999005247,
+        "full_plane_successive": 0.37524366700381506,
+        "chunk_aware_exact": 0.005487333000928629
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 133.02190901985145,
+          "min_paired_ratio": 126.63010811705807,
+          "max_paired_ratio": 137.82209397511153,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.916849741542082,
+          "min_paired_ratio": 1.8750213139656944,
+          "max_paired_ratio": 2.0154256847698573,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 68.38361494378272,
+          "min_paired_ratio": 67.5352899585092,
+          "max_paired_ratio": 72.16997467714481,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c6/center": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 6,
+      "position": "center",
+      "median_seconds": {
+        "stored": 0.003018166004039813,
+        "full_plane_successive": 0.367805292000412,
+        "chunk_aware_exact": 0.01061433400172973
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 121.66418563729894,
+          "min_paired_ratio": 119.862191284114,
+          "max_paired_ratio": 127.07769454457355,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.4817640865212085,
+          "min_paired_ratio": 3.335469476184762,
+          "max_paired_ratio": 3.681471085324781,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 34.943259397812696,
+          "min_paired_ratio": 34.00458926892429,
+          "max_paired_ratio": 35.93562829458627,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c6/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 6,
+      "position": "far_edge",
+      "median_seconds": {
+        "stored": 0.002747874998021871,
+        "chunk_aware_exact": 0.005678708002960775,
+        "full_plane_successive": 0.3786212080012774
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 136.34794793588193,
+          "min_paired_ratio": 129.9071463573207,
+          "max_paired_ratio": 158.65091461458928,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.0712581564811314,
+          "min_paired_ratio": 1.9222467371242962,
+          "max_paired_ratio": 2.117851620281163,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 67.58089055292835,
+          "min_paired_ratio": 65.8285629481957,
+          "max_paired_ratio": 76.5601963986873,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c6/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 6,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "chunk_aware_exact": 0.015508083000895567,
+        "stored": 0.005491959003848024,
+        "full_plane_successive": 0.37655629200162366
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 67.99099796870193,
+          "min_paired_ratio": 65.89193408642394,
+          "max_paired_ratio": 73.15432083011643,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.7917690399054975,
+          "min_paired_ratio": 2.7297483449252224,
+          "max_paired_ratio": 2.824872849558007,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 24.1672059056847,
+          "min_paired_ratio": 23.60474176688841,
+          "max_paired_ratio": 26.203571923196318,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/overview/c89/full": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "overview",
+      "channel": 89,
+      "position": "full",
+      "median_seconds": {
+        "chunk_aware_exact": 0.33953720799763687,
+        "stored": 0.006841875001555309,
+        "full_plane_successive": 0.382131375001336
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 55.39738126035968,
+          "min_paired_ratio": 53.678930851589655,
+          "max_paired_ratio": 59.02945046517787,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 50.41945395321374,
+          "min_paired_ratio": 48.56409350912453,
+          "max_paired_ratio": 59.80595712224976,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.1254477153031062,
+          "min_paired_ratio": 0.8975515723603285,
+          "max_paired_ratio": 1.1382322739280624,
+          "numerator_faster_blocks": 1,
+          "denominator_faster_blocks": 4
+        }
+      }
+    },
+    "Geo/viewport/c89/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 89,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "chunk_aware_exact": 0.005727417003072333,
+        "stored": 0.0027837080051540397,
+        "full_plane_successive": 0.3761817919948953
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 134.78863742396345,
+          "min_paired_ratio": 133.0561725582141,
+          "max_paired_ratio": 140.6266518848054,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.0623235853398305,
+          "min_paired_ratio": 1.9888036643310707,
+          "max_paired_ratio": 2.2164530134047054,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 65.20282909490581,
+          "min_paired_ratio": 60.812765535198025,
+          "max_paired_ratio": 68.23024492077396,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c89/center": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 89,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.011055959002987947,
+        "full_plane_successive": 0.3825027909988421,
+        "stored": 0.003092208004090935
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 125.79539943205042,
+          "min_paired_ratio": 119.1256068302739,
+          "max_paired_ratio": 134.2949367718097,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 3.696202521207454,
+          "min_paired_ratio": 3.333323882644978,
+          "max_paired_ratio": 3.979084813006269,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 35.20159236689094,
+          "min_paired_ratio": 32.190316770145195,
+          "max_paired_ratio": 36.333219297718294,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c89/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 89,
+      "position": "far_edge",
+      "median_seconds": {
+        "chunk_aware_exact": 0.005514167001820169,
+        "stored": 0.002862749999621883,
+        "full_plane_successive": 0.38056425000104355
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 132.93659944155414,
+          "min_paired_ratio": 129.85634730384072,
+          "max_paired_ratio": 139.5281719907573,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.95361734581872,
+          "min_paired_ratio": 1.8439993321000512,
+          "max_paired_ratio": 2.059051390467725,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 68.75851879151519,
+          "min_paired_ratio": 64.88951197690854,
+          "max_paired_ratio": 71.52711716275562,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c89/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 89,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_plane_successive": 0.3822232080055983,
+        "stored": 0.005696375003026333,
+        "chunk_aware_exact": 0.01587591700081248
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 68.44059308159926,
+          "min_paired_ratio": 65.59687429864067,
+          "max_paired_ratio": 69.82005484381318,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.7889812362762276,
+          "min_paired_ratio": 2.7595681914084014,
+          "max_paired_ratio": 3.6188328113689043,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 23.976713789587954,
+          "min_paired_ratio": 19.054196925217774,
+          "max_paired_ratio": 24.80119654034323,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/overview/c177/full": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "overview",
+      "channel": 177,
+      "position": "full",
+      "median_seconds": {
+        "full_plane_successive": 0.28756795800291,
+        "chunk_aware_exact": 0.24074429200118175,
+        "stored": 0.005884541998966597
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 48.967678244824356,
+          "min_paired_ratio": 48.153925911322034,
+          "max_paired_ratio": 68.08659232272407,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 40.9113049143773,
+          "min_paired_ratio": 40.69869577033083,
+          "max_paired_ratio": 42.38790562979125,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 1.203175613320798,
+          "min_paired_ratio": 1.1523626003250862,
+          "max_paired_ratio": 1.6575204836317485,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c177/origin_aligned": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 177,
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_plane_successive": 0.2862701659978484,
+        "stored": 0.0025273749997722916,
+        "chunk_aware_exact": 0.004182417003903538
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 112.01935480823622,
+          "min_paired_ratio": 111.73952235234391,
+          "max_paired_ratio": 115.90175934447217,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.613457330739741,
+          "min_paired_ratio": 1.6021996465771795,
+          "max_paired_ratio": 1.7245902867533844,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 69.25471174444591,
+          "min_paired_ratio": 65.6848241303803,
+          "max_paired_ratio": 69.8828819457335,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c177/center": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 177,
+      "position": "center",
+      "median_seconds": {
+        "chunk_aware_exact": 0.007930458996270318,
+        "full_plane_successive": 0.28382062500168104,
+        "stored": 0.002752708001935389
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 103.67029497510185,
+          "min_paired_ratio": 100.23798071183555,
+          "max_paired_ratio": 106.08300539497816,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.8845186858886995,
+          "min_paired_ratio": 2.7806248964683724,
+          "max_paired_ratio": 2.946961679603637,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 35.940240388202504,
+          "min_paired_ratio": 35.043127459040214,
+          "max_paired_ratio": 37.09465834743473,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c177/far_edge": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 177,
+      "position": "far_edge",
+      "median_seconds": {
+        "full_plane_successive": 0.28491550000035204,
+        "chunk_aware_exact": 0.004153125002630986,
+        "stored": 0.0024846250016707927
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 113.89778771941056,
+          "min_paired_ratio": 107.30606044007035,
+          "max_paired_ratio": 122.64057288380786,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 1.6254732094413928,
+          "min_paired_ratio": 1.5900286765779483,
+          "max_paired_ratio": 1.7147648351840674,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 69.09513590529949,
+          "min_paired_ratio": 67.19438598000959,
+          "max_paired_ratio": 71.63253681973887,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Geo/viewport/c177/boundary_offset": {
+      "experiment": "multiscale",
+      "dataset": "Geo",
+      "task": "viewport",
+      "channel": 177,
+      "position": "boundary_offset",
+      "median_seconds": {
+        "chunk_aware_exact": 0.01124770799651742,
+        "stored": 0.005013083995436318,
+        "full_plane_successive": 0.284708082996076
+      },
+      "median_ranking": [
+        "stored",
+        "chunk_aware_exact",
+        "full_plane_successive"
+      ],
+      "paired_ratios": {
+        "full_plane_over_stored": {
+          "median_paired_ratio": 57.74426184675831,
+          "min_paired_ratio": 53.520393693309664,
+          "max_paired_ratio": 58.97802475989677,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "chunk_aware_over_stored": {
+          "median_paired_ratio": 2.2436703647409093,
+          "min_paired_ratio": 2.1568806810181385,
+          "max_paired_ratio": 2.264476219003653,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "full_plane_over_chunk_aware": {
+          "median_paired_ratio": 25.500052224953464,
+          "min_paired_ratio": 24.813794367171848,
+          "max_paired_ratio": 26.345377156356953,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/single_band/c0": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "single_band",
+      "channel": 0,
+      "position": "full",
+      "median_seconds": {
+        "full_spectrum": 0.7230616669985466,
+        "shallow_spectrum": 0.10931287499988684,
+        "balanced": 0.1910982499975944
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 6.607936164903769,
+          "min_paired_ratio": 5.818273362688137,
+          "max_paired_ratio": 6.723316571647645,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 1.7491130216789001,
+          "min_paired_ratio": 1.5272619768428801,
+          "max_paired_ratio": 1.8053199185819202,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/single_band/c63": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "single_band",
+      "channel": 63,
+      "position": "full",
+      "median_seconds": {
+        "full_spectrum": 0.7248777080021682,
+        "shallow_spectrum": 0.10947391600348055,
+        "balanced": 0.1906884580021142
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 6.621465043591954,
+          "min_paired_ratio": 6.526737907562581,
+          "max_paired_ratio": 6.708381209694525,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 1.7416359527758971,
+          "min_paired_ratio": 1.7348665195668906,
+          "max_paired_ratio": 1.7441518095891824,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/single_band/c64": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "single_band",
+      "channel": 64,
+      "position": "full",
+      "median_seconds": {
+        "full_spectrum": 0.7250260419968981,
+        "balanced": 0.19016891699720873,
+        "shallow_spectrum": 0.1104364170023473
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 6.550647898934794,
+          "min_paired_ratio": 6.268692529912206,
+          "max_paired_ratio": 6.6445809905057445,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 1.7219765196942847,
+          "min_paired_ratio": 1.6328377098447862,
+          "max_paired_ratio": 1.7397677968524985,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/single_band/c255": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "single_band",
+      "channel": 255,
+      "position": "full",
+      "median_seconds": {
+        "full_spectrum": 0.7367243749977206,
+        "balanced": 0.1890900829966995,
+        "shallow_spectrum": 0.10847612500219839
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 6.7525532253023615,
+          "min_paired_ratio": 6.641626001118682,
+          "max_paired_ratio": 8.428100853714016,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 1.7364155603229068,
+          "min_paired_ratio": 1.7276756924332646,
+          "max_paired_ratio": 1.7464584118752011,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/single_band/c509": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "single_band",
+      "channel": 509,
+      "position": "full",
+      "median_seconds": {
+        "shallow_spectrum": 0.10866983400046593,
+        "balanced": 0.19031258399627404,
+        "full_spectrum": 0.7283976670005359
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 6.684328378742031,
+          "min_paired_ratio": 4.747497732274309,
+          "max_paired_ratio": 6.7888745714086065,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 1.753598348689725,
+          "min_paired_ratio": 1.2895077380375637,
+          "max_paired_ratio": 1.7635751726229318,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        }
+      }
+    },
+    "Beef/all_band_crop/s64/origin_aligned": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "origin_aligned",
+      "median_seconds": {
+        "full_spectrum": 0.012573292005981784,
+        "balanced": 0.027423999999882653,
+        "shallow_spectrum": 0.05080604200338712
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.2503231150894167,
+          "min_paired_ratio": 0.23984515462616798,
+          "max_paired_ratio": 0.2851569882220208,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.5415104753413048,
+          "min_paired_ratio": 0.5264168036093864,
+          "max_paired_ratio": 0.570523062155017,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s64/center": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "center",
+      "median_seconds": {
+        "full_spectrum": 0.014201332996890415,
+        "shallow_spectrum": 0.09762254099769052,
+        "balanced": 0.04969083300238708
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.14537097649009767,
+          "min_paired_ratio": 0.14409240790004524,
+          "max_paired_ratio": 0.14749038034573722,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.5090187305967429,
+          "min_paired_ratio": 0.49982766102928683,
+          "max_paired_ratio": 0.5193938930558165,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s64/far_edge": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "far_edge",
+      "median_seconds": {
+        "full_spectrum": 0.013403958997514565,
+        "balanced": 0.024951667001005262,
+        "shallow_spectrum": 0.03911704100028146
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.34217839673526945,
+          "min_paired_ratio": 0.3313293814174441,
+          "max_paired_ratio": 0.36112291944879826,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.6378720466311786,
+          "min_paired_ratio": 0.6310838622183623,
+          "max_paired_ratio": 0.6534660835267244,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s64/boundary_offset": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_spectrum": 0.012903417002235074,
+        "shallow_spectrum": 0.1955349580020993,
+        "balanced": 0.0982159999985015
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.06599033305388052,
+          "min_paired_ratio": 0.06538810722198986,
+          "max_paired_ratio": 0.07102835118733727,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.5004745530899198,
+          "min_paired_ratio": 0.4930859072791186,
+          "max_paired_ratio": 0.517561567678488,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s128/origin_aligned": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "origin_aligned",
+      "median_seconds": {
+        "balanced": 0.02831654100009473,
+        "full_spectrum": 0.01585174999490846,
+        "shallow_spectrum": 0.052897082998242695
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.29758177783099343,
+          "min_paired_ratio": 0.29542054289603664,
+          "max_paired_ratio": 0.3020771426686866,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.5296002583751265,
+          "min_paired_ratio": 0.5182232604511667,
+          "max_paired_ratio": 0.544988956268798,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s128/center": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "center",
+      "median_seconds": {
+        "shallow_spectrum": 0.19618937499762978,
+        "balanced": 0.10165120899910107,
+        "full_spectrum": 0.041092416999163106
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.2096520313405911,
+          "min_paired_ratio": 0.2040590223466968,
+          "max_paired_ratio": 0.21161418003401855,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.5194365024629427,
+          "min_paired_ratio": 0.5078123291872071,
+          "max_paired_ratio": 0.5376074917478453,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s128/far_edge": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "far_edge",
+      "median_seconds": {
+        "shallow_spectrum": 0.08769291699718451,
+        "balanced": 0.050209542001539376,
+        "full_spectrum": 0.03951733400026569
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.45063313382008313,
+          "min_paired_ratio": 0.43250268188115126,
+          "max_paired_ratio": 0.45313335131493354,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.57297015512889,
+          "min_paired_ratio": 0.5690171624131916,
+          "max_paired_ratio": 0.5765531303449185,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s128/boundary_offset": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "boundary_offset",
+      "median_seconds": {
+        "full_spectrum": 0.03918283300299663,
+        "balanced": 0.10090045900142286,
+        "shallow_spectrum": 0.1953265000047395
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.20080549469237888,
+          "min_paired_ratio": 0.19586043595080196,
+          "max_paired_ratio": 0.21558685457306548,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.517420700432503,
+          "min_paired_ratio": 0.5110249950464095,
+          "max_paired_ratio": 0.5336633036742787,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s256/origin_aligned": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "origin_aligned",
+      "median_seconds": {
+        "balanced": 0.05378562500118278,
+        "shallow_spectrum": 0.05306591700355057,
+        "full_spectrum": 0.07494487499934621
+      },
+      "median_ranking": [
+        "shallow_spectrum",
+        "balanced",
+        "full_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 1.4020948488511198,
+          "min_paired_ratio": 1.305107862596423,
+          "max_paired_ratio": 1.4146281039414272,
+          "numerator_faster_blocks": 0,
+          "denominator_faster_blocks": 5
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.9983271516147739,
+          "min_paired_ratio": 0.9519472315052065,
+          "max_paired_ratio": 1.066996072083783,
+          "numerator_faster_blocks": 3,
+          "denominator_faster_blocks": 2
+        }
+      }
+    },
+    "Beef/all_band_crop/s256/center": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "center",
+      "median_seconds": {
+        "full_spectrum": 0.11324245799914934,
+        "shallow_spectrum": 0.203008584001509,
+        "balanced": 0.15714250000019092
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.5580014163353205,
+          "min_paired_ratio": 0.518834385857033,
+          "max_paired_ratio": 0.595873708388773,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.7630511023152493,
+          "min_paired_ratio": 0.7623050018329637,
+          "max_paired_ratio": 0.7750585117877086,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s256/far_edge": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "far_edge",
+      "median_seconds": {
+        "shallow_spectrum": 0.17624766699736938,
+        "balanced": 0.15062941699579824,
+        "full_spectrum": 0.09185725000133971
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.5217544257818355,
+          "min_paired_ratio": 0.48247352473907834,
+          "max_paired_ratio": 0.5483615140399881,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.85059810475699,
+          "min_paired_ratio": 0.7911700573040807,
+          "max_paired_ratio": 0.8711989665267252,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    },
+    "Beef/all_band_crop/s256/boundary_offset": {
+      "experiment": "beef_chunks",
+      "dataset": "Beef",
+      "task": "all_band_crop",
+      "channel": "all",
+      "position": "boundary_offset",
+      "median_seconds": {
+        "balanced": 0.15020479200029513,
+        "shallow_spectrum": 0.1996978749957634,
+        "full_spectrum": 0.11199199999828124
+      },
+      "median_ranking": [
+        "full_spectrum",
+        "balanced",
+        "shallow_spectrum"
+      ],
+      "paired_ratios": {
+        "full_spectrum_over_shallow": {
+          "median_paired_ratio": 0.5608071693334601,
+          "min_paired_ratio": 0.5581846194701264,
+          "max_paired_ratio": 0.5651872584527571,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        },
+        "balanced_over_shallow": {
+          "median_paired_ratio": 0.7519344285349494,
+          "min_paired_ratio": 0.7475605336557437,
+          "max_paired_ratio": 0.7727671019058223,
+          "numerator_faster_blocks": 5,
+          "denominator_faster_blocks": 0
+        }
+      }
+    }
+  },
+  "aggregates": {
+    "multiscale/Beef/overview": {
+      "selection_count": 5,
+      "fastest_condition_counts": {
+        "stored": 5
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 30.39609317970639,
+          "range_across_selections": [
+            29.086364428227217,
+            31.53593818618628
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 29.549362688378615,
+          "range_across_selections": [
+            29.11138440975912,
+            31.045595763421627
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 1.019156888910969,
+          "range_across_selections": [
+            1.0155877059948966,
+            1.0335655118453702
+          ]
+        }
+      }
+    },
+    "multiscale/Beef/viewport": {
+      "selection_count": 20,
+      "fastest_condition_counts": {
+        "stored": 20
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 28.143540444210913,
+          "range_across_selections": [
+            14.593648273882415,
+            29.457179306215608
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 3.673319421824434,
+          "range_across_selections": [
+            3.3353531090698,
+            3.8166347504550506
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 7.7373976977139005,
+          "range_across_selections": [
+            4.017389290161784,
+            7.993576821535326
+          ]
+        }
+      }
+    },
+    "multiscale/Canola/overview": {
+      "selection_count": 5,
+      "fastest_condition_counts": {
+        "stored": 5
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 27.533464881228454,
+          "range_across_selections": [
+            26.90180253893318,
+            29.047570475969863
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 26.956195981617785,
+          "range_across_selections": [
+            26.036010759178048,
+            27.9731964380184
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 1.0233500465728058,
+          "range_across_selections": [
+            0.9984755622272934,
+            1.038407267483071
+          ]
+        }
+      }
+    },
+    "multiscale/Canola/viewport": {
+      "selection_count": 20,
+      "fastest_condition_counts": {
+        "stored": 20
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 12.430801244639596,
+          "range_across_selections": [
+            7.462170488632869,
+            13.292641825341814
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 3.2302829121872434,
+          "range_across_selections": [
+            2.9267794805458887,
+            4.241306372459192
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 3.4769693952354923,
+          "range_across_selections": [
+            2.485701301651191,
+            3.9097180546695394
+          ]
+        }
+      }
+    },
+    "multiscale/Geo/overview": {
+      "selection_count": 5,
+      "fastest_condition_counts": {
+        "stored": 5
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 55.39738126035968,
+          "range_across_selections": [
+            48.967678244824356,
+            58.161596160571
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 49.320506067127326,
+          "range_across_selections": [
+            40.9113049143773,
+            50.41945395321374
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 1.1254477153031062,
+          "range_across_selections": [
+            1.1146530728249304,
+            1.203175613320798
+          ]
+        }
+      }
+    },
+    "multiscale/Geo/viewport": {
+      "selection_count": 20,
+      "fastest_condition_counts": {
+        "stored": 20
+      },
+      "paired_ratio_summary": {
+        "full_plane_over_stored": {
+          "median_across_selections": 127.06279832899665,
+          "range_across_selections": [
+            57.74426184675831,
+            136.34794793588193
+          ]
+        },
+        "chunk_aware_over_stored": {
+          "median_across_selections": 2.1574642606110204,
+          "range_across_selections": [
+            1.613457330739741,
+            3.696202521207454
+          ]
+        },
+        "full_plane_over_chunk_aware": {
+          "median_across_selections": 50.57153474155416,
+          "range_across_selections": [
+            23.976713789587954,
+            69.25471174444591
+          ]
+        }
+      }
+    },
+    "beef_chunks/Beef/single_band": {
+      "selection_count": 5,
+      "fastest_condition_counts": {
+        "shallow_spectrum": 5
+      },
+      "paired_ratio_summary": {
+        "full_spectrum_over_shallow": {
+          "median_across_selections": 6.621465043591954,
+          "range_across_selections": [
+            6.550647898934794,
+            6.7525532253023615
+          ]
+        },
+        "balanced_over_shallow": {
+          "median_across_selections": 1.7416359527758971,
+          "range_across_selections": [
+            1.7219765196942847,
+            1.753598348689725
+          ]
+        }
+      }
+    },
+    "beef_chunks/Beef/all_band_crop": {
+      "selection_count": 12,
+      "fastest_condition_counts": {
+        "full_spectrum": 11,
+        "shallow_spectrum": 1
+      },
+      "paired_ratio_summary": {
+        "full_spectrum_over_shallow": {
+          "median_across_selections": 0.31988008728313144,
+          "range_across_selections": [
+            0.06599033305388052,
+            1.4020948488511198
+          ]
+        },
+        "balanced_over_shallow": {
+          "median_across_selections": 0.5572403152350974,
+          "range_across_selections": [
+            0.5004745530899198,
+            0.9983271516147739
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": "Exploratory immediately warmed local measurements. Min/max are observed block ranges, not confidence intervals. Ratios are paired within randomized block; conditions on each selection share output."
+}

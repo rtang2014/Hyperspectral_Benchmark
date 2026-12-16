@@ -1,0 +1,5 @@
+User task,Guidance from the experiments,Qualification
+Single channel plane,"Favor the tested shallow-spectrum layout (64,256,256).",Lowest median latency for all five tested Beef planes; other spectral depths were not searched.
+Spatial region across all channels,"Favor the tested full-spectrum layout (510,64,64) for most tested crops.","Lowest median for 11 of 12 Beef crops. Balanced (128,128,256) led for the aligned 256 × 256 origin crop."
+Coarse overview,Read a stored pyramid level when it matches the requested output.,Benefits include level-specific chunks. Charge approximately one-third extra compressed storage and the measured construction cost (Tables 4–5).
+Whole-image mean spectrum with limited RAM,Iterate over spatial chunks while accumulating per-channel sums and counts.,Geo peak RSS fell 31.6-fold at a 2.53-fold runtime cost under the measured warm-store protocol.

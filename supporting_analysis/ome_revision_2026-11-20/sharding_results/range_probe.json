@@ -1,0 +1,23 @@
+[
+  {
+    "range": "bytes=0-15",
+    "status": 206,
+    "content_range": "bytes 0-15/11616380",
+    "body_bytes": 16,
+    "exact_requested_bytes": true
+  },
+  {
+    "range": "bytes=-68",
+    "status": 206,
+    "content_range": "bytes 11616312-11616379/11616380",
+    "body_bytes": 68,
+    "exact_requested_bytes": true
+  },
+  {
+    "range": "bytes=16-31",
+    "status": 206,
+    "content_range": "bytes 16-31/11616380",
+    "body_bytes": 16,
+    "exact_requested_bytes": true
+  }
+]

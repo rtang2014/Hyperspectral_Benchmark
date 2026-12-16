@@ -1,0 +1,221 @@
+{
+  "scope": "Independent standard-library implementation of local single-image NGFF metadata; no ome_zarr/Zarr reader internals. Synthetic fixture, not a cross-product interoperability test or full NGFF conformance certification.",
+  "discovered": {
+    "ngff_version": "0.5",
+    "axes": [
+      {
+        "name": "c",
+        "type": "channel"
+      },
+      {
+        "name": "y",
+        "type": "space",
+        "unit": "micrometer"
+      },
+      {
+        "name": "x",
+        "type": "space",
+        "unit": "micrometer"
+      }
+    ],
+    "levels": [
+      {
+        "path": "z_native",
+        "shape": [
+          3,
+          8,
+          12
+        ],
+        "dimension_names": [
+          "c",
+          "y",
+          "x"
+        ],
+        "coordinateTransformations": [
+          {
+            "type": "scale",
+            "scale": [
+              1,
+              0.5,
+              0.25
+            ]
+          },
+          {
+            "type": "translation",
+            "translation": [
+              0,
+              10,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "path": "a_medium",
+        "shape": [
+          3,
+          4,
+          6
+        ],
+        "dimension_names": [
+          "c",
+          "y",
+          "x"
+        ],
+        "coordinateTransformations": [
+          {
+            "type": "scale",
+            "scale": [
+              1,
+              1,
+              0.5
+            ]
+          },
+          {
+            "type": "translation",
+            "translation": [
+              0,
+              10,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "path": "m_overview",
+        "shape": [
+          3,
+          2,
+          3
+        ],
+        "dimension_names": [
+          "c",
+          "y",
+          "x"
+        ],
+        "coordinateTransformations": [
+          {
+            "type": "scale",
+            "scale": [
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "type": "translation",
+            "translation": [
+              0,
+              10,
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "group_coordinateTransformations": []
+  },
+  "lexicographic_path_order": [
+    "a_medium",
+    "m_overview",
+    "z_native"
+  ],
+  "path_order_from_metadata": [
+    "z_native",
+    "a_medium",
+    "m_overview"
+  ],
+  "pixel_tests": [
+    {
+      "level_path": "z_native",
+      "selection_c_y_x": [
+        2,
+        1,
+        1
+      ],
+      "actual": 2101,
+      "expected": 2101,
+      "mapped_coordinate": [
+        2,
+        10.5,
+        20.25
+      ],
+      "expected_mapped_coordinate": [
+        2,
+        10.5,
+        20.25
+      ],
+      "payload_sha256": "d211ce98e962108ba9b0b23899c47ec1a39e3111c1e6b0ea684c7b0421c3317e"
+    },
+    {
+      "level_path": "a_medium",
+      "selection_c_y_x": [
+        2,
+        1,
+        1
+      ],
+      "actual": 2202,
+      "expected": 2202,
+      "mapped_coordinate": [
+        2,
+        11,
+        20.5
+      ],
+      "expected_mapped_coordinate": [
+        2,
+        11.0,
+        20.5
+      ],
+      "payload_sha256": "e54862d561038d517fdf6637b4e097e24979c6e423d9779b77595b6ef151b542"
+    },
+    {
+      "level_path": "m_overview",
+      "selection_c_y_x": [
+        2,
+        1,
+        1
+      ],
+      "actual": 2404,
+      "expected": 2404,
+      "mapped_coordinate": [
+        2,
+        12,
+        21
+      ],
+      "expected_mapped_coordinate": [
+        2,
+        12.0,
+        21.0
+      ],
+      "payload_sha256": "0a244d9741c13b4662430b409ca883d4a03edb60c30fefd37f21be362008fd75"
+    }
+  ],
+  "negative_cases": [
+    {
+      "case": "missing_dimension_names",
+      "rejected": true,
+      "reason": "NGFF 0.5 dimension_names must exactly match axes"
+    },
+    {
+      "case": "mismatched_dimension_names",
+      "rejected": true,
+      "reason": "NGFF 0.5 dimension_names must exactly match axes"
+    },
+    {
+      "case": "wrong_transform_length",
+      "rejected": true,
+      "reason": "Transform vector dimensionality/values invalid"
+    },
+    {
+      "case": "reversed_resolution_order",
+      "rejected": true,
+      "reason": "datasets must be ordered from highest to lowest resolution"
+    },
+    {
+      "case": "duplicate_axis_names",
+      "rejected": true,
+      "reason": "Invalid axes names or dimensionality"
+    }
+  ],
+  "all_assertions_passed": true
+}

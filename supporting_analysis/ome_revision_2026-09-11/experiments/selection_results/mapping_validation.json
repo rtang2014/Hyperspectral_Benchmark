@@ -1,0 +1,16 @@
+{
+  "coordinate_coded_plane_cases": 1936,
+  "length_range": [
+    16,
+    257
+  ],
+  "levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "zarr_oindex_odd_shape_cases": 2,
+  "all_exact_equal": true,
+  "index_rule": "Compose i=floor((2*j+1)*n/(2*floor(n/2))) at each successive level; never use simple stride."
+}

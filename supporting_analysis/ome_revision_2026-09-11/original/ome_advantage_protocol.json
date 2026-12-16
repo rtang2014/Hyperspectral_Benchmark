@@ -1,0 +1,449 @@
+{
+  "scope": "local filesystem; immediately warmed selection for I/O; no WAN/cloud claim",
+  "seed": 20260811,
+  "metadata_blocks": 500,
+  "io_blocks": 30,
+  "geo_timed_fresh_process_runs": 3,
+  "randomization": "condition order shuffled independently inside each paired block",
+  "warm_policy": "each timed multiscale and chunk-layout read was preceded immediately by the identical untimed selection",
+  "materialization": "dense NumPy output; output SHA-256 computed after timing",
+  "multiscale": {
+    "Beef": {
+      "band": 0,
+      "band_semantics": "spectral/channel index; wavelength coordinate not assumed",
+      "level_paths_discovered_from_ngff": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "axes_discovered_from_ngff": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "coordinate_transformations_discovered_from_ngff": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.012578616352202,
+              4.005291005291006
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.075949367088608,
+              8.010582010582011
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.358974358974358,
+              16.106382978723403
+            ]
+          }
+        ]
+      ],
+      "level_chunks": [
+        [
+          32,
+          80,
+          190
+        ],
+        [
+          64,
+          40,
+          95
+        ],
+        [
+          64,
+          40,
+          95
+        ],
+        [
+          128,
+          20,
+          48
+        ],
+        [
+          128,
+          10,
+          47
+        ]
+      ],
+      "timing_scope": "array materialization and on-demand resampling only; NGFF path discovery performed once during benchmark setup",
+      "viewport_level": 2,
+      "viewport_output_shape": [
+        64,
+        64
+      ],
+      "viewport_level2_slices": {
+        "y": [
+          47,
+          111
+        ],
+        "x": [
+          157,
+          221
+        ]
+      },
+      "viewport_level0_slices": {
+        "y": [
+          188,
+          444
+        ],
+        "x": [
+          628,
+          884
+        ]
+      },
+      "overview_output_shape": [
+        39,
+        94
+      ],
+      "exact_overview_match": true,
+      "exact_viewport_match": true
+    },
+    "Canola": {
+      "band": 0,
+      "band_semantics": "spectral/channel index; wavelength coordinate not assumed",
+      "level_paths_discovered_from_ngff": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "axes_discovered_from_ngff": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "coordinate_transformations_discovered_from_ngff": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0040650406504064,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.008130081300813,
+              4.008658008658009
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.081967213114755,
+              8.052173913043479
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.433333333333334,
+              16.24561403508772
+            ]
+          }
+        ]
+      ],
+      "level_chunks": [
+        [
+          28,
+          62,
+          116
+        ],
+        [
+          28,
+          62,
+          116
+        ],
+        [
+          56,
+          31,
+          58
+        ],
+        [
+          56,
+          31,
+          58
+        ],
+        [
+          112,
+          15,
+          29
+        ]
+      ],
+      "timing_scope": "array materialization and on-demand resampling only; NGFF path discovery performed once during benchmark setup",
+      "viewport_level": 2,
+      "viewport_output_shape": [
+        64,
+        64
+      ],
+      "viewport_level2_slices": {
+        "y": [
+          29,
+          93
+        ],
+        "x": [
+          83,
+          147
+        ]
+      },
+      "viewport_level0_slices": {
+        "y": [
+          116,
+          372
+        ],
+        "x": [
+          332,
+          588
+        ]
+      },
+      "overview_output_shape": [
+        30,
+        57
+      ],
+      "exact_overview_match": true,
+      "exact_viewport_match": true
+    },
+    "Geo": {
+      "band": 0,
+      "band_semantics": "spectral/channel index; wavelength coordinate not assumed",
+      "level_paths_discovered_from_ngff": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "axes_discovered_from_ngff": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "coordinate_transformations_discovered_from_ngff": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.0,
+              4.000261301280377
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.0,
+              8.000522602560753
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.0,
+              16.005227391531626
+            ]
+          }
+        ]
+      ],
+      "level_chunks": [
+        [
+          6,
+          64,
+          1914
+        ],
+        [
+          12,
+          32,
+          1914
+        ],
+        [
+          12,
+          32,
+          957
+        ],
+        [
+          23,
+          16,
+          479
+        ],
+        [
+          23,
+          16,
+          479
+        ]
+      ],
+      "timing_scope": "array materialization and on-demand resampling only; NGFF path discovery performed once during benchmark setup",
+      "viewport_level": 2,
+      "viewport_output_shape": [
+        64,
+        64
+      ],
+      "viewport_level2_slices": {
+        "y": [
+          96,
+          160
+        ],
+        "x": [
+          3795,
+          3859
+        ]
+      },
+      "viewport_level0_slices": {
+        "y": [
+          384,
+          640
+        ],
+        "x": [
+          15180,
+          15436
+        ]
+      },
+      "overview_output_shape": [
+        64,
+        1913
+      ],
+      "exact_overview_match": true,
+      "exact_viewport_match": true
+    }
+  },
+  "beef_chunk_ablation": {
+    "band": 0,
+    "crop_size": 128,
+    "crop_slices": {
+      "y": [
+        255,
+        383
+      ],
+      "x": [
+        693,
+        821
+      ]
+    },
+    "exact_task_checksums_across_wrappers": true
+  },
+  "geo_out_of_core_completed": true,
+  "bootstrap_resamples_planned": 10000,
+  "interpretation": {
+    "ome_specific": "standardized semantic discovery of axes, levels, and transforms",
+    "zarr_specific": "chunk/codec-dependent selective array access",
+    "pyramid_specific": "reduced intersected compressed payload from the complete stored-level configuration, including its level-specific chunks",
+    "unmeasured": [
+      "WAN/cloud latency",
+      "GUI paint and interaction latency",
+      "independent-reader interoperability",
+      "cold-cache behavior",
+      "full conversion wall time and peak memory"
+    ]
+  }
+}

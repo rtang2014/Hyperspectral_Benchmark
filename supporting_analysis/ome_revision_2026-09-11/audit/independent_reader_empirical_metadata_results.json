@@ -1,0 +1,60 @@
+{
+  "scope": "Metadata-only validation/discovery against empirical stores; no pixel reads, no complete NGFF conformance claim.",
+  "stores": [
+    {
+      "path": "Beef_fixed.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 5,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Beef_ome_single-scale.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 1,
+      "validated": true
+    },
+    {
+      "path": "canola.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 5,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Canola_ome_single-scale.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 1,
+      "validated": true
+    },
+    {
+      "path": "Geo.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 5,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Geo_ome_single-scale.ome.zarr",
+      "ngff_version": "0.5",
+      "levels": 1,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Beef_full-spectrum-tile.ome.zarr",
+      "ngff_version": "0.4",
+      "levels": 1,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Beef_balanced.ome.zarr",
+      "ngff_version": "0.4",
+      "levels": 1,
+      "validated": true
+    },
+    {
+      "path": "ome_advantage_controls/Beef_shallow-spectrum-large-spatial-tile.ome.zarr",
+      "ngff_version": "0.4",
+      "levels": 1,
+      "validated": true
+    }
+  ],
+  "all_assertions_passed": true
+}

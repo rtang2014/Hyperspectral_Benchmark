@@ -1,0 +1,345 @@
+{
+  "protocol": "one untimed full-cube validation/warmup in a fresh process followed by three timed fresh-process runs; NGFF level-path discovery included",
+  "validation": {
+    "wall_s": 19.500947166990954,
+    "cpu_s": 56.619927000000004,
+    "ngff_path_discovery_s": 0.0010140830127056688,
+    "ngff_level0_path": "0",
+    "ngff_axes": [
+      {
+        "name": "c",
+        "type": "channel"
+      },
+      {
+        "name": "y",
+        "type": "space"
+      },
+      {
+        "name": "x",
+        "type": "space"
+      }
+    ],
+    "ngff_coordinate_transformations": [
+      [
+        {
+          "type": "scale",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      [
+        {
+          "type": "scale",
+          "scale": [
+            1.0,
+            2.0,
+            2.0
+          ]
+        }
+      ],
+      [
+        {
+          "type": "scale",
+          "scale": [
+            1.0,
+            4.0,
+            4.000261301280377
+          ]
+        }
+      ],
+      [
+        {
+          "type": "scale",
+          "scale": [
+            1.0,
+            8.0,
+            8.000522602560753
+          ]
+        }
+      ],
+      [
+        {
+          "type": "scale",
+          "scale": [
+            1.0,
+            16.0,
+            16.005227391531626
+          ]
+        }
+      ]
+    ],
+    "peak_rss_bytes": 1701576704,
+    "peak_rss_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss high-water mark",
+    "mean_spectrum_sha256": "793aaa11bfa39af83e9a8f91588b3a97935cabf2be9683c13724915399becc8b",
+    "logical_sha256": "44ad604090ba144eec17226986c011cca9a9d3e35677c79aaaf1343cf330c9aa",
+    "shape": [
+      178,
+      1024,
+      30618
+    ],
+    "dtype": "float64",
+    "logical_bytes": 44646432768,
+    "band_block": 6
+  },
+  "timed_runs": [
+    {
+      "wall_s": 6.086767833010526,
+      "cpu_s": 43.192631,
+      "ngff_path_discovery_s": 0.0010792500106617808,
+      "ngff_level0_path": "0",
+      "ngff_axes": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "ngff_coordinate_transformations": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.0,
+              4.000261301280377
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.0,
+              8.000522602560753
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.0,
+              16.005227391531626
+            ]
+          }
+        ]
+      ],
+      "peak_rss_bytes": 1694253056,
+      "peak_rss_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss high-water mark",
+      "mean_spectrum_sha256": "793aaa11bfa39af83e9a8f91588b3a97935cabf2be9683c13724915399becc8b",
+      "logical_sha256": null,
+      "shape": [
+        178,
+        1024,
+        30618
+      ],
+      "dtype": "float64",
+      "logical_bytes": 44646432768,
+      "band_block": 6
+    },
+    {
+      "wall_s": 6.2108081670012325,
+      "cpu_s": 44.093883,
+      "ngff_path_discovery_s": 0.0009122499905060977,
+      "ngff_level0_path": "0",
+      "ngff_axes": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "ngff_coordinate_transformations": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.0,
+              4.000261301280377
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.0,
+              8.000522602560753
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.0,
+              16.005227391531626
+            ]
+          }
+        ]
+      ],
+      "peak_rss_bytes": 1697333248,
+      "peak_rss_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss high-water mark",
+      "mean_spectrum_sha256": "793aaa11bfa39af83e9a8f91588b3a97935cabf2be9683c13724915399becc8b",
+      "logical_sha256": null,
+      "shape": [
+        178,
+        1024,
+        30618
+      ],
+      "dtype": "float64",
+      "logical_bytes": 44646432768,
+      "band_block": 6
+    },
+    {
+      "wall_s": 6.329508333001286,
+      "cpu_s": 44.639572,
+      "ngff_path_discovery_s": 0.0009010829962790012,
+      "ngff_level0_path": "0",
+      "ngff_axes": [
+        {
+          "name": "c",
+          "type": "channel"
+        },
+        {
+          "name": "y",
+          "type": "space"
+        },
+        {
+          "name": "x",
+          "type": "space"
+        }
+      ],
+      "ngff_coordinate_transformations": [
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              2.0,
+              2.0
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              4.0,
+              4.000261301280377
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              8.0,
+              8.000522602560753
+            ]
+          }
+        ],
+        [
+          {
+            "type": "scale",
+            "scale": [
+              1.0,
+              16.0,
+              16.005227391531626
+            ]
+          }
+        ]
+      ],
+      "peak_rss_bytes": 1697218560,
+      "peak_rss_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss high-water mark",
+      "mean_spectrum_sha256": "793aaa11bfa39af83e9a8f91588b3a97935cabf2be9683c13724915399becc8b",
+      "logical_sha256": null,
+      "shape": [
+        178,
+        1024,
+        30618
+      ],
+      "dtype": "float64",
+      "logical_bytes": 44646432768,
+      "band_block": 6
+    }
+  ],
+  "stored_payload_bytes": 6092931438,
+  "stored_chunk_files": 7680,
+  "system_ram_bytes": 25769803776,
+  "logical_cube_exceeds_ram": true
+}

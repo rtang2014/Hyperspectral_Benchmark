@@ -1,0 +1,912 @@
+{
+  "formula": "ceil(median incremental build seconds / (median on-demand seconds - median stored seconds))",
+  "scope": "Charge full levels1-4/all-channel build against repeated identical single-channel view. Costs exclude existing level0 creation and are from same September session/settings as view timings. Warm cache, no fsync. No universal amortization claim.",
+  "datasets": {
+    "Beef": {
+      "incremental_build_median_s": 6.297987124999054,
+      "incremental_build_range_s": [
+        6.134226457994373,
+        6.316808083000069
+      ],
+      "median_peak_rss_bytes": 84000768,
+      "all_generated_values_exact": true,
+      "validated_values_per_run": 163292820,
+      "cases": {
+        "Beef/overview/c0/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.061823042007745244,
+            "break_even_repeated_views": 102
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.05991933400218841,
+            "break_even_repeated_views": 106
+          }
+        },
+        "Beef/viewport/c0/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06009725100011565,
+            "break_even_repeated_views": 105
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006123749997641426,
+            "break_even_repeated_views": 1029
+          }
+        },
+        "Beef/viewport/c0/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.0616118749967427,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005645667006319854,
+            "break_even_repeated_views": 1116
+          }
+        },
+        "Beef/viewport/c0/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06133029199554585,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005983417002425995,
+            "break_even_repeated_views": 1053
+          }
+        },
+        "Beef/viewport/c0/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.05968412500078557,
+            "break_even_repeated_views": 106
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.01144775000284426,
+            "break_even_repeated_views": 551
+          }
+        },
+        "Beef/overview/c31/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06106845899194013,
+            "break_even_repeated_views": 104
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.05920066699763993,
+            "break_even_repeated_views": 107
+          }
+        },
+        "Beef/viewport/c31/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06159558300714707,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006013750004058238,
+            "break_even_repeated_views": 1048
+          }
+        },
+        "Beef/viewport/c31/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06127629199909279,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005792291995021515,
+            "break_even_repeated_views": 1088
+          }
+        },
+        "Beef/viewport/c31/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.060913665998668876,
+            "break_even_repeated_views": 104
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006138291995739564,
+            "break_even_repeated_views": 1027
+          }
+        },
+        "Beef/viewport/c31/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06170754099730402,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.011231457996473182,
+            "break_even_repeated_views": 561
+          }
+        },
+        "Beef/overview/c32/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.0617815830046311,
+            "break_even_repeated_views": 102
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.06043570800102316,
+            "break_even_repeated_views": 105
+          }
+        },
+        "Beef/viewport/c32/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.061466416002076585,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005897040995478164,
+            "break_even_repeated_views": 1068
+          }
+        },
+        "Beef/viewport/c32/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06106304099375848,
+            "break_even_repeated_views": 104
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005858249998709653,
+            "break_even_repeated_views": 1076
+          }
+        },
+        "Beef/viewport/c32/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06162783299078001,
+            "break_even_repeated_views": 103
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005791457995655946,
+            "break_even_repeated_views": 1088
+          }
+        },
+        "Beef/viewport/c32/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.05817587499768706,
+            "break_even_repeated_views": 109
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.01128462400083663,
+            "break_even_repeated_views": 559
+          }
+        },
+        "Beef/overview/c255/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.062109875994792674,
+            "break_even_repeated_views": 102
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0615984589967411,
+            "break_even_repeated_views": 103
+          }
+        },
+        "Beef/viewport/c255/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06311083299806342,
+            "break_even_repeated_views": 100
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006100375001551583,
+            "break_even_repeated_views": 1033
+          }
+        },
+        "Beef/viewport/c255/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.062138792003679555,
+            "break_even_repeated_views": 102
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005970541998976842,
+            "break_even_repeated_views": 1055
+          }
+        },
+        "Beef/viewport/c255/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06184850000136066,
+            "break_even_repeated_views": 102
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0060400830043363385,
+            "break_even_repeated_views": 1043
+          }
+        },
+        "Beef/viewport/c255/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.060760250002203975,
+            "break_even_repeated_views": 104
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.011675500005367212,
+            "break_even_repeated_views": 540
+          }
+        },
+        "Beef/overview/c509/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.059868416996323504,
+            "break_even_repeated_views": 106
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.05999695799982874,
+            "break_even_repeated_views": 105
+          }
+        },
+        "Beef/viewport/c509/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06043183400470298,
+            "break_even_repeated_views": 105
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0057662920007715,
+            "break_even_repeated_views": 1093
+          }
+        },
+        "Beef/viewport/c509/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.06030616699717939,
+            "break_even_repeated_views": 105
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005516582998097874,
+            "break_even_repeated_views": 1142
+          }
+        },
+        "Beef/viewport/c509/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.060796417004894465,
+            "break_even_repeated_views": 104
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006040626001777127,
+            "break_even_repeated_views": 1043
+          }
+        },
+        "Beef/viewport/c509/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.05911087499407586,
+            "break_even_repeated_views": 107
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.011156457992910873,
+            "break_even_repeated_views": 565
+          }
+        }
+      },
+      "overview_amortization": {
+        "full_plane_successive": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 102,
+          "range_views": [
+            102,
+            106
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 105,
+          "range_views": [
+            103,
+            107
+          ]
+        }
+      },
+      "viewport_amortization": {
+        "full_plane_successive": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 103.5,
+          "range_views": [
+            100,
+            109
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 1045.5,
+          "range_views": [
+            540,
+            1142
+          ]
+        }
+      }
+    },
+    "Canola": {
+      "incremental_build_median_s": 1.1290823749950505,
+      "incremental_build_range_s": [
+        1.110006417002296,
+        1.2778013329952955
+      ],
+      "median_peak_rss_bytes": 70270976,
+      "all_generated_values_exact": true,
+      "validated_values_per_run": 33832064,
+      "cases": {
+        "Canola/overview/c0/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.027579250003327616,
+            "break_even_repeated_views": 41
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.027031083998735994,
+            "break_even_repeated_views": 42
+          }
+        },
+        "Canola/viewport/c0/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.025825624994467944,
+            "break_even_repeated_views": 44
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005033207999076694,
+            "break_even_repeated_views": 225
+          }
+        },
+        "Canola/viewport/c0/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02572199999849545,
+            "break_even_repeated_views": 44
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007115499007340986,
+            "break_even_repeated_views": 159
+          }
+        },
+        "Canola/viewport/c0/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02580983399093384,
+            "break_even_repeated_views": 44
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005112874991027638,
+            "break_even_repeated_views": 221
+          }
+        },
+        "Canola/viewport/c0/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02443683399906149,
+            "break_even_repeated_views": 47
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007177125000453088,
+            "break_even_repeated_views": 158
+          }
+        },
+        "Canola/overview/c27/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.027032625999709126,
+            "break_even_repeated_views": 42
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.02604895900003612,
+            "break_even_repeated_views": 44
+          }
+        },
+        "Canola/viewport/c27/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.026067708000482526,
+            "break_even_repeated_views": 44
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004978333003236912,
+            "break_even_repeated_views": 227
+          }
+        },
+        "Canola/viewport/c27/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.025644999994256068,
+            "break_even_repeated_views": 45
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007000957994023338,
+            "break_even_repeated_views": 162
+          }
+        },
+        "Canola/viewport/c27/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02627395900344709,
+            "break_even_repeated_views": 43
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004985793006198946,
+            "break_even_repeated_views": 227
+          }
+        },
+        "Canola/viewport/c27/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.0244918750031502,
+            "break_even_repeated_views": 47
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0074475000001257285,
+            "break_even_repeated_views": 152
+          }
+        },
+        "Canola/overview/c28/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.025764250000065658,
+            "break_even_repeated_views": 44
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.025101873994572088,
+            "break_even_repeated_views": 45
+          }
+        },
+        "Canola/viewport/c28/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02440970799943898,
+            "break_even_repeated_views": 47
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004822458002308849,
+            "break_even_repeated_views": 235
+          }
+        },
+        "Canola/viewport/c28/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.0245474580078735,
+            "break_even_repeated_views": 46
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006544250005390495,
+            "break_even_repeated_views": 173
+          }
+        },
+        "Canola/viewport/c28/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.024706750009499956,
+            "break_even_repeated_views": 46
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004921874999126885,
+            "break_even_repeated_views": 230
+          }
+        },
+        "Canola/viewport/c28/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02350895899144234,
+            "break_even_repeated_views": 49
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006919416999153327,
+            "break_even_repeated_views": 164
+          }
+        },
+        "Canola/overview/c112/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02526450000004843,
+            "break_even_repeated_views": 45
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.024484166999172885,
+            "break_even_repeated_views": 47
+          }
+        },
+        "Canola/viewport/c112/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.023680042009800673,
+            "break_even_repeated_views": 48
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004686334003054071,
+            "break_even_repeated_views": 241
+          }
+        },
+        "Canola/viewport/c112/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.024753583005804103,
+            "break_even_repeated_views": 46
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.00635800000600284,
+            "break_even_repeated_views": 178
+          }
+        },
+        "Canola/viewport/c112/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.023984500992810354,
+            "break_even_repeated_views": 48
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004587584000546485,
+            "break_even_repeated_views": 247
+          }
+        },
+        "Canola/viewport/c112/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.022611541993683204,
+            "break_even_repeated_views": 50
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0068536670005414635,
+            "break_even_repeated_views": 165
+          }
+        },
+        "Canola/overview/c223/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.0252886250091251,
+            "break_even_repeated_views": 45
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.024945792007201817,
+            "break_even_repeated_views": 46
+          }
+        },
+        "Canola/viewport/c223/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02366949999850476,
+            "break_even_repeated_views": 48
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004634999997506384,
+            "break_even_repeated_views": 244
+          }
+        },
+        "Canola/viewport/c223/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02435999999579508,
+            "break_even_repeated_views": 47
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006493332999525592,
+            "break_even_repeated_views": 174
+          }
+        },
+        "Canola/viewport/c223/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.02371300000231713,
+            "break_even_repeated_views": 48
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.004795123997610062,
+            "break_even_repeated_views": 236
+          }
+        },
+        "Canola/viewport/c223/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.023301000001083594,
+            "break_even_repeated_views": 49
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006671125003776979,
+            "break_even_repeated_views": 170
+          }
+        }
+      },
+      "overview_amortization": {
+        "full_plane_successive": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 44,
+          "range_views": [
+            41,
+            45
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 45,
+          "range_views": [
+            42,
+            47
+          ]
+        }
+      },
+      "viewport_amortization": {
+        "full_plane_successive": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 47.0,
+          "range_views": [
+            43,
+            50
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 199.5,
+          "range_views": [
+            152,
+            247
+          ]
+        }
+      }
+    },
+    "Geo": {
+      "incremental_build_median_s": 55.67382874999748,
+      "incremental_build_range_s": [
+        54.61283899999398,
+        56.347400165999716
+      ],
+      "median_peak_rss_bytes": 93782016,
+      "all_generated_values_exact": true,
+      "validated_values_per_run": 1852965760,
+      "cases": {
+        "Geo/overview/c0/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3691793740072171,
+            "break_even_repeated_views": 151
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.33065675000398187,
+            "break_even_repeated_views": 169
+          }
+        },
+        "Geo/viewport/c0/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.36779350000142585,
+            "break_even_repeated_views": 152
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0029568340032710694,
+            "break_even_repeated_views": 18829
+          }
+        },
+        "Geo/viewport/c0/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3702303739992203,
+            "break_even_repeated_views": 151
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007639708004717249,
+            "break_even_repeated_views": 7288
+          }
+        },
+        "Geo/viewport/c0/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.36960270799318096,
+            "break_even_repeated_views": 151
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0027237919930485077,
+            "break_even_repeated_views": 20440
+          }
+        },
+        "Geo/viewport/c0/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.371985665995453,
+            "break_even_repeated_views": 150
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.009890332999930251,
+            "break_even_repeated_views": 5630
+          }
+        },
+        "Geo/overview/c5/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.38398720799887087,
+            "break_even_repeated_views": 145
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.3249023340031272,
+            "break_even_repeated_views": 172
+          }
+        },
+        "Geo/viewport/c5/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3724271259998204,
+            "break_even_repeated_views": 150
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0027241669959039427,
+            "break_even_repeated_views": 20438
+          }
+        },
+        "Geo/viewport/c5/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37927408299583476,
+            "break_even_repeated_views": 147
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.00778070799424313,
+            "break_even_repeated_views": 7156
+          }
+        },
+        "Geo/viewport/c5/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.36730275100126164,
+            "break_even_repeated_views": 152
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0028042089979862794,
+            "break_even_repeated_views": 19854
+          }
+        },
+        "Geo/viewport/c5/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.36933137500454905,
+            "break_even_repeated_views": 151
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.009924833000695799,
+            "break_even_repeated_views": 5610
+          }
+        },
+        "Geo/overview/c6/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3670708750069025,
+            "break_even_repeated_views": 152
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.3274525829983759,
+            "break_even_repeated_views": 171
+          }
+        },
+        "Geo/viewport/c6/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3724082500048098,
+            "break_even_repeated_views": 150
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0026519160019233823,
+            "break_even_repeated_views": 20994
+          }
+        },
+        "Geo/viewport/c6/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3647871259963722,
+            "break_even_repeated_views": 153
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007596167997689918,
+            "break_even_repeated_views": 7330
+          }
+        },
+        "Geo/viewport/c6/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37587333300325554,
+            "break_even_repeated_views": 149
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.002930833004938904,
+            "break_even_repeated_views": 18996
+          }
+        },
+        "Geo/viewport/c6/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37106433299777564,
+            "break_even_repeated_views": 151
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.010016123997047544,
+            "break_even_repeated_views": 5559
+          }
+        },
+        "Geo/overview/c89/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3752894999997807,
+            "break_even_repeated_views": 149
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.33269533299608156,
+            "break_even_repeated_views": 168
+          }
+        },
+        "Geo/viewport/c89/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.3733980839897413,
+            "break_even_repeated_views": 150
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.002943708997918293,
+            "break_even_repeated_views": 18913
+          }
+        },
+        "Geo/viewport/c89/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37941058299475117,
+            "break_even_repeated_views": 147
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.007963750998897012,
+            "break_even_repeated_views": 6991
+          }
+        },
+        "Geo/viewport/c89/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37770150000142166,
+            "break_even_repeated_views": 148
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0026514170021982864,
+            "break_even_repeated_views": 20998
+          }
+        },
+        "Geo/viewport/c89/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.37652683300257195,
+            "break_even_repeated_views": 148
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.010179541997786146,
+            "break_even_repeated_views": 5470
+          }
+        },
+        "Geo/overview/c177/full": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.2816834160039434,
+            "break_even_repeated_views": 198
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.23485975000221515,
+            "break_even_repeated_views": 238
+          }
+        },
+        "Geo/viewport/c177/origin_aligned": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.2837427909980761,
+            "break_even_repeated_views": 197
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0016550420041312464,
+            "break_even_repeated_views": 33639
+          }
+        },
+        "Geo/viewport/c177/center": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.28106791699974565,
+            "break_even_repeated_views": 199
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.005177750994334929,
+            "break_even_repeated_views": 10753
+          }
+        },
+        "Geo/viewport/c177/far_edge": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.28243087499868125,
+            "break_even_repeated_views": 198
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.0016685000009601936,
+            "break_even_repeated_views": 33368
+          }
+        },
+        "Geo/viewport/c177/boundary_offset": {
+          "full_plane_successive": {
+            "median_saving_seconds_per_view": 0.27969499900063965,
+            "break_even_repeated_views": 200
+          },
+          "chunk_aware_exact": {
+            "median_saving_seconds_per_view": 0.006234624001081102,
+            "break_even_repeated_views": 8930
+          }
+        }
+      },
+      "overview_amortization": {
+        "full_plane_successive": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 151,
+          "range_views": [
+            145,
+            198
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 5,
+          "no_measured_saving_count": 0,
+          "median_views": 171,
+          "range_views": [
+            168,
+            238
+          ]
+        }
+      },
+      "viewport_amortization": {
+        "full_plane_successive": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 151.0,
+          "range_views": [
+            147,
+            200
+          ]
+        },
+        "chunk_aware_exact": {
+          "selection_count": 20,
+          "no_measured_saving_count": 0,
+          "median_views": 14791.0,
+          "range_views": [
+            5470,
+            33639
+          ]
+        }
+      }
+    }
+  }
+}

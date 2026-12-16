@@ -1,0 +1,95 @@
+{
+  "zarr_format": 3,
+  "node_type": "group",
+  "attributes": {
+    "ome": {
+      "version": "0.5",
+      "multiscales": [
+        {
+          "name": "releasable synthetic hyperspectral fixture",
+          "axes": [
+            {
+              "name": "c",
+              "type": "channel"
+            },
+            {
+              "name": "y",
+              "type": "space",
+              "unit": "micrometer"
+            },
+            {
+              "name": "x",
+              "type": "space",
+              "unit": "micrometer"
+            }
+          ],
+          "datasets": [
+            {
+              "path": "z_native",
+              "coordinateTransformations": [
+                {
+                  "type": "scale",
+                  "scale": [
+                    1,
+                    0.5,
+                    0.25
+                  ]
+                },
+                {
+                  "type": "translation",
+                  "translation": [
+                    0,
+                    10,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "path": "a_medium",
+              "coordinateTransformations": [
+                {
+                  "type": "scale",
+                  "scale": [
+                    1,
+                    1,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "translation",
+                  "translation": [
+                    0,
+                    10,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "path": "m_overview",
+              "coordinateTransformations": [
+                {
+                  "type": "scale",
+                  "scale": [
+                    1,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "type": "translation",
+                  "translation": [
+                    0,
+                    10,
+                    20
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

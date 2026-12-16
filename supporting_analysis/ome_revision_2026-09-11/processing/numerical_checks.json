@@ -1,0 +1,24 @@
+{
+  "odd_shape_build": {
+    "all_generated_values_exact": true,
+    "validated_values": 1440
+  },
+  "nan_and_infinity_policy_cases": [
+    {
+      "case": "finite",
+      "direct_numpy_mean_match": true
+    },
+    {
+      "case": "nan",
+      "direct_numpy_mean_match": true
+    },
+    {
+      "case": "positive_infinity",
+      "direct_numpy_mean_match": true
+    },
+    {
+      "case": "mixed_infinities",
+      "direct_numpy_mean_match": true
+    }
+  ]
+}

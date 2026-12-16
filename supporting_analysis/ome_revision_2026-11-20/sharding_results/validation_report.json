@@ -1,0 +1,12 @@
+{
+  "timed_outputs": 9180,
+  "http_operations": 6120,
+  "recorded_responses": 178080,
+  "range_206_responses": 30720,
+  "whole_object_200_responses": 147360,
+  "range_request_response_checks_passed": true,
+  "all_raw_output_hashes_match": true,
+  "paired_inner_payload_size_identity": true,
+  "independent_reader_checks": 102,
+  "synthetic_packaging_and_range_fixture_passed": true
+}

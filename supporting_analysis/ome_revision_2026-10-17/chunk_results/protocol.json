@@ -1,0 +1,12 @@
+{
+  "blocks": 30,
+  "seed": 20261017,
+  "bootstrap_resamples": 10000,
+  "cache": "Immediate identical untimed read before each timed read; OS cache not evicted",
+  "unit": "Paired technical block on one machine, not independent specimens",
+  "randomization": "All 51 case-condition operations shuffled within each block",
+  "estimator": "Median of 30 paired within-block latency ratios",
+  "interval": "Percentile paired-block bootstrap 95% interval; pointwise, not simultaneous",
+  "source_sha256": "64e54624880e9fcd5053fb62adc29c6927e7f874280f613c05d89fb88ceac56a",
+  "legacy_module_sha256": "7722f9939ae501e39b2f4f540f5be27ff6cf7cf0c7902b20d9a68b230c93d1fd"
+}

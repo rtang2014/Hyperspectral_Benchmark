@@ -1,0 +1,80 @@
+{
+  "Beef": {
+    "shape": [
+      510,
+      638,
+      1514
+    ],
+    "finite_values": 492625320,
+    "nonfinite_values": 0,
+    "changed_values": 0,
+    "float32_overflow_values": 0,
+    "max_abs_error": 0.0,
+    "rmse": 0.0,
+    "mean_error": 0.0,
+    "max_abs_source": 10621.0,
+    "relative_max_error": 0.0,
+    "logical_float64_bytes": 3941002560,
+    "logical_float32_bytes": 1970501280,
+    "compression_probe": {
+      "tiles": 32,
+      "shape": "Native chunk, edge clipped; 32 evenly spaced chunk indices",
+      "codec": "Blosc Zstd 5 byte shuffle",
+      "float64_bytes": 22352654,
+      "float32_bytes": 21728259,
+      "interpretation": "Deterministic selected-tile probe; not full-store compressed size"
+    }
+  },
+  "Canola": {
+    "shape": [
+      224,
+      493,
+      926
+    ],
+    "finite_values": 102260032,
+    "nonfinite_values": 0,
+    "changed_values": 102240553,
+    "float32_overflow_values": 0,
+    "max_abs_error": 2.9802319723160053e-08,
+    "rmse": 6.468696232701099e-09,
+    "mean_error": 4.838331312032759e-13,
+    "max_abs_source": 0.8333214337246597,
+    "relative_max_error": 3.576329435084125e-08,
+    "logical_float64_bytes": 818080256,
+    "logical_float32_bytes": 409040128,
+    "compression_probe": {
+      "tiles": 32,
+      "shape": "Native chunk, edge clipped; 32 evenly spaced chunk indices",
+      "codec": "Blosc Zstd 5 byte shuffle",
+      "float64_bytes": 42641420,
+      "float32_bytes": 19327741,
+      "interpretation": "Deterministic selected-tile probe; not full-store compressed size"
+    }
+  },
+  "Geo": {
+    "shape": [
+      178,
+      1024,
+      30618
+    ],
+    "finite_values": 5580804096,
+    "nonfinite_values": 0,
+    "changed_values": 172,
+    "float32_overflow_values": 0,
+    "max_abs_error": 1.52587890625e-05,
+    "rmse": 8.743800253077952e-10,
+    "mean_error": -1.1356493214509808e-14,
+    "max_abs_source": 8919.0,
+    "relative_max_error": 1.7108183722951004e-09,
+    "logical_float64_bytes": 44646432768,
+    "logical_float32_bytes": 22323216384,
+    "compression_probe": {
+      "tiles": 32,
+      "shape": "Native chunk, edge clipped; 32 evenly spaced chunk indices",
+      "codec": "Blosc Zstd 5 byte shuffle",
+      "float64_bytes": 24387357,
+      "float32_bytes": 22423102,
+      "interpretation": "Deterministic selected-tile probe; not full-store compressed size"
+    }
+  }
+}

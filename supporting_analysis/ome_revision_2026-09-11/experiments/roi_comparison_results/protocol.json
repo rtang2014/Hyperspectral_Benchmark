@@ -1,0 +1,10 @@
+{
+  "blocks": 5,
+  "seed": 20260912,
+  "selection_count": 15,
+  "warm_policy": "Immediate identical untimed call before each timed call; no cache eviction.",
+  "timing_scope": "ROI baseline includes reading256x256 source region and Scaler creation/two successive nearest resamplings. Exact baseline includes global index-map construction and Zarr oindex. Stored baseline directly reads centered64x64 level2 output. Discovery, file sizes, comparisons and hashing excluded.",
+  "correctness": "Legacy ROI/global exact coordinate maps proven equal for every selected case, plus exact SHA-256 output equality checked before timing and after every timed call.",
+  "source_sha256": "ad6cda2c8ba214e89cf6c8c4fc3593f1a778a1035e9ee2c02b5884792151ed85",
+  "shared_module_sha256": "7722f9939ae501e39b2f4f540f5be27ff6cf7cf0c7902b20d9a68b230c93d1fd"
+}
