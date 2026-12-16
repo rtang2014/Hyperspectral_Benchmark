@@ -1,0 +1,11 @@
+{
+  "id": "wide",
+  "op": "region",
+  "block": "2",
+  "warm_s": 0.005797250021714717,
+  "total_s": 0.0018176669836975634,
+  "peak_bytes": 168034304,
+  "output_hashes": [
+    "8bbe250446e54377cdb78a501bc87c909c702aa9f4f8c1eea05aa2db70dcf78e"
+  ]
+}

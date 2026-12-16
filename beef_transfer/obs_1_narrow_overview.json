@@ -1,0 +1,11 @@
+{
+  "id": "narrow",
+  "op": "overview",
+  "block": "1",
+  "warm_s": 0.04289766598958522,
+  "total_s": 0.03542741702403873,
+  "peak_bytes": 168558592,
+  "output_hashes": [
+    "f62e2b5a2db3dad3fce057c467137d21a0427b6249e64180d42acd883200173a"
+  ]
+}

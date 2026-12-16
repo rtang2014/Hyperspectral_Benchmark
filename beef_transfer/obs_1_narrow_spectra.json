@@ -1,0 +1,13 @@
+{
+  "id": "narrow",
+  "op": "spectra",
+  "block": "1",
+  "warm_s": 0.06389220897108316,
+  "total_s": 0.05305258301086724,
+  "peak_bytes": 172244992,
+  "output_hashes": [
+    "5b282dcedb1f8705ee4c6492904a0b2de8e8dbebae6a778e3b26d140c803e71d",
+    "99015cec48e51fb36813a0519b9cabad60cb8f8c4b7519665c229e63f9bb9935",
+    "baf4d7981ed08df60c60c898b81d66ad32dccfe1a935a6cdd57738dc719f6152"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "narrow",
+  "op": "plane",
+  "block": "3",
+  "warm_s": 0.09527854202315211,
+  "total_s": 0.0743407080299221,
+  "peak_bytes": 186499072,
+  "output_hashes": [
+    "b44eddfc02c563b72a3a70bd7bbe432d719848accf78d322a3dedbb387d82fa6",
+    "2f5a71ed6a14e5a2da0fea0c61e520d907de4b1ad84fb0ae493c00e09418e217"
+  ]
+}

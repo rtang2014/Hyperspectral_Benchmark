@@ -1,0 +1,11 @@
+{
+  "id": "fixed",
+  "op": "region",
+  "block": "3",
+  "warm_s": 0.0070830839686095715,
+  "total_s": 0.0022212499752640724,
+  "peak_bytes": 167821312,
+  "output_hashes": [
+    "8bbe250446e54377cdb78a501bc87c909c702aa9f4f8c1eea05aa2db70dcf78e"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fixed",
+  "op": "pca",
+  "block": "3",
+  "warm_s": 24.120011124992743,
+  "total_s": 24.706751916965004,
+  "peak_bytes": 15242543104,
+  "output_hashes": [
+    "9c9e9b6357ea85ce7b27112da08f7c12b61480bb868ca4b80832da96ed50727f",
+    "a00241c042a7313e6a2006609b21944285c63ec87c48bc016ae3b6912baa61fa"
+  ]
+}

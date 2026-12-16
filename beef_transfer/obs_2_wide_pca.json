@@ -1,0 +1,12 @@
+{
+  "id": "wide",
+  "op": "pca",
+  "block": "2",
+  "warm_s": 22.99273058300605,
+  "total_s": 23.887193167000078,
+  "peak_bytes": 14504476672,
+  "output_hashes": [
+    "9c9e9b6357ea85ce7b27112da08f7c12b61480bb868ca4b80832da96ed50727f",
+    "a00241c042a7313e6a2006609b21944285c63ec87c48bc016ae3b6912baa61fa"
+  ]
+}

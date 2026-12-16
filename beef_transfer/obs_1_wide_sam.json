@@ -1,0 +1,11 @@
+{
+  "id": "wide",
+  "op": "sam",
+  "block": "1",
+  "warm_s": 1.9244748339988291,
+  "total_s": 1.586882625008002,
+  "peak_bytes": 8601600000,
+  "output_hashes": [
+    "bfcb18220041588127a6f7d00456dcdaec790c41322bff25a08124f473115ce0"
+  ]
+}

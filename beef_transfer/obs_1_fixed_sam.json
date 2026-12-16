@@ -1,0 +1,11 @@
+{
+  "id": "fixed",
+  "op": "sam",
+  "block": "1",
+  "warm_s": 2.662931540980935,
+  "total_s": 1.9999139580177143,
+  "peak_bytes": 8606318592,
+  "output_hashes": [
+    "bfcb18220041588127a6f7d00456dcdaec790c41322bff25a08124f473115ce0"
+  ]
+}
