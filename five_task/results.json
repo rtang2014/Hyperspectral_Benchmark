@@ -1,0 +1,429 @@
+{
+  "choices": [
+    {
+      "workload": "occasional PCA",
+      "method": "original",
+      "choice": "c5_d4",
+      "best": "c2_d0",
+      "best_s": 0.6702581448189449,
+      "time_s": 0.6741470708075212,
+      "excess_pct": 0.5802131639335517,
+      "total_s": 35.771010278738686,
+      "net_s": -35.04748583617038,
+      "eligible": 18
+    },
+    {
+      "workload": "occasional PCA",
+      "method": "PCA-aware",
+      "choice": "c5_d4",
+      "best": "c2_d0",
+      "best_s": 0.6702581448189449,
+      "time_s": 0.6741470708075212,
+      "excess_pct": 0.5802131639335517,
+      "total_s": 48.45779877981113,
+      "net_s": -47.73427433724282,
+      "eligible": 18
+    },
+    {
+      "workload": "occasional PCA",
+      "method": "fixed",
+      "choice": "c4_d2",
+      "best": "c2_d0",
+      "best_s": 0.6702581448189449,
+      "time_s": 0.723524442568305,
+      "excess_pct": 7.947131737391833,
+      "total_s": 0.723524442568305,
+      "net_s": 0.0,
+      "eligible": 18
+    },
+    {
+      "workload": "frequent PCA",
+      "method": "original",
+      "choice": "c5_d4",
+      "best": "c5_d4",
+      "best_s": 1.1763473014871124,
+      "time_s": 1.1763473014871124,
+      "excess_pct": 0.0,
+      "total_s": 36.25927167644841,
+      "net_s": -35.02072279569984,
+      "eligible": 18
+    },
+    {
+      "workload": "frequent PCA",
+      "method": "PCA-aware",
+      "choice": "c5_d4",
+      "best": "c5_d4",
+      "best_s": 1.1763473014871124,
+      "time_s": 1.1763473014871124,
+      "excess_pct": 0.0,
+      "total_s": 48.95840480149491,
+      "net_s": -47.71985592074634,
+      "eligible": 18
+    },
+    {
+      "workload": "frequent PCA",
+      "method": "fixed",
+      "choice": "c4_d2",
+      "best": "c5_d4",
+      "best_s": 1.1763473014871124,
+      "time_s": 1.2385488807485672,
+      "excess_pct": 5.287688353840814,
+      "total_s": 1.2385488807485672,
+      "net_s": 0.0,
+      "eligible": 18
+    }
+  ],
+  "original_fit_replay_s": 0.00015799998072907329,
+  "depth_max_min_ratios": [
+    1.0103292406770648,
+    1.0081788788232995,
+    1.007214483500402,
+    1.005991923142504,
+    1.0089885307190825,
+    1.0013890129579341
+  ],
+  "candidates": [
+    {
+      "workload": "occasional PCA",
+      "id": "c3_d4",
+      "eligible": true,
+      "seconds": 0.7416194479883416,
+      "build_s": 0.06551483299699612,
+      "stored_bytes": 2612960,
+      "peak_bytes": 208044032
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c7_d4",
+      "eligible": true,
+      "seconds": 0.8401919352036202,
+      "build_s": 0.053191957995295525,
+      "stored_bytes": 2609308,
+      "peak_bytes": 211075072
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c7_d2",
+      "eligible": true,
+      "seconds": 0.8757500940409955,
+      "build_s": 0.04849270801059902,
+      "stored_bytes": 2555739,
+      "peak_bytes": 210747392
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c3_d2",
+      "eligible": true,
+      "seconds": 0.7724428821529727,
+      "build_s": 0.05691895799827762,
+      "stored_bytes": 2558770,
+      "peak_bytes": 208076800
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c5_d4",
+      "eligible": true,
+      "seconds": 0.6741470708075212,
+      "build_s": 0.0611062079842668,
+      "stored_bytes": 2608012,
+      "peak_bytes": 211304448
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c6_d0",
+      "eligible": true,
+      "seconds": 0.9331790320866276,
+      "build_s": 0.025194874993758276,
+      "stored_bytes": 1893721,
+      "peak_bytes": 210796544
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c5_d0",
+      "eligible": true,
+      "seconds": 0.7215121774061117,
+      "build_s": 0.029226207989268005,
+      "stored_bytes": 1891313,
+      "peak_bytes": 210878464
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c1_d0",
+      "eligible": true,
+      "seconds": 0.7957539040507982,
+      "build_s": 0.05435308298910968,
+      "stored_bytes": 1902301,
+      "peak_bytes": 206929920
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c6_d4",
+      "eligible": true,
+      "seconds": 0.8361882937024347,
+      "build_s": 0.05075170801137574,
+      "stored_bytes": 2600341,
+      "peak_bytes": 211107840
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c2_d4",
+      "eligible": true,
+      "seconds": 0.7251003800629405,
+      "build_s": 0.1337153750064317,
+      "stored_bytes": 2629440,
+      "peak_bytes": 206553088
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c2_d2",
+      "eligible": true,
+      "seconds": 0.703336532053072,
+      "build_s": 0.09240166598465294,
+      "stored_bytes": 2567842,
+      "peak_bytes": 206815232
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c3_d0",
+      "eligible": true,
+      "seconds": 0.7806312761240406,
+      "build_s": 0.028911874978803098,
+      "stored_bytes": 1893961,
+      "peak_bytes": 208207872
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c6_d2",
+      "eligible": true,
+      "seconds": 0.86878366106248,
+      "build_s": 0.04379641602281481,
+      "stored_bytes": 2546772,
+      "peak_bytes": 211140608
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c2_d0",
+      "eligible": true,
+      "seconds": 0.6702581448189449,
+      "build_s": 0.04437166699790396,
+      "stored_bytes": 1892176,
+      "peak_bytes": 206569472
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c4_d2",
+      "eligible": true,
+      "seconds": 0.723524442568305,
+      "build_s": 0.055477083020377904,
+      "stored_bytes": 2564467,
+      "peak_bytes": 208371712
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c7_d0",
+      "eligible": true,
+      "seconds": 0.9339529767021304,
+      "build_s": 0.02809258399065584,
+      "stored_bytes": 1896024,
+      "peak_bytes": 210763776
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c5_d2",
+      "eligible": true,
+      "seconds": 0.6836152977048187,
+      "build_s": 0.048134874989045784,
+      "stored_bytes": 2553822,
+      "peak_bytes": 210665472
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c1_d4",
+      "eligible": true,
+      "seconds": 0.8577114166400861,
+      "build_s": 0.16007470898330212,
+      "stored_bytes": 2656718,
+      "peak_bytes": 207503360
+    },
+    {
+      "workload": "occasional PCA",
+      "id": "c1_d2",
+      "eligible": true,
+      "seconds": 0.8806347383506363,
+      "build_s": 0.14183812498231418,
+      "stored_bytes": 2595120,
+      "peak_bytes": 207060992
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c3_d4",
+      "eligible": true,
+      "seconds": 1.2394389452238102,
+      "build_s": 0.06551483299699612,
+      "stored_bytes": 2612960,
+      "peak_bytes": 208044032
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c7_d4",
+      "eligible": true,
+      "seconds": 1.274558362289099,
+      "build_s": 0.053191957995295525,
+      "stored_bytes": 2609308,
+      "peak_bytes": 211075072
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c7_d2",
+      "eligible": true,
+      "seconds": 1.3013213326921687,
+      "build_s": 0.04849270801059902,
+      "stored_bytes": 2555739,
+      "peak_bytes": 210747392
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c3_d2",
+      "eligible": true,
+      "seconds": 1.2595304437709274,
+      "build_s": 0.05691895799827762,
+      "stored_bytes": 2558770,
+      "peak_bytes": 208076800
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c5_d4",
+      "eligible": true,
+      "seconds": 1.1763473014871124,
+      "build_s": 0.0611062079842668,
+      "stored_bytes": 2608012,
+      "peak_bytes": 211304448
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c6_d0",
+      "eligible": true,
+      "seconds": 1.334482108708471,
+      "build_s": 0.025194874993758276,
+      "stored_bytes": 1893721,
+      "peak_bytes": 210796544
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c5_d0",
+      "eligible": true,
+      "seconds": 1.2027507110324223,
+      "build_s": 0.029226207989268005,
+      "stored_bytes": 1891313,
+      "peak_bytes": 210878464
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c1_d0",
+      "eligible": true,
+      "seconds": 1.581480775930686,
+      "build_s": 0.05435308298910968,
+      "stored_bytes": 1902301,
+      "peak_bytes": 206929920
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c6_d4",
+      "eligible": true,
+      "seconds": 1.2590202661522198,
+      "build_s": 0.05075170801137574,
+      "stored_bytes": 2600341,
+      "peak_bytes": 211107840
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c2_d4",
+      "eligible": true,
+      "seconds": 1.384093950226088,
+      "build_s": 0.1337153750064317,
+      "stored_bytes": 2629440,
+      "peak_bytes": 206553088
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c2_d2",
+      "eligible": true,
+      "seconds": 1.3648449851752957,
+      "build_s": 0.09240166598465294,
+      "stored_bytes": 2567842,
+      "peak_bytes": 206815232
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c3_d0",
+      "eligible": true,
+      "seconds": 1.2641348559700418,
+      "build_s": 0.028911874978803098,
+      "stored_bytes": 1893961,
+      "peak_bytes": 208207872
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c6_d2",
+      "eligible": true,
+      "seconds": 1.2826003415393643,
+      "build_s": 0.04379641602281481,
+      "stored_bytes": 2546772,
+      "peak_bytes": 211140608
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c2_d0",
+      "eligible": true,
+      "seconds": 1.3290582560293842,
+      "build_s": 0.04437166699790396,
+      "stored_bytes": 1892176,
+      "peak_bytes": 206569472
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c4_d2",
+      "eligible": true,
+      "seconds": 1.2385488807485672,
+      "build_s": 0.055477083020377904,
+      "stored_bytes": 2564467,
+      "peak_bytes": 208371712
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c7_d0",
+      "eligible": true,
+      "seconds": 1.3429076864558738,
+      "build_s": 0.02809258399065584,
+      "stored_bytes": 1896024,
+      "peak_bytes": 210763776
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c5_d2",
+      "eligible": true,
+      "seconds": 1.1774373210209887,
+      "build_s": 0.048134874989045784,
+      "stored_bytes": 2553822,
+      "peak_bytes": 210665472
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c1_d4",
+      "eligible": true,
+      "seconds": 1.6618520103802439,
+      "build_s": 0.16007470898330212,
+      "stored_bytes": 2656718,
+      "peak_bytes": 207503360
+    },
+    {
+      "workload": "frequent PCA",
+      "id": "c1_d2",
+      "eligible": true,
+      "seconds": 1.6740422588336514,
+      "build_s": 0.14183812498231418,
+      "stored_bytes": 2595120,
+      "peak_bytes": 207060992
+    }
+  ]
+}
