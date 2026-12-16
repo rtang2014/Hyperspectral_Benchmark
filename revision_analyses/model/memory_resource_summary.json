@@ -1,0 +1,151 @@
+{
+  "scope": "Post hoc threshold replay of 105 held-out dataset/configuration candidates at two original storage budgets. Peak RSS includes construction and validation, not per-operation memory. Counts below use unique dataset-storage cases (10 per memory budget) and 210 candidate-budget decisions, not duplicated across profiles/horizons. Each case corresponds to eight workload-horizon scenarios. No new memory measurements.",
+  "resource_statistics": {
+    "all135": {
+      "n": 135,
+      "storage_estimate_over_measured_min_median_max": [
+        1.2588233391700063,
+        1.4385412760409977,
+        2.1791247667625613
+      ],
+      "memory_estimate_over_measured_min_median_max": [
+        1.2528077166923286,
+        1.4244664064446475,
+        1.588893173929811
+      ],
+      "estimated_memory_MiB_min_max": [
+        211.62890625,
+        280.0
+      ],
+      "measured_memory_MiB_min_max": [
+        143.625,
+        206.234375
+      ],
+      "memory_underestimates": 0,
+      "storage_underestimates": 0
+    },
+    "heldout105": {
+      "n": 105,
+      "storage_estimate_over_measured_min_median_max": [
+        1.259332563178139,
+        1.4443093454138618,
+        2.1791247667625613
+      ],
+      "memory_estimate_over_measured_min_median_max": [
+        1.2746267969037965,
+        1.417949120603015,
+        1.571619301926378
+      ],
+      "estimated_memory_MiB_min_max": [
+        211.62890625,
+        280.0
+      ],
+      "measured_memory_MiB_min_max": [
+        146.125,
+        206.234375
+      ],
+      "memory_underestimates": 0,
+      "storage_underestimates": 0
+    }
+  },
+  "threshold_summary": [
+    {
+      "memory_MiB": 144,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 0,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 0,
+      "correct_no_feasible": 10,
+      "false_no_feasible": 0,
+      "false_feasible": 0,
+      "correct_feasible": 0,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 160,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 18,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 18,
+      "correct_no_feasible": 8,
+      "false_no_feasible": 2,
+      "false_feasible": 0,
+      "correct_feasible": 0,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 192,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 172,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 158,
+      "correct_no_feasible": 1,
+      "false_no_feasible": 9,
+      "false_feasible": 0,
+      "correct_feasible": 0,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 208,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 210,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 189,
+      "correct_no_feasible": 1,
+      "false_no_feasible": 9,
+      "false_feasible": 0,
+      "correct_feasible": 0,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 256,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 168,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 152,
+      "correct_no_feasible": 1,
+      "false_no_feasible": 7,
+      "false_feasible": 0,
+      "correct_feasible": 2,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 272,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 8,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 12,
+      "correct_no_feasible": 1,
+      "false_no_feasible": 0,
+      "false_feasible": 0,
+      "correct_feasible": 9,
+      "scenario_multiplier_for_profiles_horizons": 8
+    },
+    {
+      "memory_MiB": 512,
+      "unique_dataset_storage_cases": 10,
+      "candidate_budget_decisions": 210,
+      "memory_false_admissions": 0,
+      "memory_false_exclusions": 0,
+      "joint_false_admissions": 0,
+      "joint_false_exclusions": 5,
+      "correct_no_feasible": 1,
+      "false_no_feasible": 0,
+      "false_feasible": 0,
+      "correct_feasible": 9,
+      "scenario_multiplier_for_profiles_horizons": 8
+    }
+  ]
+}

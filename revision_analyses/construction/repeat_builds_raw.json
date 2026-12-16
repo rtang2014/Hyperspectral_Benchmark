@@ -1,0 +1,1028 @@
+[
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d0",
+    "build_s": 0.02876170800300315,
+    "rss_before_validation_bytes": 146587648,
+    "checked_values": 1345600,
+    "stored_bytes": 1891169,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d4",
+    "build_s": 0.044186165992869064,
+    "rss_before_validation_bytes": 157974528,
+    "checked_values": 2793472,
+    "stored_bytes": 19274903,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d0",
+    "build_s": 0.027616749983280897,
+    "rss_before_validation_bytes": 143032320,
+    "checked_values": 1345600,
+    "stored_bytes": 1893721,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d4",
+    "build_s": 0.046234457986429334,
+    "rss_before_validation_bytes": 150290432,
+    "checked_values": 2793472,
+    "stored_bytes": 19273456,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d4",
+    "build_s": 0.07073345899698325,
+    "rss_before_validation_bytes": 145358848,
+    "checked_values": 2793472,
+    "stored_bytes": 3537196,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d2",
+    "build_s": 0.051672333996975794,
+    "rss_before_validation_bytes": 145227776,
+    "checked_values": 1774272,
+    "stored_bytes": 2546772,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d0",
+    "build_s": 0.04668100000708364,
+    "rss_before_validation_bytes": 142065664,
+    "checked_values": 2097152,
+    "stored_bytes": 2642470,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d0",
+    "build_s": 0.037351417005993426,
+    "rss_before_validation_bytes": 142295040,
+    "checked_values": 2097152,
+    "stored_bytes": 14437071,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d4",
+    "build_s": 0.055247832991881296,
+    "rss_before_validation_bytes": 153436160,
+    "checked_values": 2793472,
+    "stored_bytes": 3559618,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d0",
+    "build_s": 0.029344750015297905,
+    "rss_before_validation_bytes": 142884864,
+    "checked_values": 1345600,
+    "stored_bytes": 1891313,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d0",
+    "build_s": 0.03386283299187198,
+    "rss_before_validation_bytes": 152911872,
+    "checked_values": 2097152,
+    "stored_bytes": 2644041,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d0",
+    "build_s": 0.04298145801294595,
+    "rss_before_validation_bytes": 136216576,
+    "checked_values": 1345600,
+    "stored_bytes": 1892176,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d4",
+    "build_s": 0.056182458996772766,
+    "rss_before_validation_bytes": 143884288,
+    "checked_values": 1803776,
+    "stored_bytes": 2609308,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d4",
+    "build_s": 0.060197124985279515,
+    "rss_before_validation_bytes": 143753216,
+    "checked_values": 1803776,
+    "stored_bytes": 2608012,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d4",
+    "build_s": 0.06361241699778475,
+    "rss_before_validation_bytes": 149798912,
+    "checked_values": 2793472,
+    "stored_bytes": 3551467,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d0",
+    "build_s": 0.03334287501638755,
+    "rss_before_validation_bytes": 151830528,
+    "checked_values": 2097152,
+    "stored_bytes": 2641575,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d4",
+    "build_s": 0.0526250829861965,
+    "rss_before_validation_bytes": 142540800,
+    "checked_values": 1803776,
+    "stored_bytes": 2609308,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d0",
+    "build_s": 0.0443807500123512,
+    "rss_before_validation_bytes": 142131200,
+    "checked_values": 2097152,
+    "stored_bytes": 2642470,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d0",
+    "build_s": 0.04893962500500493,
+    "rss_before_validation_bytes": 143474688,
+    "checked_values": 2097152,
+    "stored_bytes": 2346009,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d0",
+    "build_s": 0.03509975000633858,
+    "rss_before_validation_bytes": 152633344,
+    "checked_values": 2097152,
+    "stored_bytes": 2345114,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d4",
+    "build_s": 0.07093783302116208,
+    "rss_before_validation_bytes": 146882560,
+    "checked_values": 2793472,
+    "stored_bytes": 3537196,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d4",
+    "build_s": 0.055841791996499524,
+    "rss_before_validation_bytes": 153337856,
+    "checked_values": 2793472,
+    "stored_bytes": 3174953,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d4",
+    "build_s": 0.07996775000356138,
+    "rss_before_validation_bytes": 146538496,
+    "checked_values": 2793472,
+    "stored_bytes": 3563641,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d0",
+    "build_s": 0.02274912499706261,
+    "rss_before_validation_bytes": 150110208,
+    "checked_values": 2097152,
+    "stored_bytes": 14436304,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d0",
+    "build_s": 0.02064216701546684,
+    "rss_before_validation_bytes": 155156480,
+    "checked_values": 2097152,
+    "stored_bytes": 14436176,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d4",
+    "build_s": 0.056226415996206924,
+    "rss_before_validation_bytes": 153124864,
+    "checked_values": 2793472,
+    "stored_bytes": 3174953,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d4",
+    "build_s": 0.05868449999252334,
+    "rss_before_validation_bytes": 147079168,
+    "checked_values": 2793472,
+    "stored_bytes": 19336489,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d0",
+    "build_s": 0.03284391600755043,
+    "rss_before_validation_bytes": 153075712,
+    "checked_values": 2097152,
+    "stored_bytes": 2644041,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d4",
+    "build_s": 0.037962542002787814,
+    "rss_before_validation_bytes": 158351360,
+    "checked_values": 2793472,
+    "stored_bytes": 19274903,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d4",
+    "build_s": 0.06185691701830365,
+    "rss_before_validation_bytes": 149274624,
+    "checked_values": 2793472,
+    "stored_bytes": 3554121,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d4",
+    "build_s": 0.13450866600032896,
+    "rss_before_validation_bytes": 145440768,
+    "checked_values": 2793472,
+    "stored_bytes": 3181783,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d4",
+    "build_s": 0.056713915982982144,
+    "rss_before_validation_bytes": 153780224,
+    "checked_values": 2793472,
+    "stored_bytes": 3553851,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d4",
+    "build_s": 0.13292537498637103,
+    "rss_before_validation_bytes": 143245312,
+    "checked_values": 2793472,
+    "stored_bytes": 3572750,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d4",
+    "build_s": 0.11931054200977087,
+    "rss_before_validation_bytes": 143638528,
+    "checked_values": 2793472,
+    "stored_bytes": 3181783,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d0",
+    "build_s": 0.03462037499411963,
+    "rss_before_validation_bytes": 149749760,
+    "checked_values": 2097152,
+    "stored_bytes": 2644169,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d4",
+    "build_s": 0.12056008298532106,
+    "rss_before_validation_bytes": 143081472,
+    "checked_values": 2793472,
+    "stored_bytes": 3572750,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d4",
+    "build_s": 0.11329466599272564,
+    "rss_before_validation_bytes": 143441920,
+    "checked_values": 2793472,
+    "stored_bytes": 3571138,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d4",
+    "build_s": 0.053275541024049744,
+    "rss_before_validation_bytes": 153501696,
+    "checked_values": 2793472,
+    "stored_bytes": 3553851,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d0",
+    "build_s": 0.02229187500779517,
+    "rss_before_validation_bytes": 150306816,
+    "checked_values": 2097152,
+    "stored_bytes": 14436304,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d4",
+    "build_s": 0.05836691698641516,
+    "rss_before_validation_bytes": 143753216,
+    "checked_values": 1803776,
+    "stored_bytes": 2608012,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d0",
+    "build_s": 0.035600417002569884,
+    "rss_before_validation_bytes": 142131200,
+    "checked_values": 2097152,
+    "stored_bytes": 14437071,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d4",
+    "build_s": 0.06676466701901518,
+    "rss_before_validation_bytes": 140328960,
+    "checked_values": 1803776,
+    "stored_bytes": 2618657,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d0",
+    "build_s": 0.035710291005671024,
+    "rss_before_validation_bytes": 149372928,
+    "checked_values": 2097152,
+    "stored_bytes": 2644169,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d4",
+    "build_s": 0.06192637499771081,
+    "rss_before_validation_bytes": 149159936,
+    "checked_values": 2793472,
+    "stored_bytes": 3554121,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d4",
+    "build_s": 0.06581745800212957,
+    "rss_before_validation_bytes": 150388736,
+    "checked_values": 2793472,
+    "stored_bytes": 3172700,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d4",
+    "build_s": 0.061548833997221664,
+    "rss_before_validation_bytes": 148193280,
+    "checked_values": 2793472,
+    "stored_bytes": 3554121,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d4",
+    "build_s": 0.0768060419941321,
+    "rss_before_validation_bytes": 147685376,
+    "checked_values": 2793472,
+    "stored_bytes": 3563641,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d2",
+    "build_s": 0.05872137501137331,
+    "rss_before_validation_bytes": 149553152,
+    "checked_values": 2752512,
+    "stored_bytes": 3116474,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d2",
+    "build_s": 0.045214208017569035,
+    "rss_before_validation_bytes": 142426112,
+    "checked_values": 1774272,
+    "stored_bytes": 2546772,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d0",
+    "build_s": 0.04832695799996145,
+    "rss_before_validation_bytes": 143310848,
+    "checked_values": 2097152,
+    "stored_bytes": 2346009,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d4",
+    "build_s": 0.12539566698251292,
+    "rss_before_validation_bytes": 147193856,
+    "checked_values": 2793472,
+    "stored_bytes": 19328548,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d0",
+    "build_s": 0.023267957993084565,
+    "rss_before_validation_bytes": 149504000,
+    "checked_values": 2097152,
+    "stored_bytes": 14436304,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d0",
+    "build_s": 0.0340825839957688,
+    "rss_before_validation_bytes": 149192704,
+    "checked_values": 2097152,
+    "stored_bytes": 2641703,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d4",
+    "build_s": 0.13250762500683777,
+    "rss_before_validation_bytes": 144244736,
+    "checked_values": 2793472,
+    "stored_bytes": 3572750,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d4",
+    "build_s": 0.057656166987726465,
+    "rss_before_validation_bytes": 145981440,
+    "checked_values": 2793472,
+    "stored_bytes": 19336489,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d0",
+    "build_s": 0.02791495798737742,
+    "rss_before_validation_bytes": 142000128,
+    "checked_values": 1345600,
+    "stored_bytes": 1893721,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c4_d4",
+    "build_s": 0.05645562501740642,
+    "rss_before_validation_bytes": 147308544,
+    "checked_values": 2793472,
+    "stored_bytes": 19336489,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d0",
+    "build_s": 0.028491375007433817,
+    "rss_before_validation_bytes": 142655488,
+    "checked_values": 1345600,
+    "stored_bytes": 1891313,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d4",
+    "build_s": 0.12995558299007826,
+    "rss_before_validation_bytes": 137330688,
+    "checked_values": 1803776,
+    "stored_bytes": 2629440,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d0",
+    "build_s": 0.0446273330016993,
+    "rss_before_validation_bytes": 143163392,
+    "checked_values": 2097152,
+    "stored_bytes": 2644936,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d2",
+    "build_s": 0.05168470798525959,
+    "rss_before_validation_bytes": 144277504,
+    "checked_values": 1774272,
+    "stored_bytes": 2546772,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d0",
+    "build_s": 0.035158790997229517,
+    "rss_before_validation_bytes": 152780800,
+    "checked_values": 2097152,
+    "stored_bytes": 2345114,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d0",
+    "build_s": 0.043376666988478974,
+    "rss_before_validation_bytes": 142983168,
+    "checked_values": 2097152,
+    "stored_bytes": 2644936,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d0",
+    "build_s": 0.03261049999855459,
+    "rss_before_validation_bytes": 150880256,
+    "checked_values": 2097152,
+    "stored_bytes": 2641575,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d0",
+    "build_s": 0.04679641599068418,
+    "rss_before_validation_bytes": 136462336,
+    "checked_values": 1345600,
+    "stored_bytes": 1892176,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d0",
+    "build_s": 0.0334168330009561,
+    "rss_before_validation_bytes": 142180352,
+    "checked_values": 2097152,
+    "stored_bytes": 14437071,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d0",
+    "build_s": 0.04429600000730716,
+    "rss_before_validation_bytes": 142196736,
+    "checked_values": 2097152,
+    "stored_bytes": 2346009,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d0",
+    "build_s": 0.029447500011883676,
+    "rss_before_validation_bytes": 145129472,
+    "checked_values": 1345600,
+    "stored_bytes": 1891169,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d4",
+    "build_s": 0.09999625000637025,
+    "rss_before_validation_bytes": 143081472,
+    "checked_values": 2793472,
+    "stored_bytes": 19328548,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d4",
+    "build_s": 0.06316337501630187,
+    "rss_before_validation_bytes": 150159360,
+    "checked_values": 2793472,
+    "stored_bytes": 3551467,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d4",
+    "build_s": 0.0649109160003718,
+    "rss_before_validation_bytes": 140197888,
+    "checked_values": 1803776,
+    "stored_bytes": 2618657,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d4",
+    "build_s": 0.06473099999129772,
+    "rss_before_validation_bytes": 149454848,
+    "checked_values": 2793472,
+    "stored_bytes": 3551467,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c4_d4",
+    "build_s": 0.07604037498822436,
+    "rss_before_validation_bytes": 146800640,
+    "checked_values": 2793472,
+    "stored_bytes": 3563641,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d4",
+    "build_s": 0.054667457996401936,
+    "rss_before_validation_bytes": 152862720,
+    "checked_values": 2793472,
+    "stored_bytes": 3553851,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d4",
+    "build_s": 0.0740769160038326,
+    "rss_before_validation_bytes": 145932288,
+    "checked_values": 2793472,
+    "stored_bytes": 3219011,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d4",
+    "build_s": 0.12800070800585672,
+    "rss_before_validation_bytes": 137363456,
+    "checked_values": 1803776,
+    "stored_bytes": 2629440,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d0",
+    "build_s": 0.02912324998760596,
+    "rss_before_validation_bytes": 142442496,
+    "checked_values": 1345600,
+    "stored_bytes": 1896024,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d0",
+    "build_s": 0.029686708992812783,
+    "rss_before_validation_bytes": 142360576,
+    "checked_values": 1345600,
+    "stored_bytes": 1896024,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c2_d4",
+    "build_s": 0.11925716599216685,
+    "rss_before_validation_bytes": 143491072,
+    "checked_values": 2793472,
+    "stored_bytes": 3181783,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d0",
+    "build_s": 0.03835450002225116,
+    "rss_before_validation_bytes": 151781376,
+    "checked_values": 2097152,
+    "stored_bytes": 2345114,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d0",
+    "build_s": 0.02781183400657028,
+    "rss_before_validation_bytes": 142655488,
+    "checked_values": 1345600,
+    "stored_bytes": 1891313,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d0",
+    "build_s": 0.03625970799475908,
+    "rss_before_validation_bytes": 148865024,
+    "checked_values": 2097152,
+    "stored_bytes": 2641703,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d4",
+    "build_s": 0.06390312500298023,
+    "rss_before_validation_bytes": 150224896,
+    "checked_values": 2793472,
+    "stored_bytes": 3172700,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c2_d4",
+    "build_s": 0.10902312499820255,
+    "rss_before_validation_bytes": 143491072,
+    "checked_values": 2793472,
+    "stored_bytes": 19328548,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d4",
+    "build_s": 0.07364745801896788,
+    "rss_before_validation_bytes": 146145280,
+    "checked_values": 2793472,
+    "stored_bytes": 3219011,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d4",
+    "build_s": 0.11514729200280271,
+    "rss_before_validation_bytes": 143687680,
+    "checked_values": 2793472,
+    "stored_bytes": 3571138,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c8_d0",
+    "build_s": 0.03737337500206195,
+    "rss_before_validation_bytes": 149585920,
+    "checked_values": 2097152,
+    "stored_bytes": 2641575,
+    "repetition": 1
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d0",
+    "build_s": 0.02132141700712964,
+    "rss_before_validation_bytes": 155402240,
+    "checked_values": 2097152,
+    "stored_bytes": 14436176,
+    "repetition": 0
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c8_d4",
+    "build_s": 0.05655170901445672,
+    "rss_before_validation_bytes": 153174016,
+    "checked_values": 2793472,
+    "stored_bytes": 3174953,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d4",
+    "build_s": 0.055365415988489985,
+    "rss_before_validation_bytes": 150257664,
+    "checked_values": 2793472,
+    "stored_bytes": 3559618,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c4_d4",
+    "build_s": 0.07667191702057607,
+    "rss_before_validation_bytes": 147783680,
+    "checked_values": 2793472,
+    "stored_bytes": 3537196,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c4_d4",
+    "build_s": 0.07057933299802244,
+    "rss_before_validation_bytes": 146440192,
+    "checked_values": 2793472,
+    "stored_bytes": 3219011,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d2",
+    "build_s": 0.06344512500800192,
+    "rss_before_validation_bytes": 152338432,
+    "checked_values": 2752512,
+    "stored_bytes": 3116474,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d4",
+    "build_s": 0.05381191600463353,
+    "rss_before_validation_bytes": 142606336,
+    "checked_values": 1803776,
+    "stored_bytes": 2609308,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c4_d4",
+    "build_s": 0.07630937499925494,
+    "rss_before_validation_bytes": 142327808,
+    "checked_values": 1803776,
+    "stored_bytes": 2618657,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c5_d0",
+    "build_s": 0.03563766699517146,
+    "rss_before_validation_bytes": 149143552,
+    "checked_values": 2097152,
+    "stored_bytes": 2644169,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c5_d0",
+    "build_s": 0.03638475001207553,
+    "rss_before_validation_bytes": 148520960,
+    "checked_values": 2097152,
+    "stored_bytes": 2641703,
+    "repetition": 1
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d2",
+    "build_s": 0.059413416020106524,
+    "rss_before_validation_bytes": 150126592,
+    "checked_values": 2752512,
+    "stored_bytes": 3116474,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d4",
+    "build_s": 0.04573770801653154,
+    "rss_before_validation_bytes": 150781952,
+    "checked_values": 2793472,
+    "stored_bytes": 19273456,
+    "repetition": 0
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c5_d4",
+    "build_s": 0.05007800000021234,
+    "rss_before_validation_bytes": 151289856,
+    "checked_values": 2793472,
+    "stored_bytes": 19273456,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c5_d4",
+    "build_s": 0.05962383301812224,
+    "rss_before_validation_bytes": 143917056,
+    "checked_values": 1803776,
+    "stored_bytes": 2608012,
+    "repetition": 1
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d4",
+    "build_s": 0.05528166698059067,
+    "rss_before_validation_bytes": 149831680,
+    "checked_values": 2793472,
+    "stored_bytes": 3559618,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d4",
+    "build_s": 0.038156499998876825,
+    "rss_before_validation_bytes": 158285824,
+    "checked_values": 2793472,
+    "stored_bytes": 19274903,
+    "repetition": 2
+  },
+  {
+    "dataset": "Canola",
+    "configuration": "c8_d0",
+    "build_s": 0.02335004199994728,
+    "rss_before_validation_bytes": 156663808,
+    "checked_values": 2097152,
+    "stored_bytes": 14436176,
+    "repetition": 2
+  },
+  {
+    "dataset": "Geo",
+    "configuration": "c5_d4",
+    "build_s": 0.06269237500964664,
+    "rss_before_validation_bytes": 150585344,
+    "checked_values": 2793472,
+    "stored_bytes": 3172700,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c8_d0",
+    "build_s": 0.0362455420254264,
+    "rss_before_validation_bytes": 149471232,
+    "checked_values": 2097152,
+    "stored_bytes": 2644041,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d4",
+    "build_s": 0.12842345799435861,
+    "rss_before_validation_bytes": 138264576,
+    "checked_values": 1803776,
+    "stored_bytes": 2629440,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c6_d0",
+    "build_s": 0.026678041991544887,
+    "rss_before_validation_bytes": 143015936,
+    "checked_values": 1345600,
+    "stored_bytes": 1893721,
+    "repetition": 2
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c8_d0",
+    "build_s": 0.02827737500774674,
+    "rss_before_validation_bytes": 144785408,
+    "checked_values": 1345600,
+    "stored_bytes": 1891169,
+    "repetition": 0
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d4",
+    "build_s": 0.11597879100008868,
+    "rss_before_validation_bytes": 143294464,
+    "checked_values": 2793472,
+    "stored_bytes": 3571138,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef",
+    "configuration": "c2_d0",
+    "build_s": 0.04599954100558534,
+    "rss_before_validation_bytes": 142557184,
+    "checked_values": 2097152,
+    "stored_bytes": 2644936,
+    "repetition": 0
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c2_d0",
+    "build_s": 0.041896582988556474,
+    "rss_before_validation_bytes": 135954432,
+    "checked_values": 1345600,
+    "stored_bytes": 1892176,
+    "repetition": 2
+  },
+  {
+    "dataset": "Beef_reshape",
+    "configuration": "c2_d0",
+    "build_s": 0.04849374998593703,
+    "rss_before_validation_bytes": 142557184,
+    "checked_values": 2097152,
+    "stored_bytes": 2642470,
+    "repetition": 1
+  },
+  {
+    "dataset": "IndianPine",
+    "configuration": "c7_d0",
+    "build_s": 0.028808584000216797,
+    "rss_before_validation_bytes": 142917632,
+    "checked_values": 1345600,
+    "stored_bytes": 1896024,
+    "repetition": 0
+  }
+]

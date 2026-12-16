@@ -1,0 +1,333 @@
+{
+  "scope": "Post hoc replay from recorded calibration and held-out measurements; no new timing or independent-scene validation. Policies evaluated on the same 72 selected scenarios and same 21 held-out configurations. Equal-frequency policy ranks with equal frequencies, evaluated under each declared workload. Reduced model chosen by structural rank, not validation error.",
+  "scenarios": 80,
+  "selected_scenarios": 72,
+  "no_feasible": 8,
+  "reduced_changed_recommendations": 2,
+  "equal_changed_recommendations": 54,
+  "models": {
+    "overview": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 3,
+      "reduced_column_indices": [
+        0,
+        1,
+        2
+      ],
+      "reduced_rank": 3,
+      "reduced_coefficients": [
+        0.00022586698615463662,
+        0.00012366247332834074,
+        0.00010145582572998791
+      ],
+      "original_coefficients": [
+        0.00022586698615463662,
+        0.00012366247332834074,
+        0.00010145582572998791,
+        0.0
+      ],
+      "calibration_max_abs_prediction_difference_s": 4.336808689942018e-19,
+      "calibration_rmse_original_s": 8.800055708422063e-05,
+      "calibration_rmse_reduced_s": 8.80005570842206e-05
+    },
+    "region": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 3,
+      "reduced_column_indices": [
+        0,
+        1,
+        2
+      ],
+      "reduced_rank": 3,
+      "reduced_coefficients": [
+        0.00021201040764877056,
+        0.0001269662404400443,
+        0.00010207994319005667
+      ],
+      "original_coefficients": [
+        0.00021201040764877056,
+        0.0001269662404400443,
+        0.00010207994319005667,
+        0.0
+      ],
+      "calibration_max_abs_prediction_difference_s": 0.0,
+      "calibration_rmse_original_s": 0.00010394654876849467,
+      "calibration_rmse_reduced_s": 0.00010394654876849467
+    },
+    "plane": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 3,
+      "reduced_column_indices": [
+        0,
+        1,
+        2
+      ],
+      "reduced_rank": 3,
+      "reduced_coefficients": [
+        0.0015357599113485763,
+        8.964367361841145e-05,
+        8.767513364621451e-05
+      ],
+      "original_coefficients": [
+        0.0015357599113485763,
+        8.964367361841145e-05,
+        8.767513364621451e-05,
+        0.0
+      ],
+      "calibration_max_abs_prediction_difference_s": 8.673617379884035e-19,
+      "calibration_rmse_original_s": 0.00013661201473835164,
+      "calibration_rmse_reduced_s": 0.00013661201473835164
+    },
+    "scroll": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 3,
+      "reduced_column_indices": [
+        0,
+        1,
+        2
+      ],
+      "reduced_rank": 3,
+      "reduced_coefficients": [
+        0.003633360542153237,
+        0.00010713136754247902,
+        9.714728826069889e-05
+      ],
+      "original_coefficients": [
+        0.0,
+        0.00010713136754247904,
+        9.714728826069889e-05,
+        0.0017325213156477147
+      ],
+      "calibration_max_abs_prediction_difference_s": 0.0,
+      "calibration_rmse_original_s": 0.0005852589510088942,
+      "calibration_rmse_reduced_s": 0.0005852589510088942
+    },
+    "spectra": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 3,
+      "reduced_column_indices": [
+        0,
+        1,
+        2
+      ],
+      "reduced_rank": 3,
+      "reduced_coefficients": [
+        0.0,
+        7.877137027873267e-05,
+        0.0004781678333657878
+      ],
+      "original_coefficients": [
+        0.0,
+        7.877137027873267e-05,
+        0.0004781678333657878,
+        0.0
+      ],
+      "calibration_max_abs_prediction_difference_s": 8.673617379884035e-19,
+      "calibration_rmse_original_s": 0.00025218920632836715,
+      "calibration_rmse_reduced_s": 0.0002521892063283671
+    },
+    "sam": {
+      "original_columns": [
+        "intercept",
+        "chunk_intersections",
+        "nominal_decoded_MB",
+        "output_MB"
+      ],
+      "original_rank": 2,
+      "reduced_column_indices": [
+        0,
+        1
+      ],
+      "reduced_rank": 2,
+      "reduced_coefficients": [
+        0.004852178884902969,
+        0.00010811610097031613
+      ],
+      "original_coefficients": [
+        0.0,
+        0.00010811610097031613,
+        0.0002892123988212924,
+        0.0
+      ],
+      "calibration_max_abs_prediction_difference_s": 8.673617379884035e-19,
+      "calibration_rmse_original_s": 0.0003048281475159738,
+      "calibration_rmse_reduced_s": 0.0003048281475159735
+    }
+  },
+  "policy_summary": {
+    "original": {
+      "median_objective_ratio": 1.0272549742716452,
+      "worst_objective_ratio": 1.150080315071482,
+      "median_runtime_ratio": 1.0668062178152962,
+      "worst_runtime_ratio": 1.1602017392322825,
+      "resource_violations": 0
+    },
+    "reduced": {
+      "median_objective_ratio": 1.0272549742716452,
+      "worst_objective_ratio": 1.150080315071482,
+      "median_runtime_ratio": 1.0668062178152962,
+      "worst_runtime_ratio": 1.1602017392322825,
+      "resource_violations": 0
+    },
+    "equal": {
+      "median_objective_ratio": 1.0718841671129415,
+      "worst_objective_ratio": 1.7422581158571289,
+      "median_runtime_ratio": 1.0792713335998116,
+      "worst_runtime_ratio": 1.7478878069198729,
+      "resource_violations": 0
+    }
+  },
+  "paired_declared_vs_equal": {
+    "declared_better": 39,
+    "equal_better": 15,
+    "same": 18,
+    "median_equal_over_declared_objective": 1.013772888005937
+  },
+  "by_profile": {
+    "display": {
+      "original": {
+        "n": 18,
+        "objective_ratio_median": 1.0,
+        "runtime_ratio_median": 1.1221046011169065
+      },
+      "reduced": {
+        "n": 18,
+        "objective_ratio_median": 1.0,
+        "runtime_ratio_median": 1.1221046011169065
+      },
+      "equal": {
+        "n": 18,
+        "objective_ratio_median": 1.3809117645881013,
+        "runtime_ratio_median": 1.4347480145431921
+      }
+    },
+    "spectral": {
+      "original": {
+        "n": 18,
+        "objective_ratio_median": 1.0702352132168558,
+        "runtime_ratio_median": 1.069131751006009
+      },
+      "reduced": {
+        "n": 18,
+        "objective_ratio_median": 1.0702352132168558,
+        "runtime_ratio_median": 1.069131751006009
+      },
+      "equal": {
+        "n": 18,
+        "objective_ratio_median": 1.0126511462347123,
+        "runtime_ratio_median": 1.0
+      }
+    },
+    "analysis": {
+      "original": {
+        "n": 18,
+        "objective_ratio_median": 1.0,
+        "runtime_ratio_median": 1.0
+      },
+      "reduced": {
+        "n": 18,
+        "objective_ratio_median": 1.0,
+        "runtime_ratio_median": 1.0
+      },
+      "equal": {
+        "n": 18,
+        "objective_ratio_median": 1.0235965026764902,
+        "runtime_ratio_median": 1.0146825159825956
+      }
+    },
+    "mixed": {
+      "original": {
+        "n": 18,
+        "objective_ratio_median": 1.0836071949968742,
+        "runtime_ratio_median": 1.08810104328271
+      },
+      "reduced": {
+        "n": 18,
+        "objective_ratio_median": 1.0836071949968742,
+        "runtime_ratio_median": 1.08810104328271
+      },
+      "equal": {
+        "n": 18,
+        "objective_ratio_median": 1.0836071949968742,
+        "runtime_ratio_median": 1.08810104328271
+      }
+    }
+  },
+  "error_summary_by_dataset": {
+    "Beef": {
+      "original": {
+        "median_operation_mape": 0.1624370211425913,
+        "median_operation_spearman": 0.9282282375737813
+      },
+      "reduced": {
+        "median_operation_mape": 0.1624370211425913,
+        "median_operation_spearman": 0.9282282375737813
+      }
+    },
+    "Canola": {
+      "original": {
+        "median_operation_mape": 0.1328694849766546,
+        "median_operation_spearman": 0.9727013212000448
+      },
+      "reduced": {
+        "median_operation_mape": 0.13286948497665457,
+        "median_operation_spearman": 0.9727013212000448
+      }
+    },
+    "Geo": {
+      "original": {
+        "median_operation_mape": 0.16810559173462736,
+        "median_operation_spearman": 0.937867397535118
+      },
+      "reduced": {
+        "median_operation_mape": 0.16810559173462736,
+        "median_operation_spearman": 0.937867397535118
+      }
+    },
+    "Beef_reshape": {
+      "original": {
+        "median_operation_mape": 0.1643610145148104,
+        "median_operation_spearman": 0.9314898501807615
+      },
+      "reduced": {
+        "median_operation_mape": 0.16436101451481033,
+        "median_operation_spearman": 0.9314898501807615
+      }
+    },
+    "IndianPine": {
+      "original": {
+        "median_operation_mape": 0.12329053064029755,
+        "median_operation_spearman": 0.9514835691356945
+      },
+      "reduced": {
+        "median_operation_mape": 0.12329053064029755,
+        "median_operation_spearman": 0.9514835691356945
+      }
+    }
+  }
+}

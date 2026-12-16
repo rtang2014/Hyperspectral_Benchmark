@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "Beef",
+    "candidate_pairs": 7,
+    "builds": 21,
+    "min_pair_median_s": 0.03386283299187198,
+    "max_pair_median_s": 0.11514729200280271,
+    "median_repeated_over_original": 1.000891828621686,
+    "largest_within_pair_range_s": 0.00593845802359283
+  },
+  {
+    "dataset": "Canola",
+    "candidate_pairs": 7,
+    "builds": 21,
+    "min_pair_median_s": 0.02132141700712964,
+    "max_pair_median_s": 0.10902312499820255,
+    "median_repeated_over_original": 1.051569325193651,
+    "largest_within_pair_range_s": 0.025399416976142675
+  },
+  {
+    "dataset": "Geo",
+    "candidate_pairs": 7,
+    "builds": 21,
+    "min_pair_median_s": 0.035158790997229517,
+    "max_pair_median_s": 0.11931054200977087,
+    "median_repeated_over_original": 1.0037765145047055,
+    "largest_within_pair_range_s": 0.015251500008162111
+  },
+  {
+    "dataset": "Beef_reshape",
+    "candidate_pairs": 7,
+    "builds": 21,
+    "min_pair_median_s": 0.03334287501638755,
+    "max_pair_median_s": 0.13250762500683777,
+    "median_repeated_over_original": 1.0235340480753572,
+    "largest_within_pair_range_s": 0.012365292001049966
+  },
+  {
+    "dataset": "IndianPine",
+    "candidate_pairs": 10,
+    "builds": 30,
+    "min_pair_median_s": 0.027616749983280897,
+    "max_pair_median_s": 0.12842345799435861,
+    "median_repeated_over_original": 0.9936980583092996,
+    "largest_within_pair_range_s": 0.011398458998883143
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "scope": "Post hoc independent-session sensitivity, 3 fresh processes per input/candidate; original timings/models frozen",
+  "wall_s": 62.43721224999172,
+  "python": "3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "candidate_pairs": 38,
+  "builds": 114,
+  "summaries": [
+    {
+      "dataset": "Beef",
+      "configuration": "c2_d0",
+      "n": 3,
+      "median_s": 0.0446273330016993,
+      "min_s": 0.043376666988478974,
+      "max_s": 0.04599954100558534,
+      "original_s": 0.04332412499934435,
+      "median_over_original": 1.0300804229139
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c2_d4",
+      "n": 3,
+      "median_s": 0.11514729200280271,
+      "min_s": 0.11329466599272564,
+      "max_s": 0.11597879100008868,
+      "original_s": 0.11722283298149705,
+      "median_over_original": 0.9822940554676584
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c4_d4",
+      "n": 3,
+      "median_s": 0.07093783302116208,
+      "min_s": 0.07073345899698325,
+      "max_s": 0.07667191702057607,
+      "original_s": 0.07087462500203401,
+      "median_over_original": 1.000891828621686
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c5_d0",
+      "n": 3,
+      "median_s": 0.03563766699517146,
+      "min_s": 0.03462037499411963,
+      "max_s": 0.035710291005671024,
+      "original_s": 0.03388408399769105,
+      "median_over_original": 1.0517524097036208
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c5_d4",
+      "n": 3,
+      "median_s": 0.06185691701830365,
+      "min_s": 0.061548833997221664,
+      "max_s": 0.06192637499771081,
+      "original_s": 0.062304999999469146,
+      "median_over_original": 0.9928082339913439
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c8_d0",
+      "n": 3,
+      "median_s": 0.03386283299187198,
+      "min_s": 0.03284391600755043,
+      "max_s": 0.0362455420254264,
+      "original_s": 0.035655374987982213,
+      "median_over_original": 0.9497258969590303
+    },
+    {
+      "dataset": "Beef",
+      "configuration": "c8_d4",
+      "n": 3,
+      "median_s": 0.05528166698059067,
+      "min_s": 0.055247832991881296,
+      "max_s": 0.055365415988489985,
+      "original_s": 0.05407020798884332,
+      "median_over_original": 1.0224052955741787
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c2_d0",
+      "n": 3,
+      "median_s": 0.04668100000708364,
+      "min_s": 0.0443807500123512,
+      "max_s": 0.04849374998593703,
+      "original_s": 0.045607666979776695,
+      "median_over_original": 1.0235340480753572
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c2_d4",
+      "n": 3,
+      "median_s": 0.13250762500683777,
+      "min_s": 0.12056008298532106,
+      "max_s": 0.13292537498637103,
+      "original_s": 0.11655108301783912,
+      "median_over_original": 1.1369059950009763
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c4_d4",
+      "n": 3,
+      "median_s": 0.0768060419941321,
+      "min_s": 0.07604037498822436,
+      "max_s": 0.07996775000356138,
+      "original_s": 0.07179595899651758,
+      "median_over_original": 1.0697822421712833
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c5_d0",
+      "n": 3,
+      "median_s": 0.03625970799475908,
+      "min_s": 0.0340825839957688,
+      "max_s": 0.03638475001207553,
+      "original_s": 0.034619249985553324,
+      "median_over_original": 1.0473857177694585
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c5_d4",
+      "n": 3,
+      "median_s": 0.06361241699778475,
+      "min_s": 0.06316337501630187,
+      "max_s": 0.06473099999129772,
+      "original_s": 0.06366666601388715,
+      "median_over_original": 0.9991479212043148
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c8_d0",
+      "n": 3,
+      "median_s": 0.03334287501638755,
+      "min_s": 0.03261049999855459,
+      "max_s": 0.03737337500206195,
+      "original_s": 0.03581029101042077,
+      "median_over_original": 0.9310975721108996
+    },
+    {
+      "dataset": "Beef_reshape",
+      "configuration": "c8_d4",
+      "n": 3,
+      "median_s": 0.054667457996401936,
+      "min_s": 0.053275541024049744,
+      "max_s": 0.056713915982982144,
+      "original_s": 0.05595362500753254,
+      "median_over_original": 0.9770136964145316
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c2_d0",
+      "n": 3,
+      "median_s": 0.035600417002569884,
+      "min_s": 0.0334168330009561,
+      "max_s": 0.037351417005993426,
+      "original_s": 0.033034541993401945,
+      "median_over_original": 1.0776724862624227
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c2_d4",
+      "n": 3,
+      "median_s": 0.10902312499820255,
+      "min_s": 0.09999625000637025,
+      "max_s": 0.12539566698251292,
+      "original_s": 0.10138954198919237,
+      "median_over_original": 1.0752896488064212
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c4_d4",
+      "n": 3,
+      "median_s": 0.057656166987726465,
+      "min_s": 0.05645562501740642,
+      "max_s": 0.05868449999252334,
+      "original_s": 0.05767570799798705,
+      "median_over_original": 0.9996611916708285
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c5_d0",
+      "n": 3,
+      "median_s": 0.02274912499706261,
+      "min_s": 0.02229187500779517,
+      "max_s": 0.023267957993084565,
+      "original_s": 0.021633500000461936,
+      "median_over_original": 1.051569325193651
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c5_d4",
+      "n": 3,
+      "median_s": 0.046234457986429334,
+      "min_s": 0.04573770801653154,
+      "max_s": 0.05007800000021234,
+      "original_s": 0.044071583019103855,
+      "median_over_original": 1.0490764074979546
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c8_d0",
+      "n": 3,
+      "median_s": 0.02132141700712964,
+      "min_s": 0.02064216701546684,
+      "max_s": 0.02335004199994728,
+      "original_s": 0.01970954201533459,
+      "median_over_original": 1.0817814533965813
+    },
+    {
+      "dataset": "Canola",
+      "configuration": "c8_d4",
+      "n": 3,
+      "median_s": 0.038156499998876825,
+      "min_s": 0.037962542002787814,
+      "max_s": 0.044186165992869064,
+      "original_s": 0.036642582999775186,
+      "median_over_original": 1.041315782763211
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c2_d0",
+      "n": 3,
+      "median_s": 0.04832695799996145,
+      "min_s": 0.04429600000730716,
+      "max_s": 0.04893962500500493,
+      "original_s": 0.04597133299103007,
+      "median_over_original": 1.0512411726105704
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c2_d4",
+      "n": 3,
+      "median_s": 0.11931054200977087,
+      "min_s": 0.11925716599216685,
+      "max_s": 0.13450866600032896,
+      "original_s": 0.11809945799177513,
+      "median_over_original": 1.0102547804925581
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c4_d4",
+      "n": 3,
+      "median_s": 0.07364745801896788,
+      "min_s": 0.07057933299802244,
+      "max_s": 0.0740769160038326,
+      "original_s": 0.07987454102840275,
+      "median_over_original": 0.9220392013617885
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c5_d2",
+      "n": 3,
+      "median_s": 0.059413416020106524,
+      "min_s": 0.05872137501137331,
+      "max_s": 0.06344512500800192,
+      "original_s": 0.057544250012142584,
+      "median_over_original": 1.0324822377139249
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c5_d4",
+      "n": 3,
+      "median_s": 0.06390312500298023,
+      "min_s": 0.06269237500964664,
+      "max_s": 0.06581745800212957,
+      "original_s": 0.06420879199868068,
+      "median_over_original": 0.9952394837811818
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c8_d0",
+      "n": 3,
+      "median_s": 0.035158790997229517,
+      "min_s": 0.03509975000633858,
+      "max_s": 0.03835450002225116,
+      "original_s": 0.035391374985920265,
+      "median_over_original": 0.993428229652471
+    },
+    {
+      "dataset": "Geo",
+      "configuration": "c8_d4",
+      "n": 3,
+      "median_s": 0.056226415996206924,
+      "min_s": 0.055841791996499524,
+      "max_s": 0.05655170901445672,
+      "original_s": 0.05601487500825897,
+      "median_over_original": 1.0037765145047055
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c2_d0",
+      "n": 3,
+      "median_s": 0.04298145801294595,
+      "min_s": 0.041896582988556474,
+      "max_s": 0.04679641599068418,
+      "original_s": 0.04437166699790396,
+      "median_over_original": 0.968668993548886
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c2_d4",
+      "n": 3,
+      "median_s": 0.12842345799435861,
+      "min_s": 0.12800070800585672,
+      "max_s": 0.12995558299007826,
+      "original_s": 0.1337153750064317,
+      "median_over_original": 0.9604240199616644
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c4_d4",
+      "n": 3,
+      "median_s": 0.06676466701901518,
+      "min_s": 0.0649109160003718,
+      "max_s": 0.07630937499925494,
+      "original_s": 0.08816524999565445,
+      "median_over_original": 0.7572673703336169
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d0",
+      "n": 3,
+      "median_s": 0.028491375007433817,
+      "min_s": 0.02781183400657028,
+      "max_s": 0.029344750015297905,
+      "original_s": 0.029226207989268005,
+      "median_over_original": 0.9748570535697269
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c5_d4",
+      "n": 3,
+      "median_s": 0.05962383301812224,
+      "min_s": 0.05836691698641516,
+      "max_s": 0.060197124985279515,
+      "original_s": 0.0611062079842668,
+      "median_over_original": 0.9757410087281765
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c6_d0",
+      "n": 3,
+      "median_s": 0.027616749983280897,
+      "min_s": 0.026678041991544887,
+      "max_s": 0.02791495798737742,
+      "original_s": 0.025194874993758276,
+      "median_over_original": 1.0961256997751572
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c6_d2",
+      "n": 3,
+      "median_s": 0.051672333996975794,
+      "min_s": 0.045214208017569035,
+      "max_s": 0.05168470798525959,
+      "original_s": 0.04379641602281481,
+      "median_over_original": 1.179830193640918
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c7_d0",
+      "n": 3,
+      "median_s": 0.02912324998760596,
+      "min_s": 0.028808584000216797,
+      "max_s": 0.029686708992812783,
+      "original_s": 0.02809258399065584,
+      "median_over_original": 1.0366881877898075
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c7_d4",
+      "n": 3,
+      "median_s": 0.05381191600463353,
+      "min_s": 0.0526250829861965,
+      "max_s": 0.056182458996772766,
+      "original_s": 0.053191957995295525,
+      "median_over_original": 1.0116551078904228
+    },
+    {
+      "dataset": "IndianPine",
+      "configuration": "c8_d0",
+      "n": 3,
+      "median_s": 0.02876170800300315,
+      "min_s": 0.02827737500774674,
+      "max_s": 0.029447500011883676,
+      "original_s": 0.027945166017161682,
+      "median_over_original": 1.0292194358530564
+    }
+  ]
+}
